@@ -508,6 +508,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8287",
+      "supplierId": "8287",
+      "supplierName": "Aceite Humectante De Argan Corporal X 500Ml Natural Sant",
+      "name": "Aceite Humectante De Argan Corporal X 500Ml Natural Sant",
+      "category": "CORPORALES",
+      "subcategory": "Aceite",
+      "brand": "Natural Sant",
+      "price": 29000,
+      "image": "img/1796396585239.jpg",
+      "stock": 0,
+      "description": "El aceite corporal de argán es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
