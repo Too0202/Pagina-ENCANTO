@@ -540,6 +540,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-04T18:32:04.377Z",
       "available": true
+    },
+    {
+      "id": "p9884",
+      "supplierId": "9884",
+      "supplierName": "Aceite Humectante De Cafe Corporal X 250Ml Natural Sant",
+      "name": "Aceite Humectante De Cafe Corporal X 250Ml Natural Sant",
+      "category": "CORPORALES",
+      "subcategory": "Aceite",
+      "brand": "Natural Sant",
+      "price": 20000,
+      "image": "img/1796410794214.jpg",
+      "stock": 0,
+      "description": "El aceite corporal de café es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
