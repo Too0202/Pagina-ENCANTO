@@ -477,6 +477,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-04T09:51:55.918Z",
       "available": true
+    },
+    {
+      "id": "p8280",
+      "supplierId": "8280",
+      "supplierName": "Aceite Humectante De Argan Corporal X 120Ml Natural Sant",
+      "name": "Aceite Humectante De Argan Corporal X 120Ml Natural Sant",
+      "category": "CORPORALES",
+      "subcategory": "Aceite",
+      "brand": "Natural Sant",
+      "price": 15000,
+      "image": "",
+      "stock": 0,
+      "description": "Es un aceite hidratante para el cuerpo pensado para dar suavidad, nutrición y efecto antioxidante sin dejar sensación grasosa",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
