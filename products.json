@@ -925,6 +925,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6341",
+      "supplierId": "6341",
+      "supplierName": "Delineador Automático De Cejas Atenea Medium",
+      "name": "Delineador Automático De Cejas Atenea Medium",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Atenea",
+      "price": 24000,
+      "image": "img/1796661534908.jpg",
+      "stock": 0,
+      "description": "Lápiz para cejas 2 en 1 combina una mina retráctil ultra precisa y un spoolie integrado para peinar y difuminar. Su diseño permite crear trazos finísimos que imitan el vello natural, logrando un efecto pelo a pelo impecable y de larga duración. Además, es resistente al agua, ideal para que tus cejas se mantengan perfectas todo el día",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
