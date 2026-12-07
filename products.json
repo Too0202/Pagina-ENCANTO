@@ -1053,6 +1053,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2152",
+      "supplierId": "2152",
+      "supplierName": "Gel Fijador De Cejas Brow Rise Ruby Rose",
+      "name": "Gel Fijador De Cejas Brow Rise Ruby Rose",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "RubyRose",
+      "price": 20000,
+      "image": "img/1796679567741.jpg",
+      "stock": 0,
+      "description": "Es un gel transparente de fijación duradera para peinar, esculpir y lograr un efecto natural o laminado sin dejar sensación pegajosa ni residuos visibles",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
