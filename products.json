@@ -1101,6 +1101,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2164",
+      "supplierId": "2164",
+      "supplierName": "Gel Laminador De Cejas Alissha",
+      "name": "Gel Laminador De Cejas Alissha",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Alissha",
+      "price": 14000,
+      "image": "img/1796680268831.jpg",
+      "stock": 0,
+      "description": "Es un gel transparente diseñado para peinar, definir y dar efecto laminado o de ceja orgánica de larga duración",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
