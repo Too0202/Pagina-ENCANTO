@@ -861,6 +861,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8948",
+      "supplierId": "8948",
+      "supplierName": "Chispitas De Luna Boomberry Vive Beauty",
+      "name": "Chispitas De Luna Boomberry Vive Beauty",
+      "category": "CORPORALES",
+      "subcategory": "Splash Corporal",
+      "brand": "Vive Beauty",
+      "price": 26000,
+      "image": "img/1796659924899.jpg",
+      "stock": 0,
+      "description": "La Chispita de Luna · Splash con Brillo Boomberry refresca y aromatiza la piel mientras deja un acabado luminoso con destellos que realzan el cuerpo, la ropa y el cabello. El toque final perfecto para tu rutina.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
