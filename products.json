@@ -734,6 +734,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p951",
+      "supplierId": "951",
+      "supplierName": "Bronceador x 2 Nude Spf4 120ml",
+      "name": "Bronceador x 2 Nude Spf4 120ml",
+      "category": "CORPORALES",
+      "subcategory": "Bronceador",
+      "brand": "Origen Botánico",
+      "price": 62000,
+      "image": "img/1796656674314.jpg",
+      "stock": 0,
+      "description": "Pack de dos unidades en textura gel diseñado para dar un color dorado o canela uniforme y duradero, manteniendo la piel humectada y suave con protección solar baja (SPF 4), ideal para pieles que broncean con facilidad o ya tienen base de color.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
