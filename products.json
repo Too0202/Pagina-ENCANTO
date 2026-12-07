@@ -718,6 +718,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p950",
+      "supplierId": "950",
+      "supplierName": "Bronceador Origen Botanico",
+      "name": "Bronceador Origen Botanico",
+      "category": "CORPORALES",
+      "subcategory": "Bronceador",
+      "brand": "Origen Botánico",
+      "price": 37000,
+      "image": "img/1796656322727.jpg",
+      "stock": 0,
+      "description": "El bronceador que convierte la exposición al sol en un ritual de belleza inspirado en la naturaleza. Su fórmula combina el poder del ol con una selección de aceites botánicos provenientes de frutos y semillas, diseñados para acompañar tu piel durante el bronceado y ayudar a conseguir un tono dorado, uniforme, luminoso y de apariencia saludable.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
