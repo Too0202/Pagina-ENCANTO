@@ -686,6 +686,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p943",
+      "supplierId": "943",
+      "supplierName": "Bronceador Achiote Anyeluz x 240ml",
+      "name": "Bronceador Achiote Anyeluz x 240ml",
+      "category": "CORPORALES",
+      "subcategory": "Bronceador",
+      "brand": "Anyeluz",
+      "price": 37000,
+      "image": "img/1796654964641.jpg",
+      "stock": 0,
+      "description": "Broncea tu piel de forma uniforme dejando un tono dorado con un agradable aroma.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
