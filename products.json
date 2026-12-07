@@ -877,6 +877,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8950",
+      "supplierId": "8950",
+      "supplierName": "Chispitas De Luna Euphoria Vive Beauty",
+      "name": "Chispitas De Luna Euphoria Vive Beauty",
+      "category": "CORPORALES",
+      "subcategory": "Splash Corporal",
+      "brand": "Vive Beauty",
+      "price": 26000,
+      "image": "img/1796660047834.jpg",
+      "stock": 0,
+      "description": "La Chispita De Luna Euphoria Vive Beauty es un splash corporal con glitter que refresca y perfuma la piel con una fragancia fresca, envolvente y femenina . Sus delicados destellos aportan un brillo luminoso que realza la belleza natural del cuerpo, el cabello y la ropa, brindando un toque mágico y sofisticado.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
