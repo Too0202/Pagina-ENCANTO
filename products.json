@@ -622,6 +622,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9581",
+      "supplierId": "9581",
+      "supplierName": "Body Mist Berry Bloom Girly",
+      "name": "Body Mist Berry Bloom Girly 80 ML",
+      "category": "CORPORALES",
+      "subcategory": "Splash Corporal",
+      "brand": "Girly",
+      "price": 28000,
+      "image": "img/1796653736156.jpg",
+      "stock": 0,
+      "description": "Fragancia corporal (body mist) Berry Bloom con aroma de frutos rojos: notas de fresa, frambuesa, zarzamora, cereza, vainilla y notas amaderadas. Su fórmula ligera refresca, hidrata y perfuma tu piel durante el día.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
