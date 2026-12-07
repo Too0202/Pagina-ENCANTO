@@ -654,6 +654,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9579",
+      "supplierId": "9579",
+      "supplierName": "Body Mist Marshmallow Girly",
+      "name": "Body Mist Marshmallow Girly 80 ML",
+      "category": "CORPORALES",
+      "subcategory": "Splash Corporal",
+      "brand": "Girly",
+      "price": 28000,
+      "image": "img/1796654122072.jpg",
+      "stock": 0,
+      "description": "Fragancia corporal (body mist) Marshmallow con notas de malvavisco, caramelo y vainilla. Refresca, hidrata y perfuma tu piel con una fórmula ligera que deja una sensación fresca y suave.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
