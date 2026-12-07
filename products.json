@@ -702,6 +702,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p944",
+      "supplierId": "944",
+      "supplierName": "Bronceador Canela Anyeluz x 240ml",
+      "name": "Bronceador Canela Anyeluz x 240ml",
+      "category": "CORPORALES",
+      "subcategory": "Bronceador",
+      "brand": "Anyeluz",
+      "price": 28000,
+      "image": "",
+      "stock": 0,
+      "description": "Broncea tu piel de forma uniforme dejando un tono dorado con un agradable aroma. Pieles sensibles.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
