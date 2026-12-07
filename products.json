@@ -1021,6 +1021,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p1939",
+      "supplierId": "1939",
+      "supplierName": "Estilizador De Cejas Ame Cosmetics",
+      "name": "Estilizador De Cejas Ame Cosmetics",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Ame Cosmetics",
+      "price": 36000,
+      "image": "img/1796679176103.jpg",
+      "stock": 0,
+      "description": "Es un gel transparente de alta fijación (presentación de 10 g) pensado para levantar, definir y mantener las cejas en su lugar, ideal para estilos orgánicos o laminados y vellos rebeldes",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
