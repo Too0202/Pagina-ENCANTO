@@ -1212,6 +1212,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2180",
+      "supplierId": "2180",
+      "supplierName": "Gel Para Cejas Y Pestañas Samy",
+      "name": "Gel Para Cejas Y Pestañas Samy",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Samy",
+      "price": 14000,
+      "image": "img/1796684397241.jpg",
+      "stock": 0,
+      "description": "Gel para cejas y pestañas que permite peinarlas y fijarlas, dejando un acabado natural, sin sensación rígida ni residuos.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
