@@ -1005,6 +1005,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6687",
+      "supplierId": "6687",
+      "supplierName": "Delineador para Ojos y Cejas Lula Tono Oscuro",
+      "name": "Delineador para Ojos y Cejas Lula Tono Oscuro",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Lula",
+      "price": 12000,
+      "image": "img/1796679015332.jpg",
+      "stock": 0,
+      "description": "Pomada para cejas y delineados de Lula. De larga duración y resistente a la humedad y al roce; se aplica suave y precisa, sin sensación pegajosa.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
