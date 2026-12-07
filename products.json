@@ -830,6 +830,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6776",
+      "supplierId": "6776",
+      "supplierName": "Cera Depilatoria x 905gr Miel Bell Franz",
+      "name": "Cera Depilatoria x 905gr Miel Bell Franz",
+      "category": "CORPORALES",
+      "subcategory": "Cera Depilatoria",
+      "brand": "Bell Franz",
+      "price": 55000,
+      "image": "img/1796658836445.jpg",
+      "stock": 0,
+      "description": "Ideal para depilar cualquier área del cuerpo de una forma fácil, rápida y sin causar irritación.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
