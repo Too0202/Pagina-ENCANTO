@@ -846,6 +846,21 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
+    },
+    {
+      "id": "p6767",
+      "supplierId": "6767",
+      "supplierName": "Cera Depilatoria x 905gr Oro Bell Franz",
+      "name": "Cera Depilatoria x 905gr Oro Bell Franz",
+      "category": "CORPORALES",
+      "brand": "Bell Franz",
+      "price": 62000,
+      "image": "img/1796659677337.jpg",
+      "stock": 0,
+      "description": "Cera caliente pensada para pieles sensibles o hipersensibles, formulada con extractos calmantes como aloe vera y manzanilla para hidratar y evitar irritaciones",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
