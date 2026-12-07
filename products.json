@@ -1117,6 +1117,21 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2165",
+      "supplierId": "2165",
+      "supplierName": "Gel Laminador De Cejas Anyeluz",
+      "name": "Gel Laminador De Cejas Anyeluz",
+      "category": "Cejas",
+      "brand": "Anyeluz",
+      "price": 17000,
+      "image": "img/1796680658752.jpg",
+      "stock": 0,
+      "description": "Lamina tus cejas de forma natural con nuestro gel laminador de cejas. Consigue volumen, fijación e hidratación duradera.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
