@@ -1132,6 +1132,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2167",
+      "supplierId": "2167",
+      "supplierName": "Gel Laminador De Cejas Stay Brow Anyeluz",
+      "name": "Gel Laminador De Cejas Stay Brow Anyeluz",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Anyeluz",
+      "price": 20000,
+      "image": "img/1796680808310.jpg",
+      "stock": 0,
+      "description": "El Gel Laminador de Cejas Anyeluz ofrece una fijación de larga duración que asegura que tus cejas permanezcan en su lugar durante todo el día.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
