@@ -750,6 +750,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p10154",
+      "supplierId": "10154",
+      "supplierName": "Bruma Corporal Terra Soul Samy #01",
+      "name": "Bruma Corporal Terra Soul Samy #01",
+      "category": "CORPORALES",
+      "subcategory": "Splash Corporal",
+      "brand": "Samy",
+      "price": 24000,
+      "image": "img/1796656976948.jpg",
+      "stock": 0,
+      "description": "Bruma corporal y capilar con aroma suave, pantenol y aloe vera. Perfuma, refresca e hidrata, dejando piel y cabello suaves, frescos y con rico aroma.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
