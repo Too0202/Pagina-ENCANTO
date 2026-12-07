@@ -1085,6 +1085,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2154",
+      "supplierId": "2154",
+      "supplierName": "Gel Fijador De Cejas La Colors",
+      "name": "Gel Fijador De Cejas La Colors",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "La Colors",
+      "price": 17000,
+      "image": "img/1796680162721.jpg",
+      "stock": 0,
+      "description": "Gel para cejas Browie Wowie de L.A. Colors con efecto laminado: transparente, fija y define, sin residuos blancos. Con vitamina E, vitamina B5 y pantenol.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
