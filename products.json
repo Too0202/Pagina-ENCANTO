@@ -1069,6 +1069,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8744",
+      "supplierId": "8744",
+      "supplierName": "Gel Fijador De Cejas Freeze Babes Ani-k",
+      "name": "Gel Fijador De Cejas Freeze Babes Ani-k",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Ani-K",
+      "price": 22000,
+      "image": "img/1796679990885.jpg",
+      "stock": 0,
+      "description": "El fijador de cejas perfecto para unas cejas congeladas Con aceite de ricino y ácido hialurónico",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
