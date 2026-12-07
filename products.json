@@ -1196,6 +1196,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2179",
+      "supplierId": "2179",
+      "supplierName": "Gel Para Cejas y Bordes del Cabello Got2B Glued x 16ml",
+      "name": "Gel Para Cejas y Bordes del Cabello Got2B Glued x 16ml",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Got2b",
+      "price": 62000,
+      "image": "img/1796684220316.jpg",
+      "stock": 0,
+      "description": "Cejas y bordes perfectos! Got2b Glued 4 Brows & Edges es el producto todoterreno para tus cejas y bordes de tu cabello.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
