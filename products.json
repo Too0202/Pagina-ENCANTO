@@ -10,10 +10,10 @@
       "price": 29000,
       "image": "img/1795721603255.jpg",
       "available": false,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "stock": 0,
       "supplierAvailable": false,
-      "missCount": 71,
+      "missCount": 72,
       "description": "Es un betún/pomada en tono oscuro diseñado para rellenar, definir y dar forma a las cejas, con fórmula resistente al agua y fijación duradera",
       "subcategory": "Cejas",
       "brand": "Montoc"
@@ -27,7 +27,7 @@
       "price": 29000,
       "image": "img/1795721724146.jpg",
       "available": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "supplierAvailable": true,
       "subcategory": "Cejas",
       "brand": "Montoc",
@@ -42,7 +42,7 @@
       "price": 80000,
       "image": "https://sysvariedades.com.co/sistema/public/images/uploads/products/1783443514_acf212210afb5e5b0d8c.jpg?v=1794500212289",
       "available": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "supplierAvailable": true,
       "subcategory": "Acondicionador",
       "brand": "Anyeluz",
@@ -57,7 +57,7 @@
       "price": 45000,
       "image": "https://sysvariedades.com.co/sistema/public/images/uploads/products/8537.jpg?v=1794526766118",
       "available": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "supplierAvailable": true,
       "subcategory": "Aceite",
       "brand": "Piel De Oro",
@@ -76,7 +76,7 @@
       "image": "img/1795722724324.jpg",
       "stock": 0,
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -92,9 +92,9 @@
       "stock": 0,
       "description": "Aceite limpiador facial con aceite de macadamia, aceite de jojoba y vitamina E. Al contacto con el agua se transforma en una emulsión lechosa que retira el maquillaje, las impurezas y el protector solar sin dejar sensación grasosa.",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": false,
-      "missCount": 5
+      "missCount": 6
     },
     {
       "id": "p18",
@@ -109,9 +109,9 @@
       "stock": 0,
       "description": "Es un limpiador facial en aceite de 120 ml con extracto de arroz que se emulsiona al contacto con el agua para retirar maquillaje (incluso resistente), protector solar y exceso de grasa sin resecar",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": false,
-      "missCount": 10
+      "missCount": 11
     },
     {
       "id": "p89",
@@ -126,7 +126,7 @@
       "stock": 0,
       "description": "Bruma facial de edición limitada que hidrata, calma el enrojecimiento y ayuda a unificar el tono de la piel",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -142,7 +142,7 @@
       "stock": 0,
       "description": "Desmaquilla y limpia en un solo paso. Su exclusiva fórmula contiene Arroz morado que humecta, nutre y revitaliza, con Extractos de Bambú que cumplen función antioxidante y antiinflamatoria y Extractos de Lavanda que purifican, regeneran, tonifican y suavizan la piel.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true,
       "badge": "nuevo"
     },
@@ -158,7 +158,7 @@
       "stock": 0,
       "description": "Es un aceite cosmético hidratante y de textura ligera, formulado para aportar luminosidad inmediata y ayudar a mejorar la apariencia de la piel sin dejar sensación grasosa",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -174,9 +174,9 @@
       "stock": 0,
       "description": "Gel laminador de cejas en presentación de tubo de 10 ml con cepillo aplicador, formulado con aceite de ricino (Ricinus Communis Seed Oil) para fijar, peinar y dar un efecto laminado diario sin dejar residuos pegajosos",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": false,
-      "missCount": 8
+      "missCount": 9
     },
     {
       "id": "p6595",
@@ -191,7 +191,7 @@
       "stock": 0,
       "description": "Brow Solution es ideal para rellenar y dibujar las cejas con precisión, dejando un acabado más lleno y natural.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -206,7 +206,7 @@
       "image": "img/1795725645524.jpg",
       "stock": 0,
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -222,7 +222,7 @@
       "stock": 0,
       "description": "Es un tratamiento para el contorno de los ojos enfocado en hidratar, suavizar líneas de expresión y refrescar la mirada.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -238,9 +238,9 @@
       "stock": 0,
       "description": "Es una crema hidratante de textura densa y cremosa pensada para nutrir a profundidad la piel seca y darle un aroma dulce a chocolate",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": false,
-      "missCount": 21
+      "missCount": 22
     },
     {
       "id": "p4346",
@@ -255,7 +255,7 @@
       "stock": 0,
       "description": "Su fórmula micro-pulverizada se adhiere suavemente a la piel, matificando sin resecar y logrando un efecto aterciopelado que controla el brillo sin alterar el color de tu maquillaje.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -271,7 +271,7 @@
       "stock": 0,
       "description": "Shampoo en seco Party Nights con fragancia floral: absorbe la grasa y deja el cabello limpio, fresco y con cuerpo entre lavados",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -287,7 +287,7 @@
       "stock": 0,
       "description": "Rubor multifuncional tipo gelatina en formato barra para mejillas, ojos y labios",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -303,7 +303,7 @@
       "stock": 0,
       "description": "El Shot Vegan Keratin & Collagen de Recamier (línea Salon In, presentación de 15 ml) es un tratamiento capilar intensivo diseñado para cabellos extra secos y dañados por procesos químicos, calor o factores ambientales. Su fórmula vegana, no testeada en animales, combina queratina vegetal y colágeno vegetal para nutrir, hidratar y fortalecer la fibra capilar, dejando el cabello más suave, brillante y fácil de peinar.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -319,7 +319,7 @@
       "stock": 0,
       "description": "Remueven maquillaje resistente al agua, impurezas y exceso de grasa sin necesidad de frotar intensamente, gracias al aceite de arroz, la piel queda suave y tersa,",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -334,7 +334,7 @@
       "stock": 0,
       "description": "Incorpora la Crema de Fresas de Bioaqua en tu rutina diaria de cuidado facial y disfruta de los beneficios de una piel bien hidratada y nutrida. Perfecta para el cuidado diario, es un producto que se adapta a tu estilo de vida y necesidades. Dale a tu piel el cariño que merece con esta exquisita crema que combina eficacia y placer.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -350,7 +350,7 @@
       "stock": 0,
       "description": "Aceite corporal humectante con vitamina E, coco y açaí. Se absorbe rápido sin sensación grasosa y deja tu piel luminosa, suave y oliendo delicioso.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -366,7 +366,7 @@
       "stock": 0,
       "description": "El aceite corporal de coco es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -382,7 +382,7 @@
       "stock": 0,
       "description": "El aceite corporal de rosa mosqueta es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -398,7 +398,7 @@
       "stock": 0,
       "description": "Es un aceite hidratante para el cuerpo diseñado para nutrir la piel, ayudar a prevenir estrías y arrugas, y mejorar la suavidad y elasticidad tras la ducha o en masajes",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -414,7 +414,7 @@
       "stock": 0,
       "description": "El aceite corporal de aguacate es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -430,7 +430,7 @@
       "stock": 0,
       "description": "El aceite corporal de aguacate es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -446,7 +446,7 @@
       "stock": 0,
       "description": "El aceite corporal de almendras es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -462,7 +462,7 @@
       "stock": 0,
       "description": "El aceite corporal de almendras es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -477,7 +477,7 @@
       "stock": 0,
       "description": "El aceite corporal de almendras es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -493,7 +493,7 @@
       "stock": 0,
       "description": "Es un aceite hidratante para el cuerpo pensado para dar suavidad, nutrición y efecto antioxidante sin dejar sensación grasosa",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -508,7 +508,7 @@
       "stock": 0,
       "description": "El aceite corporal de argán es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -524,7 +524,7 @@
       "stock": 0,
       "description": "El aceite corporal de argán es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -540,7 +540,7 @@
       "stock": 0,
       "description": "El aceite corporal de café es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -556,7 +556,7 @@
       "stock": 0,
       "description": "El aceite corporal de café es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-07T04:26:15.041Z",
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -572,7 +572,7 @@
       "stock": 0,
       "description": "El aceite corporal de café es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -588,7 +588,7 @@
       "stock": 0,
       "description": "Hidrata profundamente la piel mientras la envuelve en un delicioso aroma a coco. Su fórmula, enriquecida con vitamina E, colágeno y elastina, ayuda a nutrir, suavizar y mejorar la apariencia de la piel, dejándola hidratada, firme y con un aspecto saludable.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -604,7 +604,7 @@
       "stock": 0,
       "description": "Hidrata profundamente la piel mientras la envuelve en un delicioso aroma a coco. Su fórmula, enriquecida con vitamina E, colágeno y elastina, ayuda a nutrir, suavizar y mejorar la apariencia de la piel, dejándola hidratada, firme y con un aspecto saludable.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -620,7 +620,7 @@
       "stock": 0,
       "description": "Hidrata profundamente la piel mientras la envuelve en un delicioso aroma a fresa. Su fórmula, enriquecida con vitamina E, colágeno y elastina, ayuda a nutrir, suavizar y mejorar la apariencia de la piel, dejándola hidratada, firme y con un aspecto saludable.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -636,7 +636,7 @@
       "stock": 0,
       "description": "Fragancia corporal (body mist) Berry Bloom con aroma de frutos rojos: notas de fresa, frambuesa, zarzamora, cereza, vainilla y notas amaderadas. Su fórmula ligera refresca, hidrata y perfuma tu piel durante el día.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -652,7 +652,7 @@
       "stock": 0,
       "description": "Fragancia corporal (body mist) Chantilly con notas de crema batida, coco, vainilla y notas amaderadas. Refresca, hidrata y perfuma tu piel con una fórmula ligera que deja una sensación fresca y suave.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -668,7 +668,7 @@
       "stock": 0,
       "description": "Fragancia corporal (body mist) Marshmallow con notas de malvavisco, caramelo y vainilla. Refresca, hidrata y perfuma tu piel con una fórmula ligera que deja una sensación fresca y suave.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -684,7 +684,7 @@
       "stock": 0,
       "description": "Fragancia corporal (body mist) de violetas con notas azucaradas, de vainilla, caramelo y sándalo. Refresca, hidrata y perfuma tu piel con una fórmula ligera que deja una sensación fresca y suave.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -700,7 +700,7 @@
       "stock": 0,
       "description": "Broncea tu piel de forma uniforme dejando un tono dorado con un agradable aroma.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -716,7 +716,7 @@
       "stock": 0,
       "description": "Broncea tu piel de forma uniforme dejando un tono dorado con un agradable aroma. Pieles sensibles.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -732,7 +732,7 @@
       "stock": 0,
       "description": "El bronceador que convierte la exposición al sol en un ritual de belleza inspirado en la naturaleza. Su fórmula combina el poder del ol con una selección de aceites botánicos provenientes de frutos y semillas, diseñados para acompañar tu piel durante el bronceado y ayudar a conseguir un tono dorado, uniforme, luminoso y de apariencia saludable.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -748,7 +748,7 @@
       "stock": 0,
       "description": "Pack de dos unidades en textura gel diseñado para dar un color dorado o canela uniforme y duradero, manteniendo la piel humectada y suave con protección solar baja (SPF 4), ideal para pieles que broncean con facilidad o ya tienen base de color.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -764,7 +764,7 @@
       "stock": 0,
       "description": "Bruma corporal y capilar con aroma suave, pantenol y aloe vera. Perfuma, refresca e hidrata, dejando piel y cabello suaves, frescos y con rico aroma.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -780,7 +780,7 @@
       "stock": 0,
       "description": "Bruma capilar y corporal ligera que perfuma delicadamente la piel y el cabello, dejando una sensación fresca y un aroma sutil. Su fórmula con pantenol y aloe vera ayuda a mantener el cabello suave y acondicionado. Ideal para reaplicar durante el día y disfrutar de un toque de frescura y aroma en cualquier momento.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -796,7 +796,7 @@
       "stock": 0,
       "description": "Bruma capilar y corporal ligera que perfuma delicadamente la piel y el cabello, dejando una sensación fresca y un aroma sutil. Su fórmula con pantenol y aloe vera ayuda a mantener el cabello suave y acondicionado. Ideal para reaplicar durante el día y disfrutar de un toque de frescura y aroma en cualquier momento.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -812,7 +812,7 @@
       "stock": 0,
       "description": "Diseñada para pieles sensibles o delicadas, combinando cera de abejas, miel y extracto de kiwi para hidratar y calmar la piel durante la depilación.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -828,7 +828,7 @@
       "stock": 0,
       "description": "Pensada para pieles sensibles o resecas, ayudando a hidratar, calmar y retirar el vello desde la raíz",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     },
     {
@@ -844,7 +844,7 @@
       "stock": 0,
       "description": "Ideal para depilar cualquier área del cuerpo de una forma fácil, rápida y sin causar irritación.",
       "supplierAvailable": true,
-      "lastChecked": null,
+      "lastChecked": "2026-12-07T15:54:56.194Z",
       "available": true
     }
   ]
