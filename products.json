@@ -798,6 +798,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9596",
+      "supplierId": "9596",
+      "supplierName": "Cera Depilatoria x 500gr Kiwi Bell Franz",
+      "name": "Cera Depilatoria x 500gr Kiwi Bell Franz",
+      "category": "CORPORALES",
+      "subcategory": "Cera Depilatoria",
+      "brand": "Bell Franz",
+      "price": 39000,
+      "image": "img/1796657860776.jpg",
+      "stock": 0,
+      "description": "Diseñada para pieles sensibles o delicadas, combinando cera de abejas, miel y extracto de kiwi para hidratar y calmar la piel durante la depilación.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
