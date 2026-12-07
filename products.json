@@ -590,6 +590,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8914",
+      "supplierId": "8914",
+      "supplierName": "Baby Cream Mini Fresa Lluvia De Estrellas",
+      "name": "Baby Cream Mini Fresa Lluvia De Estrellas",
+      "category": "CORPORALES",
+      "subcategory": "Crema",
+      "brand": "Lluvia de Estrellas",
+      "price": 25000,
+      "image": "img/1796653275137.jpg",
+      "stock": 0,
+      "description": "Hidrata profundamente la piel mientras la envuelve en un delicioso aroma a coco. Su fórmula, enriquecida con vitamina E, colágeno y elastina, ayuda a nutrir, suavizar y mejorar la apariencia de la piel, dejándola hidratada, firme y con un aspecto saludable.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
