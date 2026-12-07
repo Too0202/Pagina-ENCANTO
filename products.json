@@ -814,6 +814,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p1100",
+      "supplierId": "1100",
+      "supplierName": "Cera Depilatoria x 905gr Aloe Vera Bell Franz",
+      "name": "Cera Depilatoria x 905gr Aloe Vera Bell Franz",
+      "category": "CORPORALES",
+      "subcategory": "Cera Depilatoria",
+      "brand": "Bell Franz",
+      "price": 50000,
+      "image": "img/1796658111245.jpg",
+      "stock": 0,
+      "description": "Pensada para pieles sensibles o resecas, ayudando a hidratar, calmar y retirar el vello desde la raíz",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
