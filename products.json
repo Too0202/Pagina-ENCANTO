@@ -1148,6 +1148,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8465",
+      "supplierId": "8465",
+      "supplierName": "Gel Para Cejas Extra Fuerte Samy",
+      "name": "Gel Para Cejas Extra Fuerte Samy",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Samy",
+      "price": 16000,
+      "image": "img/1796680914460.jpg",
+      "stock": 0,
+      "description": "Es un fijador transparente de fijación extra fuerte (9 g) pensado para lograr un efecto laminado de larga duración y controlar vellos rebeldes",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
