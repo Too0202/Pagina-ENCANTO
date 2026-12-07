@@ -1180,6 +1180,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2177",
+      "supplierId": "2177",
+      "supplierName": "Gel Para Cejas Got2b Glued x 35gr",
+      "name": "Gel Para Cejas Got2b Glued x 35gr",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Got2b",
+      "price": 25000,
+      "image": "img/1796681382228.jpg",
+      "stock": 0,
+      "description": "Fijador de alta resistencia pensado para cejas, baby hairs o bordes y peinados definidos",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
