@@ -1164,6 +1164,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2176",
+      "supplierId": "2176",
+      "supplierName": "Gel Para Cejas Fix It Like A Boss Essence",
+      "name": "Gel Para Cejas Fix It Like A Boss Essence",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Essence",
+      "price": 20000,
+      "image": "img/1796681158160.jpg",
+      "stock": 0,
+      "description": "Gel para Cejas Essence Fix It Like a Boss: Fijación ultrafuerte y transparente. Ideal para un look laminado, secado rápido y sin residuos.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
