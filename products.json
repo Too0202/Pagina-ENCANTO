@@ -1230,6 +1230,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-09T14:14:52.814Z",
       "available": true
+    },
+    {
+      "id": "p6657",
+      "supplierId": "6657",
+      "supplierName": "Gel Voluminizador De Cejas Ruby Rose Dark T03",
+      "name": "Gel Voluminizador De Cejas Ruby Rose Dark T03",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "RubyRose",
+      "price": 15000,
+      "image": "img/1796827929391.jpg",
+      "stock": 0,
+      "description": "Aporta color oscuro, volumen y fijación en una sola pasada para cejas de tono oscuro",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
