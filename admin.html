@@ -80,6 +80,7 @@
     <section id="app" hidden>
       <div class="tabs" role="tablist" aria-label="Secciones del panel">
         <button class="tab" role="tab" id="tab-mine" aria-controls="view-mine" aria-selected="true" type="button">Mis productos</button>
+        <button class="tab" role="tab" id="tab-mycats" aria-controls="view-mycats" aria-selected="false" type="button">Mis categorías</button>
         <button class="tab" role="tab" id="tab-add" aria-controls="view-add" aria-selected="false" type="button">Agregar del proveedor</button>
         <button class="tab" role="tab" id="tab-cats" aria-controls="view-cats" aria-selected="false" type="button">Categorías del proveedor</button>
         <button class="tab" role="tab" id="tab-look" aria-controls="view-look" aria-selected="false" type="button">Apariencia</button>
@@ -154,6 +155,29 @@
           <p id="add-empty-text">Agrega una categoría y pulsa "Revisar proveedor ahora". En uno o dos minutos aparecen sus productos aquí.</p>
           <button class="btn" type="button" data-goto="cats">Ir a categorías</button>
         </div>
+      </div>
+
+      <div id="view-mycats" role="tabpanel" aria-labelledby="tab-mycats" hidden>
+        <p class="muted">Crea las categorías de tu tienda y agrupa dentro de ellas las muchas categorías del proveedor. Tus clientes solo ven las tuyas, en el orden que pongas aquí.</p>
+        <section class="panel">
+          <h2>Tus categorías</h2>
+          <div class="mc-list" id="mc-list"></div>
+          <div class="mc-actions">
+            <button class="btn btn-ghost" id="mc-add" type="button">Agregar categoría</button>
+            <button class="btn btn-ghost" id="mc-import" type="button" hidden>Traer las que ya uso en mis productos</button>
+          </div>
+        </section>
+        <section class="panel">
+          <h2>Agrupar las categorías del proveedor</h2>
+          <p class="muted">Elige a cuál de tus categorías pertenece cada una. Los productos nuevos que agregues de esa categoría del proveedor quedan ahí solos.</p>
+          <div class="mc-map" id="mc-map"></div>
+        </section>
+        <p class="error" id="mc-error" role="alert" hidden></p>
+        <div class="mc-save">
+          <button class="btn" id="mc-save" type="button">Guardar categorías</button>
+          <button class="btn btn-ghost" id="mc-apply" type="button">Guardar y reacomodar mis productos del proveedor</button>
+        </div>
+        <p class="muted small">"Reacomodar" cambia la categoría y subcategoría de los productos que ya tienes, según lo que agrupaste arriba.</p>
       </div>
 
       <div id="view-cats" role="tabpanel" aria-labelledby="tab-cats" hidden>

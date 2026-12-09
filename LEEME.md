@@ -61,6 +61,30 @@ Pestaña **Apariencia**: nombre, logo (solo nombre, solo logo o ambos), título 
 ## Carrito
 Los clientes agregan productos, ajustan cantidades y envían el pedido por WhatsApp.
 
+## Promociones y kits
+- Promoción: en el producto escribe "Precio antes". Si es mayor que tu precio, la tienda lo muestra tachado con el % de descuento y lo agrega a la tira "Promociones".
+- Kit: marca "Es un kit", escribe qué incluye (uno por renglón) y pon el stock del kit. Sale en la tira "Kits". Hay un botón "Crear kit" en Mis productos.
+- Etiquetas: "Nuevo" o "Más vendido". "Últimas N" y "Agotado" salen solas.
+- La descripción del producto se ve al abrirlo. En la tienda, tocar la foto la abre y se puede ampliar.
+
+## Quiénes somos y redes sociales
+- Apariencia › "Quiénes somos": título, historia y foto. Si lo dejas vacío, la sección no aparece.
+- Apariencia › "Redes sociales": Instagram, Facebook, TikTok y YouTube (usuario o link). WhatsApp sale solo, con tu número.
+- El botón de WhatsApp dice "Asesórame" y abre un chat contigo.
+
+## Productos sin foto
+Mis productos › Estado › "Sin foto" te muestra cuáles faltan. Mientras tanto la tienda muestra un fondo con tu logo.
+
+## Mis categorías (agrupar las del proveedor)
+- Pestaña "Mis categorías": creas las categorías y subcategorías de tu tienda y eliges el orden (↑ ↓). Tus clientes ven ese orden.
+- Más abajo agrupas cada categoría del proveedor dentro de una de las tuyas. Los productos nuevos que agregues quedan ahí solos.
+- "Guardar y reacomodar mis productos del proveedor" cambia la categoría de los productos que ya tienes según esa agrupación.
+- Si cambias el nombre de una categoría o subcategoría, tus productos se actualizan con el nuevo nombre.
+
+## Ordenar y banners
+- Ordenar por: destacados, más recientes, más antiguos, precio menor a mayor, precio mayor a menor y nombre.
+- Los banners se pasan con flechas, deslizando o con los puntos.
+
 ## Cuidados
 
 - **El token es como una contraseña.** Se guarda solo en el navegador donde entraste. No lo compartas. Si lo pierdes o sospechas de él, bórralo en GitHub y crea otro.

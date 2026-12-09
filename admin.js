@@ -9,7 +9,7 @@
     hideSoldOut: false, theme: { mode: "auto" }, font: "clasica",
     orderGreeting: "Hola, quiero hacer este pedido:",
     announcement: { text: "", link: "" }, banners: [],
-    about: { title: "", text: "", image: "" }, social: {},
+    about: { title: "", text: "", image: "" }, social: {}, categories: [], categoryMap: {},
   };
   const state = {
     repo: "", token: "", branch: "main",
@@ -219,6 +219,11 @@
       if (p.category) { if (!cats.has(p.category)) cats.set(p.category, new Set()); if (p.subcategory) cats.get(p.category).add(p.subcategory); }
       if (p.brand) brands.add(p.brand);
     }
+    for (const c of state.site?.categories || []) {
+      if (!c?.name) continue;
+      if (!cats.has(c.name)) cats.set(c.name, new Set());
+      for (const sub of c.subs || []) if (sub) cats.get(c.name).add(sub);
+    }
     return { cats, brands: uniq([...brands]) };
   }
   const subsFor = (cat) => { const t = taxonomy(); const k = norm(cat); for (const [c, subs] of t.cats) if (norm(c) === k) return uniq([...subs]); return []; };
@@ -228,7 +233,7 @@
   }
 
   /* ---------- pestañas ---------- */
-  const TABS = ["mine", "add", "cats", "look", "access"];
+  const TABS = ["mine", "mycats", "add", "cats", "look", "access"];
   function setTab(name) {
     state.tab = name;
     for (const t of TABS) {
@@ -435,6 +440,172 @@
       </div>`;
     }).join("") : '<p class="muted">Todavía no hay categorías. Agrega la primera abajo.</p>';
     $("#rule-qty").checked = state.config.soldOutWhenQuantityAtOrBelow !== null && state.config.soldOutWhenQuantityAtOrBelow !== undefined;
+  }
+
+
+  /* ---------- Mis categorías ---------- */
+  const mcSubs = (c) => (c.subs || []).map((x) => (typeof x === "string" ? { name: x, was: x } : x));
+  function initMc() {
+    state.mc = {
+      cats: (state.site.categories || []).filter((c) => c && c.name).map((c) => ({ name: c.name, was: c.name, last: c.name, subs: (c.subs || []).map((x) => ({ name: x, was: x, last: x })) })),
+      map: structuredClone(state.site.categoryMap || {}),
+    };
+  }
+  const supplierCats = () => {
+    const ids = new Map();
+    for (const c of state.config.categories) ids.set(String(c.id), categoryLabel(c.id));
+    for (const c of state.catalog.categories) if (!ids.has(String(c.id))) ids.set(String(c.id), categoryLabel(c.id));
+    return [...ids];
+  };
+  function renderMcList() {
+    const cats = state.mc.cats;
+    $("#mc-list").innerHTML = cats.length ? cats.map((c, i) => `
+      <div class="mc-cat" data-mc="${i}">
+        <div class="mc-head">
+          <label class="field grow"><span>Categoría ${i + 1}</span><input data-mf="name" value="${esc(c.name)}" autocomplete="off"></label>
+          <button class="btn btn-ghost sm" type="button" data-mact="up" ${i === 0 ? "disabled" : ""} aria-label="Subir ${esc(c.name)}">↑</button>
+          <button class="btn btn-ghost sm" type="button" data-mact="down" ${i === cats.length - 1 ? "disabled" : ""} aria-label="Bajar ${esc(c.name)}">↓</button>
+          <button class="btn btn-ghost sm" type="button" data-mact="rm" aria-label="Quitar ${esc(c.name)}">Quitar</button>
+        </div>
+        <div class="mc-subs">
+          ${c.subs.map((sub, j) => `<div class="mc-sub" data-ms="${j}"><input data-mf="sub" value="${esc(sub.name)}" autocomplete="off" aria-label="Subcategoría ${j + 1} de ${esc(c.name)}"><button class="btn btn-ghost sm" type="button" data-mact="rmsub" aria-label="Quitar subcategoría ${esc(sub.name)}">×</button></div>`).join("")}
+          <button class="btn btn-ghost sm" type="button" data-mact="addsub">Agregar subcategoría</button>
+        </div>
+      </div>`).join("") : '<p class="muted">Todavía no tienes categorías propias. Agrega la primera abajo.</p>';
+    show($("#mc-import"), !cats.length && taxonomy().cats.size > 0);
+  }
+  function renderMcMap() {
+    const names = state.mc.cats.map((c) => c.name.trim()).filter(Boolean);
+    const rows = supplierCats();
+    $("#mc-map").innerHTML = rows.length ? rows.map(([id, label]) => {
+      const m = state.mc.map[id] || {};
+      const cat = state.mc.cats.find((c) => c.name.trim() === m.c);
+      const subs = cat ? cat.subs.map((x) => x.name.trim()).filter(Boolean) : [];
+      const opt = (arr, cur, first) => `<option value="">${first}</option>` + arr.map((x) => `<option value="${esc(x)}"${x === cur ? " selected" : ""}>${esc(x)}</option>`).join("");
+      return `<div class="mc-row" data-mp="${esc(id)}">
+        <div class="mc-from"><strong>${esc(label)}</strong><span class="muted">del proveedor</span></div>
+        <label class="field"><span>Va en mi categoría</span><select data-mk="c">${opt(names, m.c, "Sin agrupar (usa el nombre del proveedor)")}</select></label>
+        <label class="field"><span>Subcategoría</span><select data-mk="s" ${subs.length ? "" : "disabled"}>${opt(subs, m.s, "Ninguna")}</select></label>
+      </div>`;
+    }).join("") : '<p class="muted">Todavía no hay categorías del proveedor. Agrégalas en la pestaña "Categorías del proveedor".</p>';
+  }
+  function renderMycats() {
+    if (!state.mc) initMc();
+    renderMcList(); renderMcMap(); show($("#mc-error"), false);
+  }
+  function bindMycats() {
+    const host = $("#mc-list");
+    const at = (e) => { const c = e.target.closest("[data-mc]"); return c ? { i: Number(c.dataset.mc), c: state.mc.cats[Number(c.dataset.mc)], j: e.target.closest("[data-ms]") ? Number(e.target.closest("[data-ms]").dataset.ms) : -1 } : null; };
+    host.addEventListener("input", (e) => {
+      const t = at(e); if (!t) return;
+      if (e.target.dataset.mf === "name") t.c.name = e.target.value;
+      if (e.target.dataset.mf === "sub") t.c.subs[t.j].name = e.target.value;
+      show($("#mc-error"), false);
+    });
+    // al terminar de escribir, lo agrupado del proveedor sigue al nuevo nombre
+    host.addEventListener("change", (e) => {
+      const t = at(e); if (!t) return;
+      if (e.target.dataset.mf === "name") {
+        const now = t.c.name.trim(), was = t.c.last;
+        for (const m of Object.values(state.mc.map)) if (m.c === was) m.c = now;
+        t.c.last = now;
+      }
+      if (e.target.dataset.mf === "sub") {
+        const sub = t.c.subs[t.j], now = sub.name.trim(), was = sub.last;
+        for (const m of Object.values(state.mc.map)) if (m.c === t.c.last && m.s === was) m.s = now;
+        sub.last = now;
+      }
+      renderMcMap();
+    });
+    host.addEventListener("click", (e) => {
+      const b = e.target.closest("button[data-mact]"); const t = at(e); if (!b || !t) return;
+      const cats = state.mc.cats, a = b.dataset.mact;
+      if (a === "rm") { if (!confirm(`¿Quitar la categoría "${t.c.name || "sin nombre"}" de tu lista? Tus productos no se borran.`)) return; for (const m of Object.values(state.mc.map)) if (m.c === t.c.last) { delete m.c; delete m.s; } cats.splice(t.i, 1); }
+      else if (a === "up" && t.i > 0) [cats[t.i - 1], cats[t.i]] = [cats[t.i], cats[t.i - 1]];
+      else if (a === "down" && t.i < cats.length - 1) [cats[t.i + 1], cats[t.i]] = [cats[t.i], cats[t.i + 1]];
+      else if (a === "addsub") { t.c.subs.push({ name: "", was: "", last: "" }); }
+      else if (a === "rmsub") { const sub = t.c.subs[t.j]; for (const m of Object.values(state.mc.map)) if (m.c === t.c.last && m.s === sub.last) delete m.s; t.c.subs.splice(t.j, 1); }
+      renderMcList(); renderMcMap();
+      if (a === "addsub") host.querySelector(`[data-mc="${t.i}"] .mc-sub:last-of-type input`)?.focus();
+    });
+    $("#mc-add").addEventListener("click", () => {
+      state.mc.cats.push({ name: "", was: "", last: "", subs: [] });
+      renderMcList(); renderMcMap();
+      host.querySelector(`[data-mc="${state.mc.cats.length - 1}"] [data-mf="name"]`)?.focus();
+    });
+    $("#mc-import").addEventListener("click", () => {
+      const t = taxonomy();
+      state.mc.cats = uniq([...t.cats.keys()]).map((name) => ({ name, was: name, last: name, subs: uniq([...t.cats.get(name)]).map((x) => ({ name: x, was: x, last: x })) }));
+      renderMcList(); renderMcMap();
+    });
+    $("#mc-map").addEventListener("change", (e) => {
+      const row = e.target.closest("[data-mp]"); if (!row) return;
+      const id = row.dataset.mp, m = state.mc.map[id] || (state.mc.map[id] = {});
+      if (e.target.dataset.mk === "c") { m.c = e.target.value; delete m.s; if (!m.c) delete state.mc.map[id]; renderMcMap(); }
+      else if (e.target.dataset.mk === "s") { if (e.target.value) m.s = e.target.value; else delete m.s; }
+    });
+    $("#mc-save").addEventListener("click", () => saveMc(false));
+    $("#mc-apply").addEventListener("click", () => saveMc(true));
+  }
+
+  async function saveMc(apply) {
+    const err = (m) => { showErr("#mc-error", m); };
+    show($("#mc-error"), false);
+    const seen = new Set(), cats = [];
+    for (const c of state.mc.cats) {
+      const name = c.name.trim().replace(/\s+/g, " ");
+      if (!name) { err("Hay una categoría sin nombre. Escríbele un nombre o quítala."); return; }
+      if (seen.has(norm(name))) { err(`La categoría "${name}" está repetida.`); return; }
+      seen.add(norm(name));
+      const subSeen = new Set(), subs = [];
+      for (const sub of c.subs) {
+        const n = sub.name.trim().replace(/\s+/g, " ");
+        if (!n) continue;
+        if (subSeen.has(norm(n))) { err(`La subcategoría "${n}" está repetida en "${name}".`); return; }
+        subSeen.add(norm(n)); subs.push({ name: n, was: sub.was });
+      }
+      cats.push({ name, was: c.was, subs });
+    }
+    const map = {};
+    for (const [id, m] of Object.entries(state.mc.map)) {
+      const c = cats.find((x) => x.name === (m.c || "").trim());
+      if (!c) continue;
+      map[id] = { c: c.name, ...(m.s && c.subs.some((x) => x.name === m.s.trim()) ? { s: m.s.trim() } : {}) };
+    }
+    const renC = new Map(cats.filter((c) => c.was && c.was !== c.name).map((c) => [c.was, c.name]));
+    const renS = [];
+    for (const c of cats) for (const sub of c.subs) if (sub.was && sub.was !== sub.name) renS.push({ wasCat: c.was || c.name, was: sub.was, now: sub.name });
+    const supCat = (sid) => state.catalog.products.find((x) => String(x.id) === String(sid))?.category;
+    const btns = [$("#mc-save"), $("#mc-apply")]; btns.forEach((b) => { b.disabled = true; });
+    $("#mc-save").textContent = "Guardando…";
+    try {
+      let moved = 0;
+      if (renC.size || renS.length || apply) {
+        const next = await updateJson("products.json", (d) => {
+          moved = 0;
+          d.products = (d.products || []).map((p) => {
+            let q = { ...p };
+            for (const r of renS) if (q.category === r.wasCat && q.subcategory === r.was) q.subcategory = r.now;
+            if (renC.has(q.category)) q.category = renC.get(q.category);
+            if (apply && q.supplierId) {
+              const m = map[String(supCat(q.supplierId))];
+              if (m) { q.category = m.c; if (m.s) q.subcategory = m.s; else delete q.subcategory; }
+            }
+            if (q.category !== p.category || q.subcategory !== p.subcategory) { moved++; return q; }
+            return p;
+          });
+          return d;
+        }, apply ? "Reacomodar categorías" : "Renombrar categorías");
+        state.products = next.products;
+      }
+      const saved = await updateJson("site.json", (cur) => ({ ...cur, categories: cats.map((c) => ({ name: c.name, subs: c.subs.map((x) => x.name) })), categoryMap: map }), "Cambiar mis categorías");
+      state.site = { ...DEFAULT_SITE, ...saved };
+      if (state.draft) { state.draft.categories = state.site.categories; state.draft.categoryMap = state.site.categoryMap; }
+      state.mc = null;
+      renderMycats();
+      say(apply ? `Guardado. Reacomodé ${moved} producto${moved === 1 ? "" : "s"}. La tienda se actualiza en uno o dos minutos.` : "Guardado. La tienda se actualiza en uno o dos minutos.", "ok");
+    } catch (e) { err(e.message || friendly(0)); }
+    finally { btns.forEach((b) => { b.disabled = false; }); $("#mc-save").textContent = "Guardar categorías"; }
   }
 
   /* ---------- Anuncio y banners ---------- */
@@ -746,7 +917,7 @@
         const about = { title: String(d.about?.title || "").trim(), text: String(d.about?.text || "").trim(), image: aboutImage };
         const announcement = { text: String(ann.text || "").trim(), link: String(ann.link || "").trim() };
         const next = { ...d, banners, announcement, about, social, storeName: d.storeName.trim(), whatsapp: wa, logo, orderGreeting: String(d.orderGreeting || "").trim() || DEFAULT_SITE.orderGreeting };
-        const saved = await updateJson("site.json", () => next, "Cambiar apariencia de la tienda");
+        const saved = await updateJson("site.json", (cur) => ({ ...next, categories: cur.categories, categoryMap: cur.categoryMap }), "Cambiar apariencia de la tienda");
         state.site = { ...DEFAULT_SITE, ...saved };
         for (const b of d.banners) if (b._url) URL.revokeObjectURL(b._url);
         if (state.aboutUrl) URL.revokeObjectURL(state.aboutUrl);
@@ -792,6 +963,7 @@
 
   function render() {
     if (state.tab === "mine") renderMine();
+    if (state.tab === "mycats") renderMycats();
     if (state.tab === "add") renderAdd();
     if (state.tab === "cats") renderCats();
     if (state.tab === "look") renderLook();
@@ -970,7 +1142,7 @@
     }
     if (t.dataset.add) {
       const s = state.catalog.products.find((x) => x.id === t.dataset.add);
-      if (s) openDialog("add", { supplier: s, supplierName: s.name, supplierOk: availability(s).ok, name: s.name, category: categoryLabel(s.category), stock: 0, price: "", image: "" });
+      if (s) openDialog("add", { supplier: s, supplierName: s.name, supplierOk: availability(s).ok, name: s.name, category: state.site.categoryMap?.[s.category]?.c || categoryLabel(s.category), subcategory: state.site.categoryMap?.[s.category]?.s || "", stock: 0, price: "", image: "" });
     }
     if (t.dataset.stock) {
       const p = state.products.find((x) => x.id === t.dataset.stock);
@@ -979,6 +1151,7 @@
     if (t.dataset.rmcat) removeCategory(t.dataset.rmcat);
   });
   for (const t of TABS) $("#tab-" + t).addEventListener("click", () => setTab(t));
+  bindMycats();
   $("#m-q").addEventListener("input", (e) => { mine.q = e.target.value; mine.limit = 50; renderMine(); });
   $("#m-cat").addEventListener("change", (e) => { mine.cat = e.target.value; mine.limit = 50; renderMine(); });
   $("#m-brand").addEventListener("change", (e) => { mine.brand = e.target.value; mine.limit = 50; renderMine(); });

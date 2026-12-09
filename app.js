@@ -163,10 +163,18 @@
     const l = list.slice();
     if (state.sort === "precio-asc") l.sort((a, b) => a.price - b.price);
     else if (state.sort === "precio-desc") l.sort((a, b) => b.price - a.price);
+    else if (state.sort === "recientes") l.sort((a, b) => b._i - a._i);
+    else if (state.sort === "antiguos") l.sort((a, b) => a._i - b._i);
     else if (state.sort === "nombre") l.sort((a, b) => a.name.localeCompare(b.name, S.locale || "es"));
     else l.sort((a, b) => Number(!isAvailable(a)) - Number(!isAvailable(b))); // disponibles primero
     return l;
   }
+
+  // Tus categorías (Panel › Mis categorías) mandan el orden; las que no estén en tu lista van después, A–Z.
+  const myCats = () => (Array.isArray(S.categories) ? S.categories : []).filter((c) => c && c.name);
+  const rank = (list, name) => { const i = list.findIndex((x) => String(x) === name); return i < 0 ? 1e6 : i; };
+  const byMyOrder = (names) => { const o = myCats().map((c) => c.name); return names.sort((a, b) => rank(o, a) - rank(o, b) || a.localeCompare(b, "es")); };
+  const bySubOrder = (cat, pairs) => { const c = myCats().find((x) => x.name === cat); const o = (c?.subs || []).map((x) => (typeof x === "string" ? x : x.name)); return pairs.sort((a, b) => rank(o, a[0]) - rank(o, b[0]) || a[0].localeCompare(b[0], "es")); };
 
   function filtersHTML() {
     const f = state.f;
@@ -180,7 +188,7 @@
       if (p.subcategory) c.subs.set(p.subcategory, (c.subs.get(p.subcategory) || 0) + 1);
       cats.set(p.category, c);
     }
-    const catNames = [...cats.keys()].sort((a, b) => a.localeCompare(b, "es"));
+    const catNames = byMyOrder([...cats.keys()]);
     let h = "";
     if (catNames.length) {
       h += `<div class="fgroup"><h3>Categoría</h3><ul class="flist">
@@ -190,7 +198,7 @@
         h += `<li><button type="button" class="fopt${on && !f.s ? " on" : ""}" data-fk="c-${esc(name)}" data-set-c="${esc(name)}" aria-pressed="${on && !f.s}">${esc(name)} <span>${c.n}</span></button>`;
         if (on && c.subs.size) {
           h += `<ul class="flist sub">`;
-          for (const [s, n] of [...c.subs].sort((a, b) => a[0].localeCompare(b[0], "es")))
+          for (const [s, n] of bySubOrder(name, [...c.subs]))
             h += `<li><button type="button" class="fopt${f.s === s ? " on" : ""}" data-fk="s-${esc(s)}" data-set-c="${esc(name)}" data-set-s="${esc(s)}" aria-pressed="${f.s === s}">${esc(s)} <span>${n}</span></button></li>`;
           h += `</ul>`;
         }
@@ -479,7 +487,8 @@
   function renderQuick() {
     const cats = new Map();
     baseProducts().forEach((p) => { if (p.category) cats.set(p.category, (cats.get(p.category) || 0) + 1); });
-    const top = [...cats].sort((a, b) => b[1] - a[1]).slice(0, 5);
+    const mine = myCats().length;
+    const top = (mine ? byMyOrder([...cats.keys()]).map((c) => [c, cats.get(c)]) : [...cats].sort((a, b) => b[1] - a[1])).slice(0, 5);
     const el = $("quick");
     el.hidden = top.length < 2;
     el.innerHTML = top.map(([c, n]) => `<a class="qtile" href="#c=${encodeURIComponent(c)}"><span class="q-name">${esc(c)}</span><span class="q-n">${plural(n, "producto", "productos")}</span><span class="q-go" aria-hidden="true">→</span></a>`).join("");
@@ -639,6 +648,15 @@
     car.addEventListener("mouseleave", () => { hoverPaused = false; start(); });
     car.addEventListener("focusin", () => { hoverPaused = true; start(); });
     car.addEventListener("focusout", () => { hoverPaused = false; start(); });
+    // deslizar con el dedo o arrastrar con el mouse
+    let sx = null, sy = 0;
+    car.addEventListener("pointerdown", (e) => { if (e.target.closest("button,a")) return; sx = e.clientX; sy = e.clientY; });
+    car.addEventListener("pointerup", (e) => {
+      if (sx === null) return;
+      const dx = e.clientX - sx, dy = e.clientY - sy; sx = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) go(slideIdx + (dx < 0 ? 1 : -1));
+    });
+    car.addEventListener("pointercancel", () => { sx = null; });
     car.addEventListener("keydown", (e) => {
       if (e.key === "ArrowLeft") go(slideIdx - 1); else if (e.key === "ArrowRight") go(slideIdx + 1);
     });
@@ -665,6 +683,7 @@
 
   function init(data) {
     state.products = data.products || [];
+    state.products.forEach((p, i) => { p._i = i; }); // el orden del archivo es el orden en que los agregaste
     if (data.updatedAt) {
       const d = new Date(data.updatedAt);
       $("updated").textContent = "Disponibilidad actualizada el " + d.toLocaleString(S.locale || "es-CO", { dateStyle: "long", timeStyle: "short" });

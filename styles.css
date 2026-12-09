@@ -89,10 +89,11 @@ img { max-width: 100%; }
 .car-nav { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
 .car-nav > button, .car-nav .dots { pointer-events: auto; }
 .car-nav > button { position: absolute; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(255,255,255,.9); color: #111; font-size: 18px; cursor: pointer; }
-#car-prev, #car-next { top: 50%; margin-top: -20px; opacity: 0; }
+#car-prev, #car-next { top: 50%; margin-top: -20px; background: rgba(255,255,255,.82); box-shadow: 0 2px 10px rgba(0,0,0,.2); }
 #car-prev { left: 14px; } #car-next { right: 14px; }
-.carousel:hover #car-prev, .carousel:hover #car-next, .carousel:focus-within #car-prev, .carousel:focus-within #car-next { opacity: 1; }
-@media (hover: none) { #car-prev, #car-next { display: none; } }
+@media (hover: hover) { #car-prev, #car-next { opacity: .55; } .carousel:hover #car-prev, .carousel:hover #car-next, #car-prev:focus-visible, #car-next:focus-visible { opacity: 1; } }
+@media (max-width: 640px) { #car-prev, #car-next { width: 34px; height: 34px; margin-top: -17px; } #car-prev { left: 8px; } #car-next { right: 8px; } }
+.carousel { touch-action: pan-y; }
 #car-pause { right: 14px; bottom: 12px; width: 32px; height: 32px; font-size: 10px; background: rgba(255,255,255,.75); }
 .dots { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; }
 .dots button { width: 26px; height: 40px; background: none; border: 0; padding: 0; cursor: pointer; position: relative; }
