@@ -1461,6 +1461,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6693",
+      "supplierId": "6693",
+      "supplierName": "Lapiz De Cejas Con Gel Fijador Melu Light",
+      "name": "Lapiz De Cejas Con Gel Fijador Melu Light",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Melu",
+      "price": 21000,
+      "image": "img/1796850603137.jpg",
+      "stock": 0,
+      "description": "Simplifica tu rutina con el nuevo lápiz de cejas 2 en 1 Melu, ideal para uso diario. Define, rellena y fija tus cejas en un solo paso gracias a su diseño práctico. Cuenta con una punta biselada para trazos suaves y precisos, y un gel fijador que mantiene tus cejas en su lugar todo el día, sin residuos ni sensación pegajosa. Disponible en 3 tonos diferentes.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
