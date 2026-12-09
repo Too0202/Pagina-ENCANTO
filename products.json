@@ -1397,6 +1397,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2698",
+      "supplierId": "2698",
+      "supplierName": "Kit Para Cejas Dolce Bella",
+      "name": "Kit Para Cejas Dolce Bella",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Dolce Bella",
+      "price": 22000,
+      "image": "img/1796834339306.jpg",
+      "stock": 0,
+      "description": "Dale forma y definición a tus cejas con nuestro kit. ¿Buscado un acabado natural o un arco más definido? Su combinación de texturas te permite personalizar tu look.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
