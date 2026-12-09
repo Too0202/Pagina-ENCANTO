@@ -1413,6 +1413,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2700",
+      "supplierId": "2700",
+      "supplierName": "Kit Para Cejas Perfect Brows Samy Blonde",
+      "name": "Kit Para Cejas Perfect Brows Samy Blonde",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Samy",
+      "price": 27000,
+      "image": "img/1796834528749.jpg",
+      "stock": 0,
+      "description": "Kit para cejas con un maquillaje cremoso para cejas y dos sombras compactas. Contiene además un pincel y un depilador para perfilarlas de una manera fácil.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
