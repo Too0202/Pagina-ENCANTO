@@ -1260,6 +1260,20 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7560",
+      "supplierId": "7560",
+      "supplierName": "Henna Para Cejas Castaño Claro",
+      "name": "Henna Para Cejas Castaño Claro",
+      "category": "Cejas",
+      "price": 16000,
+      "image": "img/1796828368369.jpg",
+      "stock": 0,
+      "description": "Te ayuda a dar color y definición semipermanente tanto al vello como a la piel sin endurecer tus facciones",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
