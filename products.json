@@ -1365,6 +1365,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p1104",
+      "supplierId": "1104",
+      "supplierName": "Jabon Para Cejas Melu",
+      "name": "Jabon Para Cejas Melu",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Melu",
+      "price": 16000,
+      "image": "img/1796833939444.jpg",
+      "stock": 0,
+      "description": "Jabón de cejas Melu de Ruby Rose que moldea y da efecto Brow Up, resistente al agua y de alta durabilidad. Trae cepillo incluido.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
