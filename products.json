@@ -1381,6 +1381,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2651",
+      "supplierId": "2651",
+      "supplierName": "Kit De Cejas Anyeluz Light",
+      "name": "Kit De Cejas Anyeluz Light",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Anyeluz",
+      "price": 20000,
+      "image": "img/1796834117582.jpg",
+      "stock": 0,
+      "description": "La Pomada para Cejas es un producto multifuncional que combina gel y polvo en uno solo, ofreciendo una solución completa para esculpir y definir tus cejas con precisión y durabilidad. Resistente al agua, esta pomada es ideal para cejas más marcadas, ofreciendo una alta definición y pigmentación intensa. Disponible en tres tonos light, medium y dark, se adapta a una variedad de tonos de cabello y piel.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
