@@ -1350,6 +1350,21 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2471",
+      "supplierId": "2471",
+      "supplierName": "Jabon Para Cejas Engol Bss191",
+      "name": "Jabon Para Cejas Engol",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "price": 12000,
+      "image": "img/1796833803609.jpg",
+      "stock": 0,
+      "description": "El jabón ideal para peinar y fijar tus cejas. No necesita activarse con agua.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
