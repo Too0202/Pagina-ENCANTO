@@ -1304,6 +1304,21 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7561",
+      "supplierId": "7561",
+      "supplierName": "Henna Para Cejas Chocolate",
+      "name": "Henna Para Cejas Chocolate",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "price": 16000,
+      "image": "img/1796829732229.jpg",
+      "stock": 0,
+      "description": "Te ayuda a dar color y definición semipermanente tanto al vello como a la piel sin endurecer tus facciones",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
