@@ -1289,6 +1289,21 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7555",
+      "supplierId": "7555",
+      "supplierName": "Henna Para Cejas Castaño Oscuro",
+      "name": "Henna Para Cejas Castaño Oscuro",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "price": 16000,
+      "image": "img/1796829621944.jpg",
+      "stock": 0,
+      "description": "Te ayuda a dar color y definición semipermanente tanto al vello como a la piel sin endurecer tus facciones",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
