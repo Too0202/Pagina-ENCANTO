@@ -1246,6 +1246,20 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p10018",
+      "supplierId": "10018",
+      "supplierName": "Guia Para Cejas 26343",
+      "name": "Guia Para Cejas",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "price": 5000,
+      "image": "img/1796828062628.jpg",
+      "stock": 0,
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
