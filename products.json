@@ -1764,6 +1764,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p3660",
+      "supplierId": "3660",
+      "supplierName": "Paleta De Cejas Anyeluz T01",
+      "name": "Paleta De Cejas Anyeluz T01",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Anyeluz",
+      "price": 15000,
+      "image": "img/1796935118756.jpg",
+      "stock": 0,
+      "description": "Paleta en polvo diseñada para definir, rellenar y dar un acabado natural o degradado a las cejas",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
