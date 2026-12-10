@@ -1876,6 +1876,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6775",
+      "supplierId": "6775",
+      "supplierName": "Pomada De Cejas Ame Cosmetics Medium Brown 02",
+      "name": "Pomada De Cejas Ame Cosmetics Medium Brown 02",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Ame Cosmetics",
+      "price": 22000,
+      "image": "img/1796936129490.jpg",
+      "stock": 0,
+      "description": "Pomada de cejas cremosa, Su textura cremosa permite maquillar las\ncejas para enmarcar la mirada.\nINCLUYE mini pincel angular",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
