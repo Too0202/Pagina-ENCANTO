@@ -1940,6 +1940,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8098",
+      "supplierId": "8098",
+      "supplierName": "Set Paleta De Cejas Montoc",
+      "name": "Set Paleta De Cejas Montoc",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Montoc",
+      "price": 28000,
+      "image": "img/1796937261373.jpg",
+      "stock": 0,
+      "description": "Una paleta que integra tonos en crema para fijar y dar estructura y tonos en polvo para difuminar y lograr un acabado uniforme. perfecta para quienes buscan cejas más densas, definidas y con un acabado natural.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
