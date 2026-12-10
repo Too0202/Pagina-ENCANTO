@@ -1748,6 +1748,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6288",
+      "supplierId": "6288",
+      "supplierName": "Mascara Para Cejas Con Color Samy Gray Black T03",
+      "name": "Mascara Para Cejas Con Color Samy Gray Black T03",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Samy",
+      "price": 17000,
+      "image": "img/1796934992884.jpg",
+      "stock": 0,
+      "description": "Máscara para cejas Tinted Brow Mascara, fija y rellena espacios vacíos, ayudando a disimular esas indeseadas imperfecciones dándole forma a las cejas y aportando un acabado natural con un toque de color. Su fórmula no deja sensación pegajosa, es de secado rápido y libre de ingredientes de origen animal.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
