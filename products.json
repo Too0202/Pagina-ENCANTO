@@ -1956,6 +1956,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8997",
+      "supplierId": "8997",
+      "supplierName": "Sombra Para Cejas Follow Your Moccallure 2224 T02",
+      "name": "Sombra Para Cejas Follow Your Moccallure",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Moccallure",
+      "price": 8000,
+      "image": "img/1796938303547.jpg",
+      "stock": 0,
+      "description": "Es una paleta económica en polvo diseñada para rellenar y definir las cejas con un acabado natural",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
