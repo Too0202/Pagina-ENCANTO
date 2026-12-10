@@ -1653,6 +1653,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8056",
+      "supplierId": "8056",
+      "supplierName": "Lapiz Para Cejas Definer Bloomshell Medium Brow T02",
+      "name": "Lapiz Para Cejas Definer Bloomshell Medium Brow T02",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Bloomshell",
+      "price": 15000,
+      "image": "img/1796933859970.jpg",
+      "stock": 0,
+      "description": "Define, rellena y perfecciona tus cejas con su fórmula ultracremosa y waterproof, de fácil aplicación y excelente duración.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
