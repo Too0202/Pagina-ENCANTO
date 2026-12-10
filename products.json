@@ -1493,6 +1493,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-10T05:08:46.245Z",
       "available": true
+    },
+    {
+      "id": "p6355",
+      "supplierId": "6355",
+      "supplierName": "Lapiz De Cejas Doble Humide Montoc Dark",
+      "name": "Lapiz De Cejas Doble Humide Montoc Dark",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Montoc",
+      "price": 23000,
+      "image": "img/1796906977907.jpg",
+      "stock": 0,
+      "description": "Delineador retráctil 2 en 1 con punta delgada en diagonal y cepillo integrado, pensado para rellenar, definir y peinar con un acabado suave y natural.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
