@@ -1509,6 +1509,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7514",
+      "supplierId": "7514",
+      "supplierName": "Lapiz Delineador Profesional Samy Café Expreso",
+      "name": "Lapiz Delineador Profesional Samy Café Expreso",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Samy",
+      "price": 10000,
+      "image": "img/1796929703554.jpg",
+      "stock": 0,
+      "description": "Lápiz delineador para cejas que permite trazos finos, precisos y un cubrimiento perfecto. Textura suave y alta pigmentación.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
