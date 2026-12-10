@@ -1589,6 +1589,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p3066",
+      "supplierId": "3066",
+      "supplierName": "Lápiz Para Cejas Colletion Atenea Blondie",
+      "name": "Lápiz Para Cejas Colletion Atenea Blondie",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Atenea",
+      "price": 27000,
+      "image": "img/1796930785676.jpg",
+      "stock": 0,
+      "description": "Ideal para hacer cejas orgánicas y también si deseas más pigmentación es una buena elección.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
