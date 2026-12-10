@@ -1605,6 +1605,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8039",
+      "supplierId": "8039",
+      "supplierName": "Lápiz Para Cejas Colletion Atenea Brunette",
+      "name": "Lápiz Para Cejas Colletion Atenea Brunette",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Atenea",
+      "price": 27000,
+      "image": "img/1796930967762.jpg",
+      "stock": 0,
+      "description": "Ideal para hacer cejas orgánicas y también si deseas más pigmentación es una buena elección.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
