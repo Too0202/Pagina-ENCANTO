@@ -1812,6 +1812,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p3661",
+      "supplierId": "3661",
+      "supplierName": "Paleta de Cejas Native Atenea",
+      "name": "Paleta de Cejas Native Atenea",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Atenea",
+      "price": 47000,
+      "image": "img/1796935651397.jpg",
+      "stock": 0,
+      "description": "La paleta de cejas más completa para lograr acabados profesionales, cuenta con 8 tonos versátiles diseñados para adaptarse a todo tipo de cejas y tonos de piel. Incluye 2 betunes y 6 sombras que pueden usarse solos o mezclarse entre sí para crear el tono perfecto.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
