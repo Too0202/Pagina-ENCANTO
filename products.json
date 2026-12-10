@@ -1573,6 +1573,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6648",
+      "supplierId": "6648",
+      "supplierName": "Lapiz Doble Para Cejas Ani-K Light T01",
+      "name": "Lapiz Doble Para Cejas Ani-K Light T01",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Ani-K",
+      "price": 16000,
+      "image": "img/1796930621136.jpg",
+      "stock": 0,
+      "description": "Doble Punta para Ceja. ideal para realizar tus cejas orgánicas o naturales y rellenar pelo a pelo gracias a su punta tipo lápiz",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
