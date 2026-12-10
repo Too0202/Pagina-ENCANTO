@@ -1525,6 +1525,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6303",
+      "supplierId": "6303",
+      "supplierName": "Lápiz Delineador Profesional Samy Café Oscuro",
+      "name": "Lápiz Delineador Profesional Samy Café Oscuro",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Samy",
+      "price": 10000,
+      "image": "img/1796929888834.jpg",
+      "stock": 0,
+      "description": "Lápiz delineador para cejas que permite trazos finos, precisos y un cubrimiento perfecto. Textura suave y alta pigmentación.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
