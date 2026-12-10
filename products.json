@@ -1892,6 +1892,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6336",
+      "supplierId": "6336",
+      "supplierName": "Pomada Focus Atenea Blondie",
+      "name": "Pomada Focus Atenea Blondie",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Atenea",
+      "price": 26000,
+      "image": "img/1796936255178.jpg",
+      "stock": 0,
+      "description": "Pomada para cejas de larga duración de la línea Focus de Atenea, para rellenar, dar color y definir tus cejas. Pote de 5,2 g, en 4 tonos.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
