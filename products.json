@@ -1924,6 +1924,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-10T21:06:44.674Z",
       "available": true
+    },
+    {
+      "id": "p4989",
+      "supplierId": "4989",
+      "supplierName": "Serum Hidratante Cejas Y Pestañas Lula",
+      "name": "Serum Hidratante Cejas Y Pestañas Lula",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Lula",
+      "price": 26000,
+      "image": "img/1796937093322.jpg",
+      "stock": 0,
+      "description": "Líquido hidratante de textura ligera para cejas y pestañas, de Lula Beauty. Con activos humectantes y péptidos, ideal para tu rutina de noche.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
