@@ -1669,6 +1669,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p3468",
+      "supplierId": "3468",
+      "supplierName": "Maquillaje Cremoso Cejas Samy 01 Claro",
+      "name": "Maquillaje Cremoso Cejas Samy 01 Claro",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Samy",
+      "price": 14000,
+      "image": "img/1796934141835.jpg",
+      "stock": 0,
+      "description": "Pomada o crema con pigmentos minerales y filtro solar pensada para delinear, rellenar y dar forma de manera natural",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
