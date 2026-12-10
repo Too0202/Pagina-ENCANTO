@@ -12,7 +12,7 @@
   const MAX_QTY = 99;
   const PAGE = 48;
 
-  const state = { products: [], f: emptyFilters(), sort: "destacados", shown: PAGE };
+  const state = { products: [], f: emptyFilters(), sort: "recientes", shown: PAGE };
   function emptyFilters() { return { c: "", s: "", b: [], min: "", max: "", q: "", a: false, t: "" }; }
 
   const money = (n) =>
@@ -163,7 +163,7 @@
     const l = list.slice();
     if (state.sort === "precio-asc") l.sort((a, b) => a.price - b.price);
     else if (state.sort === "precio-desc") l.sort((a, b) => b.price - a.price);
-    else if (state.sort === "recientes") l.sort((a, b) => b._i - a._i);
+    else if (state.sort === "recientes") l.sort((a, b) => Number(!isAvailable(a)) - Number(!isAvailable(b)) || b._i - a._i); // lo último agregado primero; agotados al final
     else if (state.sort === "antiguos") l.sort((a, b) => a._i - b._i);
     else if (state.sort === "nombre") l.sort((a, b) => a.name.localeCompare(b.name, S.locale || "es"));
     else l.sort((a, b) => Number(!isAvailable(a)) - Number(!isAvailable(b))); // disponibles primero
@@ -477,7 +477,7 @@
   /* ---------- promociones, kits y categorías destacadas ---------- */
   function renderHighlights() {
     const host = $("highlights");
-    if (activeTags().length || state.sort !== "destacados") { host.innerHTML = ""; return; }
+    if (activeTags().length || !["recientes", "destacados"].includes(state.sort)) { host.innerHTML = ""; return; }
     const base = baseProducts().filter(isAvailable);
     const strip = (title, list, t) => list.length
       ? `<section class="strip" aria-label="${title}"><div class="strip-head"><h2>${title}</h2><button class="link" type="button" data-set-t-link="${t}">Ver todo</button></div><div class="strip-row">${list.slice(0, 12).map(card).join("")}</div></section>` : "";
