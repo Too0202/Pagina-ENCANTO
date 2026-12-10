@@ -1685,6 +1685,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p3470",
+      "supplierId": "3470",
+      "supplierName": "Maquillaje Cremoso Cejas Samy 02 Medio",
+      "name": "Maquillaje Cremoso Cejas Samy 02 Medio",
+      "category": "Cejas",
+      "subcategory": "Cejas",
+      "brand": "Samy",
+      "price": 14000,
+      "image": "img/1796934280192.jpg",
+      "stock": 0,
+      "description": "Pomada o crema con pigmentos minerales y filtro solar pensada para delinear, rellenar y dar forma de manera natural",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
