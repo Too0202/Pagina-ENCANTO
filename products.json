@@ -2338,6 +2338,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p110",
+      "supplierId": "110",
+      "supplierName": "Agua Micelar Garnier Todo En 1 x 400ml",
+      "name": "Agua Micelar Garnier Todo En 1 x 400ml",
+      "category": "SKINCARE",
+      "subcategory": "Limpieza",
+      "brand": "Garnier",
+      "price": 35000,
+      "image": "img/1797279769111.jpg",
+      "stock": 0,
+      "description": "Desmaquilla, Limpia y Tonifica tu rostro. Para todo tipo de piel, incluyendo las sensibles.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
