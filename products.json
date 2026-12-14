@@ -2370,6 +2370,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p112",
+      "supplierId": "112",
+      "supplierName": "Agua Micelar Garnier Vitamina C X 400Ml",
+      "name": "Agua Micelar Garnier Vitamina C X 400Ml",
+      "category": "SKINCARE",
+      "subcategory": "Limpieza",
+      "brand": "Garnier",
+      "price": 36000,
+      "image": "img/1797283310606.jpg",
+      "stock": 0,
+      "description": "Limpia, desmaquilla (rostro, ojos y labios) y unifica el tono sin enjuague",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
