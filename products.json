@@ -2195,6 +2195,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7259",
+      "supplierId": "7259",
+      "supplierName": "Acondicionador Con Argan x 30ml Anyeluz",
+      "name": "Acondicionador Con Argan x 30ml Anyeluz",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Anyeluz",
+      "price": 7000,
+      "image": "img/1797276425370.jpg",
+      "stock": 0,
+      "description": "El Acondicionador de Argán ayuda a preparar la fibra capilar, facilitando el desenredo y el peinado. Su fórmula con aceite de argán  aporta hidratación, suavidad y brillo, contribuyendo a mantener el cabello manejable, sedoso y con una apariencia saludable.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
