@@ -2052,6 +2052,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8417",
+      "supplierId": "8417",
+      "supplierName": "Aceite Capilar De Romero y Menta Anyeluz",
+      "name": "Aceite Capilar De Romero y Menta Anyeluz",
+      "category": "CAPILAR",
+      "subcategory": "Aceite Capilar",
+      "brand": "Anyeluz",
+      "price": 47000,
+      "image": "img/1797266549848.jpg",
+      "stock": 0,
+      "description": "Es un aceite capilar con romero, menta y biotina que ayuda a nutrir y fortalecer la fibra capilar, reduciendo el quiebre y mejorando la apariencia del cabello.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
