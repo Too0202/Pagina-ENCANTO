@@ -2163,6 +2163,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p10211",
+      "supplierId": "10211",
+      "supplierName": "Acondicionador CocoLia",
+      "name": "Acondicionador CocoLia",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "CocoLia",
+      "price": 35000,
+      "image": "img/1797274526839.jpg",
+      "stock": 0,
+      "description": "El Acondicionador con Aceite de Coco y Argán Cocolía es el aliado para dejar el cabello suave, sedoso y fácil de peinar después del shampoo. Su fórmula libre de parabenos y sin sal añadida acondiciona la fibra capilar, facilita el desenredo y mejora la manejabilidad, ayudando a que el cabello se sienta más suave desde el lavado.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
