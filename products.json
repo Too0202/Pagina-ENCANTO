@@ -1987,6 +1987,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-14T12:00:10.598Z",
       "available": true
+    },
+    {
+      "id": "p8949",
+      "supplierId": "8949",
+      "supplierName": "Chispitas De Luna Green Glow Vive Beauty",
+      "name": "Chispitas De Luna Green Glow Vive Beauty",
+      "category": "CORPORALES",
+      "subcategory": "Splash Corporal",
+      "brand": "Vive Beauty",
+      "price": 26000,
+      "image": "img/1797265623208.jpg",
+      "stock": 0,
+      "description": "Brillo y un aroma cítrico, fresco y revitalizante en un solo paso.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
