@@ -2322,6 +2322,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p108",
+      "supplierId": "108",
+      "supplierName": "Agua Micelar Garnier De Rosas X 400Ml",
+      "name": "Agua Micelar Garnier De Rosas X 400Ml",
+      "category": "SKINCARE",
+      "subcategory": "Limpieza",
+      "brand": "Garnier",
+      "price": 37000,
+      "image": "img/1797279659382.jpg",
+      "stock": 0,
+      "description": "El Agua Micelar de Rosas de Garnier Skin Active es un desmaquillante facial de 400 ml diseñado para limpiar, desmaquillar e iluminar el rostro en un solo paso, sin necesidad de enjuague. Actúa mediante tecnología de micelas que funcionan como pequeños imanes, capaces de atrapar suciedad, impurezas y maquillaje de forma efectiva y sin esfuerzo. Está especialmente indicada para pieles opacas, cansadas y apagadas que necesitan recuperar luminosidad, aunque es apta para todo tipo de piel, incluso las más sensibles. Su uso regular puede contribuir a que el rostro luzca más vivo, hidratado y libre de residuos, sin dejar sensación de tirantez. Gracias a su textura suave y acción gentil, puede aplicarse en el rostro, labios y zona de los ojos. Recomendada tanto para la rutina de la mañana como para la de la noche.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
