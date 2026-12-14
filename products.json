@@ -39,14 +39,15 @@
       "supplierName": "Acondicionador  Linea Profesional Anyeluz x 800ml",
       "name": "Acondicionador  Linea Profesional Anyeluz x 800ml",
       "category": "Cuidado Capilar",
-      "price": 80000,
+      "price": 75000,
       "image": "https://sysvariedades.com.co/sistema/public/images/uploads/products/1783443514_acf212210afb5e5b0d8c.jpg?v=1794500212289",
       "available": true,
       "lastChecked": "2026-12-14T12:00:10.598Z",
       "supplierAvailable": true,
       "subcategory": "Acondicionador",
       "brand": "Anyeluz",
-      "stock": 0
+      "stock": 0,
+      "description": "El Acondicionador Reparación, Restauración y Brillo Anyeluz® está formulado para complementar el cuidado del cabello después del lavado, ayudando a acondicionar la fibra capilar y mejorar su apariencia."
     },
     {
       "id": "p8",
