@@ -2035,6 +2035,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p10193",
+      "supplierId": "10193",
+      "supplierName": "Chispitas De Luna Soft Berry Vive Beauty",
+      "name": "Chispitas De Luna Soft Berry Vive Beauty",
+      "category": "CORPORALES",
+      "subcategory": "Splash Corporal",
+      "brand": "Vive Beauty",
+      "price": 26000,
+      "image": "img/1797266134039.jpg",
+      "stock": 0,
+      "description": "Brillo y un aroma dulce a fresa, frambuesa y notas dulces en un solo paso.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
