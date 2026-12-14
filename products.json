@@ -2099,6 +2099,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p33",
+      "supplierId": "33",
+      "supplierName": "Acondicionador Anyeluz x 100ml",
+      "name": "Acondicionador Anyeluz x 100ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Anyeluz",
+      "price": 16000,
+      "image": "img/1797267068818.jpg",
+      "stock": 0,
+      "description": "Acondicionador de Argán y Aloe Vera cuenta con extractos de aloe vera y ginseng que mejoran las propiedades naturales del cabello dejándolo sedoso, revitalizado y fácil para peinar. Restablece la hidrofobicidad y es recomendado para todo tipo de cabello.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
