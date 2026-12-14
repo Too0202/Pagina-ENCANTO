@@ -2211,6 +2211,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p45",
+      "supplierId": "45",
+      "supplierName": "Acondicionador Con Banano Anyeluz x 500ml",
+      "name": "Acondicionador Con Banano Anyeluz x 500ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Anyeluz",
+      "price": 37000,
+      "image": "img/1797277749245.jpg",
+      "stock": 0,
+      "description": "El Acondicionador con Banano Anyeluz ayuda a nutrir, hidratar y fortalecer la fibra capilar, facilitando el desenredado y el peinado. Su fórmula con extracto de banano y aceite de oliva aporta suavidad y brillo, mientras contribuye a mejorar la resistencia al quiebre y a mantener el cabello manejable, sedoso y con una apariencia saludable.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
