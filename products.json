@@ -2259,6 +2259,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8795",
+      "supplierId": "8795",
+      "supplierName": "Acondicionador Control Caspa La Pocion",
+      "name": "Acondicionador Control Caspa La Pocion",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "La Pocion",
+      "price": 41000,
+      "image": "img/1797278652909.jpg",
+      "stock": 0,
+      "description": "Es un acondicionador capilar diseñado para complementar la rutina Control Caspa POCIÓN+ después del shampoo. Su fórmula acondicionadora ayuda a desenredar el cabello, aportar suavidad y mejorar la manejabilidad sin dejar una sensación pesada. Además, contribuye a mantener el equilibrio del cuero cabelludo y brinda una sensación de frescura y confort.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
