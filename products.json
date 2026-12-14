@@ -2354,6 +2354,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p111",
+      "supplierId": "111",
+      "supplierName": "Agua Micelar Garnier Vitamina C x 100ml",
+      "name": "Agua Micelar Garnier Vitamina C x 100ml",
+      "category": "SKINCARE",
+      "subcategory": "Limpieza",
+      "brand": "Garnier",
+      "price": 16000,
+      "image": "img/1797282869517.jpg",
+      "stock": 0,
+      "description": "El agua Micelar con vitamina C, desmaquilla, limpia y unifica el tono de tu rostro en un solo gesto y sin enjuague.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
