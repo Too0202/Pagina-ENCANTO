@@ -2147,6 +2147,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8961",
+      "supplierId": "8961",
+      "supplierName": "Acondicionador Chocolate Rosado Lluvia De Estrellas",
+      "name": "Acondicionador Chocolate Rosado Lluvia De Estrellas",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Lluvia de Estrellas",
+      "price": 38000,
+      "image": "img/1797268117778.jpg",
+      "stock": 0,
+      "description": "Su textura ultra cremosa ayuda a desenredar al instante, mientras aporta hidratación, suavidad y un brillo increíble para dejar el cabello más sedoso, manejable y lleno de vida. Y, obvio, con un aroma dulce y delicioso que te acompañará durante todo el día",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
