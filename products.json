@@ -2084,6 +2084,21 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p32",
+      "supplierId": "32",
+      "supplierName": "Acondicionador Algodon y Coco x 500ml Ole Capilar",
+      "name": "Acondicionador Algodon y Coco x 500ml Ole Capilar",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "price": 35000,
+      "image": "img/1797266956463.jpg",
+      "stock": 0,
+      "description": "Un acondicionador de textura ligera que hidrata intensamente sin dejar residuos ni sensación pesada. Ideal para quienes buscan suavidad, brillo y desenredo",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
