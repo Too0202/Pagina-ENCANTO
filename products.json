@@ -2003,6 +2003,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8947",
+      "supplierId": "8947",
+      "supplierName": "Chispitas De Luna Mango Pop Vive Beauty",
+      "name": "Chispitas De Luna Mango Pop Vive Beauty",
+      "category": "CORPORALES",
+      "subcategory": "Splash Corporal",
+      "brand": "Vive Beauty",
+      "price": 26000,
+      "image": "img/1797265797910.jpg",
+      "stock": 0,
+      "description": "Brillo y un aroma tropical y dulce a mango en un solo paso.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
