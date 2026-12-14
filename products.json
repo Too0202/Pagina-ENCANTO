@@ -2306,6 +2306,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9603",
+      "supplierId": "9603",
+      "supplierName": "Acondicionador Crecimiento y Caida La Pocion",
+      "name": "Acondicionador Crecimiento y Caida La Pocion",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "La Pocion",
+      "price": 40000,
+      "image": "img/1797279331025.jpg",
+      "stock": 0,
+      "description": "Es un Tratamiento Acondicionador Anti-Caída que sella, repara y protege la fibra capilar sin dejar sensación pesada. Su fórmula combina proteínas y múltiples ingredientes que fortalecen el cabello desde la cutícula, reduciendo la caida y devolviendo su elasticidad, suavidad y manejabilidad desde el primer uso. Brinda un 97% menos caída y 3X más crecimiento.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
