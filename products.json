@@ -2115,6 +2115,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p35",
+      "supplierId": "35",
+      "supplierName": "Acondicionador Argan Y Aloe Vera Anyeluz x 500ml",
+      "name": "Acondicionador Argan Y Aloe Vera Anyeluz x 500ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Anyeluz",
+      "price": 37000,
+      "image": "img/1797267215800.jpg",
+      "stock": 0,
+      "description": "El Acondicionador de Argán, Aloe Vera y Ginseng Anyeluz ayuda a preparar la fibra capilar, facilitando el desenredo y el peinado. Su fórmula con aceite de argán, aloe vera y ginseng aporta hidratación, suavidad y brillo, contribuyendo a mantener el cabello manejable, sedoso y con una apariencia saludable.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
