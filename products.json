@@ -2386,6 +2386,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p113",
+      "supplierId": "113",
+      "supplierName": "Agua Micelar Girly",
+      "name": "Agua Micelar Girly",
+      "category": "SKINCARE",
+      "subcategory": "Limpieza",
+      "brand": "Girly",
+      "price": 33000,
+      "image": "img/1797285160306.jpg",
+      "stock": 0,
+      "description": "Agua micelar desmaquillante a base de micelas altamente limpiadoras. Remueve el maquillaje del rostro, los labios y los ojos, y deja tu piel suave, limpia e hidratada. Libre de alcohol, parabenos y fragancias.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
