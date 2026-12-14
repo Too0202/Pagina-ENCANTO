@@ -2179,6 +2179,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p40",
+      "supplierId": "40",
+      "supplierName": "Acondicionador Color Protection Recamier x 1000ml",
+      "name": "Acondicionador Color Protection Recamier x 1000ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Recamier",
+      "price": 59000,
+      "image": "img/1797274716365.jpg",
+      "stock": 0,
+      "description": "Cuida tu cabello con el acondicionador Salon In de Recamier. Hidratación profunda, keratina y reparación para un cabello suave y saludable.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
