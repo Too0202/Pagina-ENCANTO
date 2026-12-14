@@ -2275,6 +2275,21 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p49",
+      "supplierId": "49",
+      "supplierName": "Acondicionador Control Caspa Magic Hair X 500Ml",
+      "name": "Acondicionador Control Caspa Magic Hair X 500Ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "price": 34976,
+      "image": "img/1797278822051.jpg",
+      "stock": 0,
+      "description": "Neutraliza y controla eficazmente la descamación del cuero cabelludo, previniendo su reaparición.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
