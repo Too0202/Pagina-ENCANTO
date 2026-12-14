@@ -2243,6 +2243,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p48",
+      "supplierId": "48",
+      "supplierName": "Acondicionador Con Romero Anyeluz x 500ml",
+      "name": "Acondicionador Con Romero Anyeluz x 500ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Anyeluz",
+      "price": 37000,
+      "image": "img/1797278206584.jpg",
+      "stock": 0,
+      "description": "El Acondicionador con Romero ayuda a hidratar y acondicionar la fibra capilar. Su fórmula con ácido hialurónico y extractos naturales aporta suavidad y brillo, facilita el desenredo y el peinado, y contribuye a mejorar la apariencia del cabello, dejándolo más manejable y con una apariencia saludable.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
