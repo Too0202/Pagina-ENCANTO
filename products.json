@@ -2131,6 +2131,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-14T16:54:54.295Z",
       "available": true
+    },
+    {
+      "id": "p38",
+      "supplierId": "38",
+      "supplierName": "Acondicionador Cebolla X 425Ml Lissia",
+      "name": "Acondicionador Cebolla X 425Ml Lissia",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Lissia",
+      "price": 14000,
+      "image": "img/1797267907664.jpg",
+      "stock": 0,
+      "description": "Acondicionador Cebolla X 425Ml Lissia",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
