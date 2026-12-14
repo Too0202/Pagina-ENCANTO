@@ -2019,6 +2019,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p10192",
+      "supplierId": "10192",
+      "supplierName": "Chispitas De Luna Roses Vive Beauty",
+      "name": "Chispitas De Luna Roses Vive Beauty",
+      "category": "CORPORALES",
+      "subcategory": "Splash Corporal",
+      "brand": "Vive Beauty",
+      "price": 26000,
+      "image": "img/1797265961923.jpg",
+      "stock": 0,
+      "description": "Brillo y un aroma floral y elegante a rosas, jazmín y ámbar en un solo paso.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
