@@ -2290,6 +2290,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p51",
+      "supplierId": "51",
+      "supplierName": "Acondicionador Crecimiento Para Cabellos Secos Magic Hair X 500Ml",
+      "name": "Acondicionador Crecimiento Para Cabellos Secos Magic Hair X 500Ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Magic Hair",
+      "price": 37000,
+      "image": "img/1797279083163.jpg",
+      "stock": 0,
+      "description": "El Acondicionador Crecimiento Para Cabellos Secos Magic Hair (500 ml) está formulado sin sal ni parabenos para hidratar hebras resecas y apoyar el crecimiento capilar",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
