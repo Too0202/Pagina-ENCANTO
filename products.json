@@ -2770,6 +2770,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p964",
+      "supplierId": "964",
+      "supplierName": "Bruma Facial Con Acido Hialuronico Miis Cosmetics",
+      "name": "Bruma Facial Con Acido Hialuronico Miis Cosmetics",
+      "category": "SKINCARE",
+      "subcategory": "Hidratantes",
+      "brand": "Miis Cosmetics",
+      "price": 25000,
+      "image": "img/1797347773541.jpg",
+      "stock": 0,
+      "description": "Enriquecida con ácido hialurónico, centella asiática y niacinamida, aporta hidratación instantánea, ayuda a calmar la piel y realza su luminosidad natural.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
