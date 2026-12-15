@@ -2626,6 +2626,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p68",
+      "supplierId": "68",
+      "supplierName": "Acondicionador Kids Rizos Perfectos Leche Pal Pelo x 440ml",
+      "name": "Acondicionador Kids Rizos Perfectos Leche Pal Pelo x 440ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Leche Pal Pelo",
+      "price": 40000,
+      "image": "img/1797345578565.jpg",
+      "stock": 0,
+      "description": "El Acondicionador Kids Rizos Perfectos Leche Pal Pelo (440 ml) es un acondicionador infantil diseñado para desenredar, hidratar y suavizar cabellos ondulados, rizados y crespos sin apelmazar.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
