@@ -2466,6 +2466,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p58",
+      "supplierId": "58",
+      "supplierName": "Acondicionador Embrion De Pato X 850Ml Lissia",
+      "name": "Acondicionador Embrion De Pato X 850Ml Lissia",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Lissia",
+      "price": 22000,
+      "image": "img/1797343566274.jpg",
+      "stock": 0,
+      "description": "Está diseñado para hidratar, fortalecer y ayudar a recuperar el cabello seco o maltratado, aportando suavidad, brillo y manejabilidad",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
