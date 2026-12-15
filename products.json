@@ -2722,6 +2722,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p118",
+      "supplierId": "118",
+      "supplierName": "Agua Micelar Samy x 260ml",
+      "name": "Agua Micelar Samy x 260ml",
+      "category": "SKINCARE",
+      "subcategory": "Limpieza",
+      "brand": "Samy",
+      "price": 17000,
+      "image": "img/1797346822732.jpg",
+      "stock": 0,
+      "description": "Ayuda a limpiar y remover el maquillaje de rostro, ojos y labios, además de las impurezas que se acumulan en la piel durante el día.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
