@@ -2658,6 +2658,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p73",
+      "supplierId": "73",
+      "supplierName": "Acondicionador Liss Control Recamier x 1000ml",
+      "name": "Acondicionador Liss Control Recamier x 1000ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Recamier",
+      "price": 65000,
+      "image": "img/1797346212574.jpg",
+      "stock": 0,
+      "description": "El Acondicionador Liss Control Salon In de Recamier (1000 ml) es un acondicionador en formato de 1 litro pensado para controlar el frizz, facilitar el desenredo y mantener el cabello liso o alisado más disciplinado y suave.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
