@@ -2738,6 +2738,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p10069",
+      "supplierId": "10069",
+      "supplierName": "Agua Termal Hydromontoc x 100ml",
+      "name": "Agua Termal Hydromontoc x 100ml",
+      "category": "SKINCARE",
+      "subcategory": "Limpieza",
+      "brand": "Montoc",
+      "price": 30000,
+      "image": "img/1797347078761.jpg",
+      "stock": 0,
+      "description": "Un mist ligero y refrescante para tu rostro y tu cuerpo. Combina agua termal de Jeju con ácido hialurónico, aloe vera y agua de rosas para hidratar tu piel y dejarla fresca, luminosa y con una sensación de confort.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
