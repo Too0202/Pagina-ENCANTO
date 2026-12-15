@@ -2818,6 +2818,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p973",
+      "supplierId": "973",
+      "supplierName": "Bye Bye Brillo Bloomshell",
+      "name": "Bye Bye Brillo Bloomshell",
+      "category": "SKINCARE",
+      "subcategory": "Papeletas Anti-brillo",
+      "brand": "Bloomshell",
+      "price": 15000,
+      "image": "img/1797349372165.jpg",
+      "stock": 0,
+      "description": "Desde que descubrí Bloomshell no he vuelto a comprar otra marca de base. La textura es liviana, dura todo el día y el envío llegó súper rápido.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
