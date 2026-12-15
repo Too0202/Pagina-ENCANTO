@@ -2546,6 +2546,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9323",
+      "supplierId": "9323",
+      "supplierName": "Acondicionador Herbal Milagros x 450ml",
+      "name": "Acondicionador Herbal Milagros x 450ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Milagros",
+      "price": 36000,
+      "image": "img/1797344413910.jpg",
+      "stock": 0,
+      "description": "Una formulación que fortalece y reparar los cabellos alisados, decolorados, tratados químicamente y tinturados, gracias a su exclusiva mezcla de aminoácidos, extractos de arroz y romero que ayuda también a disminuir la caída. Cabello suave, sedoso y vital. Facilita el desenredado hasta 16 veces más en cabello húmedo y 9 veces más en seco, mientras sus acondicionadores de alto rendimiento previenen y combaten el frizz.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
