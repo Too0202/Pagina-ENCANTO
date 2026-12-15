@@ -2594,6 +2594,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p66",
+      "supplierId": "66",
+      "supplierName": "Acondicionador Kids Kaba x 230ml",
+      "name": "Acondicionador Kids Kaba x 230ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Kaba",
+      "price": 38000,
+      "image": "img/1797345282772.jpg",
+      "stock": 0,
+      "description": "El Acondicionador Kids Kaba está pensado para facilitar el desenredo, reducir los tirones y aportar suavidad e hidratación al cabello infantil sin irritar el cuero cabelludo.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
