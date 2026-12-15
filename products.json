@@ -2434,6 +2434,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8170",
+      "supplierId": "8170",
+      "supplierName": "Acondicionador De Litro Prevent+ Romero y Quina",
+      "name": "Acondicionador De Litro Prevent+ Romero y Quina",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Herbacol",
+      "price": 42000,
+      "image": "img/1797342108388.jpg",
+      "stock": 0,
+      "description": "Acondicionador Prevent PLUS de Herbacol fortalece, hidrata y revitaliza el cabello débil o con caída, reduce frizz y quiebre con romero y quina.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
