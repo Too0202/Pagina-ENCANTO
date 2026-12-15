@@ -2942,6 +2942,31 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p988",
+      "supplierId": "988",
+      "supplierName": "Caja Facial De Rosas Ah Bioaqua",
+      "name": "Caja Facial De Rosas Ah Bioaqua",
+      "category": "SKINCARE",
+      "subcategory": "Cuidado Facial",
+      "brand": "Bioaqua",
+      "price": 47000,
+      "image": "img/1797355099711.jpg",
+      "stock": 0,
+      "description": "El Ácido Hialurónico y la esencia de rosas ayuda a aumentar la hidratación y mejora la elasticidad, además fortalece la piel. Entre sus propiedades más importantes destaca su capacidad para atraer y retener el agua.",
+      "kit": true,
+      "includes": [
+        "• Limpiador / jabón facial (100 g) para limpiar impurezas o maquillaje.",
+        "• Tónico (100 ml) para refrescar y preparar la piel.",
+        "• Loción facial (100 ml o 100 g) para aportar hidratación ligera.",
+        "• Sérum facial (30 ml) concentrado hidratante.",
+        "• Contorno de ojos (20 g).",
+        "• Crema hidratante (50 g o 100 ml) para sellar la hidratación."
+      ],
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
