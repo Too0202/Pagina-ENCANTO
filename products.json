@@ -2802,6 +2802,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7864",
+      "supplierId": "7864",
+      "supplierName": "Bruma Facial Hidratante + Detox Dolce Bella x 80ml",
+      "name": "Bruma Facial Hidratante + Detox Dolce Bella x 80ml",
+      "category": "SKINCARE",
+      "subcategory": "Hidratantes",
+      "brand": "Dolce Bella",
+      "price": 27000,
+      "image": "img/1797349213938.jpg",
+      "stock": 0,
+      "description": "Es un spray facial refrescante diseñado para hidratar, revitalizar la piel y reactivar los productos o el maquillaje ya aplicados a lo largo del día.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
