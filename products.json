@@ -2482,6 +2482,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p59",
+      "supplierId": "59",
+      "supplierName": "Acondicionador Equino X 425Ml Lissia",
+      "name": "Acondicionador Equino X 425Ml Lissia",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Lissia",
+      "price": 17000,
+      "image": "img/1797343700157.jpg",
+      "stock": 0,
+      "description": "Un bálsamo acondicionador con la combinación perfecta entre humectantes y extractos naturales que le brindaran vitalidad y brillo a tu cabello especialmente si se encuentra fuertemente maltratado, devolviéndole sus propiedades naturales y evitando la caída.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
