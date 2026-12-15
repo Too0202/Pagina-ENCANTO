@@ -2418,6 +2418,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7879",
+      "supplierId": "7879",
+      "supplierName": "Acondicionador De Jengibre x 500ml Ole Capilar",
+      "name": "Acondicionador De Jengibre x 500ml Ole Capilar",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Olé",
+      "price": 35000,
+      "image": "img/1797341990519.jpg",
+      "stock": 0,
+      "description": "Acondicionador ligero pensado para cabello graso, mixto o de baja porosidad que se engrasa rápido y necesita hidratación sin sensación pesada",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
