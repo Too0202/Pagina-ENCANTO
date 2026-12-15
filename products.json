@@ -2642,6 +2642,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9753",
+      "supplierId": "9753",
+      "supplierName": "Acondicionador Linea Reparacion y Restauracion Anyeluz",
+      "name": "Acondicionador Linea Reparacion y Restauracion Anyeluz",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Anyeluz",
+      "price": 66000,
+      "image": "img/1797345959216.jpg",
+      "stock": 0,
+      "description": "El Acondicionador Reparación, Restauración y Brillo Línea Profesional de Anyeluz (presentación de 700 ml) está pensado para cabellos secos, ásperos, maltratados o que han pasado por tintes, decoloraciones, alisados o uso frecuente de calor",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
