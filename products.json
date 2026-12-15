@@ -2514,6 +2514,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p61",
+      "supplierId": "61",
+      "supplierName": "Acondicionador Green Forest Recamier x 1000ml",
+      "name": "Acondicionador Green Forest Recamier x 1000ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Recamier",
+      "price": 65000,
+      "image": "img/1797344070130.jpg",
+      "stock": 0,
+      "description": "El Acondicionador Green Forest Salon In de Recamier (1000 ml) es un acondicionador desenredante y nutritivo de base botánica (hasta 95 % de ingredientes de origen natural, sin sal y libre de sulfatos).",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
