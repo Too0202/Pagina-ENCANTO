@@ -2610,6 +2610,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p67",
+      "supplierId": "67",
+      "supplierName": "Acondicionador Kids La Pocion",
+      "name": "Acondicionador Kids La Pocion",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "La Pocion",
+      "price": 36000,
+      "image": "img/1797345452279.jpg",
+      "stock": 0,
+      "description": "El Acondicionador Poción Kids es el complemento ideal del shampoo infantil. Diseñado para brindar hidratación, brillo y suavidad sin dejar sensación pesada, facilita el peinado sin tirones y protege la fibra capilar de los más pequeños. Su fórmula anti-nudos, libre de tóxicos, parabenos y siliconas, cuida el cabello infantil con la delicadeza que merece.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
