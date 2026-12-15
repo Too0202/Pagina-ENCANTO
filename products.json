@@ -2674,6 +2674,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p75",
+      "supplierId": "75",
+      "supplierName": "Acondicionador Mano De Res X 425 Ml Lissia",
+      "name": "Acondicionador Mano De Res X 425 Ml Lissia",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Lissia",
+      "price": 15000,
+      "image": "img/1797346331523.jpg",
+      "stock": 0,
+      "description": "Experimenta un Bálsamo con Mano de Res que hidrata y acondiciona, recuperando los cabellos muy secos ayudándoles a devolver su belleza natural.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
