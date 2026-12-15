@@ -2562,6 +2562,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p62",
+      "supplierId": "62",
+      "supplierName": "Acondicionador Hydra Repair Recamier x 1000ml",
+      "name": "Acondicionador Hydra Repair Recamier x 1000ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Recamier",
+      "price": 65000,
+      "image": "img/1797344617640.jpg",
+      "stock": 0,
+      "description": "El Acondicionador Salon In Hydra Repair de Recamier (1000 ml) está pensado para hidratar, desenredar y restaurar cabellos secos, dañados, quebradizos o con procesos químicos. Su fórmula combina aceite de argán y aminoácidos para aportar suavidad, brillo y control del frizz sin apelmazar.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
