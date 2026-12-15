@@ -2402,6 +2402,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-15T09:43:39.361Z",
       "available": true
+    },
+    {
+      "id": "p53",
+      "supplierId": "53",
+      "supplierName": "Acondicionador De Ginseng Anyeluz x 500ml",
+      "name": "Acondicionador De Ginseng Anyeluz x 500ml",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Anyeluz",
+      "price": 36000,
+      "image": "img/1797341770087.jpg",
+      "stock": 0,
+      "description": "El Acondicionador con Ginseng Anyeluz ayuda a fortalecer la fibra capilar y mejorar su resistencia al quiebre, dejando el cabello suave, brillante y manejable.\n\nSu fórmula con ginseng, aloe vera, vitamina E y pantenol contribuye a mejorar la apariencia del cabello débil y quebradizo, mientras ayuda a mantenerlo acondicionado desde la raíz hasta las puntas.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
