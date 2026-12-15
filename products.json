@@ -2706,6 +2706,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p116",
+      "supplierId": "116",
+      "supplierName": "Agua Micelar Samy x 125ml",
+      "name": "Agua Micelar Samy x 125ml",
+      "category": "SKINCARE",
+      "subcategory": "Limpieza",
+      "brand": "Samy",
+      "price": 11000,
+      "image": "img/1797346724407.jpg",
+      "stock": 0,
+      "description": "Ayuda a limpiar y remover el maquillaje del rostro, ojos y labios, además de la impurezas que se acumulan en la piel durante el día.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
