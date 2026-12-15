@@ -2578,6 +2578,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p65",
+      "supplierId": "65",
+      "supplierName": "Acondicionador Jarabe De Mango x 500ml Ole Capilar",
+      "name": "Acondicionador Jarabe De Mango x 500ml Ole Capilar",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Olé",
+      "price": 37000,
+      "image": "img/1797344732722.jpg",
+      "stock": 0,
+      "description": "El Acondicionador Capilar Jarabe de Mango Protección Long Lasting (500 ml) de Olé Capilar está pensado para hidratar y reparar cabello maltratado por tintes, decoloraciones, procesos químicos o herramientas de calor",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
