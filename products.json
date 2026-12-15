@@ -3016,6 +3016,31 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p992",
+      "supplierId": "992",
+      "supplierName": "Caja Facial Vitamina C Bioaqua",
+      "name": "Caja Facial Vitamina C Bioaqua -Hidratación y Revitalización",
+      "category": "SKINCARE",
+      "subcategory": "Cuidado Facial",
+      "brand": "Bioaqua",
+      "price": 45000,
+      "image": "img/1797365976790.jpg",
+      "stock": 0,
+      "description": "El Kit Vitamina C Bioaqua en Estuche de Lujo es un tratamiento facial completo diseñado para iluminar, revitalizar y unificar el tono de la piel. Cada producto está formulado con Vitamina C estabilizada y antioxidantes que ayudan a combatir los signos del envejecimiento, mejoran la textura de la piel y aportan luminosidad.",
+      "kit": true,
+      "includes": [
+        "1 jabon 100 gr",
+        "1 contorno 20 gr",
+        "1 tonico 120 ml",
+        "1 crema 50gr",
+        "1 serum 15 ml",
+        "1 loción intensiva 120 ml"
+      ],
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
