@@ -2875,6 +2875,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p2508",
+      "supplierId": "2508",
+      "supplierName": "Caja Facial Anti Acne Bioaqua",
+      "name": "Caja Facial Anti Acne Bioaqua",
+      "category": "SKINCARE",
+      "subcategory": "Cuidado Facial",
+      "brand": "Bioaqua",
+      "price": 30000,
+      "image": "img/1797350363838.jpg",
+      "stock": 0,
+      "description": "La combinación de ingredientes activos en este kit permite una acción astringente y limpiadora, ayudando a reducir la inflamación y mejorar la textura de la piel. Con el uso regular, notarás una piel más clara, suave y saludable. Este kit es la elección perfecta para quienes desean un tratamiento efectivo y respetuoso con su piel.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
