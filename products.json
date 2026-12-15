@@ -2690,6 +2690,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p114",
+      "supplierId": "114",
+      "supplierName": "Agua Micelar Lula",
+      "name": "Agua Micelar Lula",
+      "category": "SKINCARE",
+      "subcategory": "Limpieza",
+      "brand": "Lula",
+      "price": 19000,
+      "image": "img/1797346558812.jpg",
+      "stock": 0,
+      "description": "Formulada con micelas inteligentes que actúan como imanes, esta agua micelar atrapa impurezas, maquillaje y exceso de grasa sin resecar la piel.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
