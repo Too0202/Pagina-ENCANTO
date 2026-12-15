@@ -3114,6 +3114,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8774",
+      "supplierId": "8774",
+      "supplierName": "Aceite Para Labios Lula T05",
+      "name": "Aceite Para Labios Lula T05",
+      "category": "LABIOS",
+      "subcategory": "Lip Oil",
+      "brand": "Lula",
+      "price": 16000,
+      "image": "img/1797367954433.jpg",
+      "stock": 0,
+      "description": "Su fórmula ligera combina hidratación, suavidad y un brillo espectacular en un solo paso. Aporta un sutil toque de color que realza naturalmente tus labios, dejándolos con un acabado luminoso, fresco y saludable durante todo el día.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
