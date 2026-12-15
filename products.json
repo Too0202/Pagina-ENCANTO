@@ -2498,6 +2498,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p60",
+      "supplierId": "60",
+      "supplierName": "Acondicionador Equino X 850Ml Lissia",
+      "name": "Acondicionador Equino X 850Ml Lissia",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Lissia",
+      "price": 25000,
+      "image": "img/1797343818344.jpg",
+      "stock": 0,
+      "description": "Es un acondicionador de uso diario enfocado en hidratar, aportar brillo y ayudar a controlar la caída y el quiebre en cabellos maltratados o con falta de vitalidad.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
