@@ -3066,6 +3066,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9106",
+      "supplierId": "9106",
+      "supplierName": "Labial Liquido Soft Matte Parisian T07 Samy",
+      "name": "Labial Liquido Soft Matte Parisian T07 Samy",
+      "category": "LABIOS",
+      "subcategory": "Labiales",
+      "brand": "Samy",
+      "price": 18000,
+      "image": "img/1797367196461.jpg",
+      "stock": 0,
+      "description": "Labial líquido mate con acabado aterciopelado tipo velvet. Su textura suave y cremosa se desliza fácilmente sobre los labios y deja un mate suave que se siente cómodo desde la primera aplicación. Su fórmula de alta cobertura no deja sensación pegajosa ni reseca los labios. Labios suaves, definidos y protagonistas durante todo el día.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
