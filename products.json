@@ -2983,6 +2983,39 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p991",
+      "supplierId": "991",
+      "supplierName": "Caja Facial Retinol Bioaqua",
+      "name": "Caja Facial Retinol Bioaqua",
+      "category": "SKINCARE",
+      "subcategory": "Cuidado Facial",
+      "brand": "Bioaqua",
+      "price": 45000,
+      "image": "img/1797358012496.jpg",
+      "stock": 0,
+      "description": "Estimula la producción de colágeno y ácido hialurónico, combate las arrugas, reduce el tamaño de los poros y aclara las manchas. El retinol es un derivado de la vitamina A que, aplicado de forma tópica, consigue tratar arrugas y manchas, así como mejorar la textura y el aspecto de la piel.",
+      "kit": true,
+      "includes": [
+        "JABÓN FACIAL 100g Limpia profundamente, eliminando impurezas y residuos de maquillaje, prepara la piel para absorber mejor los productos posteriores.",
+        "LOCIÓN 120 ml : Hidrata y nutre la piel sin dejar una sensación grasosa. Ayuda a mantener la piel suave y flexible",
+        "CONTORNO DE OJOS 20g : Reduce las ojeras y las bolas, hidrata la delicada piel alrededor de los ojos, y disminuye las líneas de expresión.",
+        "SERUM 30ml mantiene la piel hidratada y previene el envejecimiento prematuro",
+        "TÓNICO 80ml : Equilibra el PH de la piel, cierra los poros y elimina cualquier residuo que haya quedado después de la limpieza",
+        "CREMA 60g: Sella la humedad, proporcionando hidratación duradera y protección contra factores ambientales. suaviza y mejora las elasticidad de la piel.",
+        "PRECAUCIONES:",
+        "USAR INICIALMENTE 3 VECES A LA SEMANA (DÍA DE POR MEDIO). ÚNICAMENTE EN LAS NOCHES.",
+        "LAVAR BIEN EL ROSTRO AL DÍA SIGUIENTE DESPUÉS DE HABER APLICADO LOS PRODUCTOS, CON UNA JABÓN QUE",
+        "NO SEA DE RETINOL",
+        "NO USAR TODOS LOS PRODUCTOS AL MISMO TIEMPO, ALTERNALOS.",
+        "PROTEGER MUY BIEN LA PIEL DEL SOL. USAR PROTECCIÓN SOLAR MÍNIMO DOS VECES AL DÍA.",
+        "SE RECOMIENDA EN LAS MAÑANAS Y LAS NOCHES QUE NO SE USE EL PRODUCTO USAR ÁCIDO HIALURÓNICO PARA HIDRATAR LA PIEL.",
+        "SI TIENE PIEL SENSIBLE ABSTENGASE DE USAR ESTE PRODUCTO."
+      ],
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
