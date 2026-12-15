@@ -2786,6 +2786,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p966",
+      "supplierId": "966",
+      "supplierName": "Bruma Facial Girly",
+      "name": "Bruma Facial Girly",
+      "category": "SKINCARE",
+      "subcategory": "Hidratantes",
+      "brand": "Girly",
+      "price": 30000,
+      "image": "img/1797348049435.jpg",
+      "stock": 0,
+      "description": "Nuestra bruma facial aporta hidratación y luminosidad a la piel del rostro gracias a la combinación de alantoína, extracto de sandía y ácido hialurónico.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
