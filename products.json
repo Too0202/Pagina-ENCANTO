@@ -2834,6 +2834,31 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p978",
+      "supplierId": "978",
+      "supplierName": "Caja Facial Acido Hialuronico Bioaqua 8878",
+      "name": "Caja Facial Acido Hialuronico Bioaqua",
+      "category": "SKINCARE",
+      "subcategory": "Cuidado Facial",
+      "brand": "Bioaqua",
+      "price": 45000,
+      "image": "img/1797349900162.jpg",
+      "stock": 0,
+      "description": "El ácido hialurónico tiene una capacidad única para retener grandes cantidades de agua, lo que ayuda a hidratar y rellenar la piel desde las capas más profundas, mejorando la elasticidad y reduce la apariencia de líneas finas y arrugas. Aumentando la luminosidad.",
+      "kit": true,
+      "includes": [
+        "Limpiador calmante hidratante de ácido hialurónico/100g",
+        "Tónico reparador hidratante ácido hialurónico/120ml",
+        "Crema hidratante reparadora de ojos con ácido hialurónico/20g",
+        "Suero de hidratación intensiva de ácido hialurónico/30ml",
+        "Loción reparadora hidratante de ácido hialurónico/80ml",
+        "Crema reparadora hidratante ácido hialurónico/60g"
+      ],
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
