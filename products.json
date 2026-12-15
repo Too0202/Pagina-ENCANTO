@@ -2450,6 +2450,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p54",
+      "supplierId": "54",
+      "supplierName": "Acondicionador De Miel Click Hair",
+      "name": "Acondicionador De Miel Click Hair",
+      "category": "CAPILAR",
+      "subcategory": "Acondicionador",
+      "brand": "Click Hair",
+      "price": 42000,
+      "image": "img/1797342532590.jpg",
+      "stock": 0,
+      "description": "El Acondicionador de Miel de Click Hair deja el cabello súper suave y controla el frizz. Facilita el desenredado y sella la fibra capilar para dejar el cabello suave, manejable y con menos frizz. Ideal para cabellos secos, opacos o tratados químicamente que buscan recuperar su suavidad y brillo.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
