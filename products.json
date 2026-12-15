@@ -2754,6 +2754,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p475",
+      "supplierId": "475",
+      "supplierName": "Bloqueador Solar D'Luchi x 60ml",
+      "name": "Bloqueador Solar D'Luchi x 60ml",
+      "category": "SKINCARE",
+      "subcategory": "Protector Solar",
+      "brand": "D'Luchi",
+      "price": 32000,
+      "image": "img/1797347288412.jpg",
+      "stock": 0,
+      "description": "Previene el envejecimiento: Nuestro bloqueador solar 50 FPS a prueba de agua, ayuda a prevenir los daños solares y el envejecimiento prematuro.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
