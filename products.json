@@ -2967,6 +2967,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p990",
+      "supplierId": "990",
+      "supplierName": "Caja Facial Niacinamida Bioaqua",
+      "name": "Caja Facial Niacinamida Bioaqua",
+      "category": "SKINCARE",
+      "subcategory": "Cuidado Facial",
+      "brand": "Bioaqua",
+      "price": 47000,
+      "image": "img/1797355559740.jpg",
+      "stock": 0,
+      "description": "La Caja Facial de Niacinamida de Bioaqua (también conocida como Kit de Niacinamida / Nicotinamida Bioaqua) es un set de cuidado facial pensado para mejorar el tono desigual, aportar luminosidad y ayudar con el control del brillo y la textura, especialmente en pieles mixtas o grasas",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
