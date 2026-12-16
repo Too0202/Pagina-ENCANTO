@@ -3261,6 +3261,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p166",
+      "supplierId": "166",
+      "supplierName": "Bálsamo Labial Juicy Bomb Essence T01",
+      "name": "Bálsamo Labial Juicy Bomb Essence T01",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Essence",
+      "price": 17000,
+      "image": "img/1797437982815.jpg",
+      "stock": 0,
+      "description": "El Bálsamo Labial Essence Juicy Bomb Tono 01 One In A Melon es un bálsamo con acabado brillante y color coral suave, pensado para dar un toque fresco y frutal en el día a día",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
