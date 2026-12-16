@@ -3452,6 +3452,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p181",
+      "supplierId": "181",
+      "supplierName": "Balsamo Para Labios Samy  T02 Nude",
+      "name": "Balsamo Para Labios Samy  T02 Nude",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Samy",
+      "price": 15000,
+      "image": "img/1797446901268.jpg",
+      "stock": 0,
+      "description": "Bálsamo para labios que los nutre y los hidrata aportándoles un toque sutil de color y brillo.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
