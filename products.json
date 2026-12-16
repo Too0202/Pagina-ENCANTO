@@ -3881,6 +3881,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8968",
+      "supplierId": "8968",
+      "supplierName": "Brillo Gloss Princesas Ariel Trendy 2206 T02",
+      "name": "Brillo Gloss Princesas Ariel Trendy T02",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Trendy",
+      "price": 15000,
+      "image": "img/1797455480456.jpg",
+      "stock": 0,
+      "description": "Este gloss tiene un tono caramelo, con acabado brillante, suave y lleno de frescura",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
