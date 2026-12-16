@@ -3245,6 +3245,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p1806",
+      "supplierId": "1806",
+      "supplierName": "Emoliente Para Labios De Ana Maria",
+      "name": "Emoliente Para Labios De Ana Maria",
+      "category": "LABIOS",
+      "subcategory": "Tratamiento",
+      "brand": "Ana Maria",
+      "price": 28000,
+      "image": "img/1797437671602.jpg",
+      "stock": 0,
+      "description": "Restablece e hidrata los labios secos y maltratados. Evita la formación de líneas de expresión alrededor de la boca. Proporciona firmeza y definición a los labios.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
