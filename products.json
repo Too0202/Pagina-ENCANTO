@@ -3750,6 +3750,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p610",
+      "supplierId": "610",
+      "supplierName": "Brillo Juicy Bomb Shiny Essence Pomegranate T104",
+      "name": "Brillo Juicy Bomb Shiny Essence Pomegranate T104",
+      "category": "Maquillaje",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 15000,
+      "image": "img/1797459337778.jpg",
+      "stock": 0,
+      "description": "brillo labial de textura ligera y no pegajosa, con acabado ultrabrillante y aroma afrutado",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
