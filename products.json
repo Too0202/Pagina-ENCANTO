@@ -3945,6 +3945,21 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p607",
+      "supplierId": "607",
+      "supplierName": "Brillo Juicy Bomb Shiny Essence Lovely Litchi T101",
+      "name": "Brillo Juicy Bomb Shiny Essence Lovely Litchi T101",
+      "category": "LABIOS",
+      "brand": "Essence",
+      "price": 15000,
+      "image": "img/1797455913354.jpg",
+      "stock": 0,
+      "description": "Aporta un acabado brillante y jugoso que realza la apariencia natural de los labios. Su textura suave permite una aplicación cómoda y uniforme",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
