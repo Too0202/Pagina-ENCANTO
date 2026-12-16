@@ -3181,6 +3181,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8689",
+      "supplierId": "8689",
+      "supplierName": "Balsamo Labial Jelly Ph Lula T01",
+      "name": "Balsamo Labial Jelly Ph Lula T01",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Lula",
+      "price": 15000,
+      "image": "img/1797437145488.jpg",
+      "stock": 0,
+      "description": "El Bálsamo Labial Jelly pH Lula Tono 01 es un bálsamo en textura gel reactivo al pH que deja un acabado brillante y un tono rosado adaptable a tus labios.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
