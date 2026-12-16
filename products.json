@@ -3165,6 +3165,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-16T15:42:19.217Z",
       "available": true
+    },
+    {
+      "id": "p9736",
+      "supplierId": "9736",
+      "supplierName": "Balsamo Labial High Shine La Colors",
+      "name": "Balsamo Labial High Shine La Colors",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "La Colors",
+      "price": 14000,
+      "image": "img/1797436959990.jpg",
+      "stock": 0,
+      "description": "Bálsamo hidratante con acabado extra brillante, textura ligera y suave que se desliza cómodamente sobre los labios.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
