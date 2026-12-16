@@ -3404,6 +3404,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p10172",
+      "supplierId": "10172",
+      "supplierName": "Balsamo Para Labios En Barra Terra Soul Samy Origin T03",
+      "name": "Balsamo Para Labios En Barra Terra Soul Samy Origin T03",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Samy",
+      "price": 16000,
+      "image": "img/1797440407856.jpg",
+      "stock": 0,
+      "description": "Bálsamo labial hidratante con color y efecto perlado. Su textura cremosa suaviza los labios y aporta un acabado luminoso, natural y confortable",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
