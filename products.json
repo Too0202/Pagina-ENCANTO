@@ -3734,6 +3734,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9872",
+      "supplierId": "9872",
+      "supplierName": "Brillo Juicy Bomb Shiny Essence Miel",
+      "name": "Brillo Juicy Bomb Shiny Essence Miel",
+      "category": "Maquillaje",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 15000,
+      "image": "img/1797456288656.jpg",
+      "stock": 0,
+      "description": "Aporta un acabado brillante y jugoso que realza la apariencia natural de los labios. Su textura suave permite una aplicación cómoda y uniforme",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
