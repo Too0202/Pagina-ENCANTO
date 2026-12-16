@@ -3692,6 +3692,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p569",
+      "supplierId": "569",
+      "supplierName": "Brillo de Labios Sugar Rush Ame Cosmetics Jelly 01",
+      "name": "Brillo de Labios Sugar Rush Ame Cosmetics Jelly 01",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Ame Cosmetics",
+      "price": 29000,
+      "image": "img/1797453809513.jpg",
+      "stock": 0,
+      "description": "Acabado ultra brillante. Sin sensación pegajosa. Nutre y suaviza. Sin parabenos. Cruelty free.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
