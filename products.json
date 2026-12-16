@@ -3724,6 +3724,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p573",
+      "supplierId": "573",
+      "supplierName": "Brillo Extreme Shine Essence Daxxling Apricot T012",
+      "name": "Brillo Extreme Shine Essence Daxxling Apricot T012",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 14000,
+      "image": "img/1797454189208.jpg",
+      "stock": 0,
+      "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
