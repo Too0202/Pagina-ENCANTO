@@ -3148,6 +3148,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p157",
+      "supplierId": "157",
+      "supplierName": "Balsamo Labial Anyeluz 056",
+      "name": "Balsamo Labial Anyeluz",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Anyeluz",
+      "price": 18000,
+      "image": "img/1797433558024.jpg",
+      "stock": 0,
+      "description": "Lip Balm, el bálsamo labial que combina hidratación y color. Su fórmula cremosa y ligera, enriquecida con ingredientes nutritivos, penetra suavemente para mantener tus labios hidratados y protegidos durante horas, mientras deja un sutil toque de color que realza tu belleza natural. Al estar disponible en 3 tonos, este se adapta a diferentes estilos y ocasiones.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
