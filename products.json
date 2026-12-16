@@ -3436,6 +3436,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7021",
+      "supplierId": "7021",
+      "supplierName": "Balsamo Para Labios Lula Sandia",
+      "name": "Balsamo Para Labios Lula Sandia",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Lula",
+      "price": 11000,
+      "image": "img/1797446757761.jpg",
+      "stock": 0,
+      "description": "El Lip Balm Sandía Lula es un bálsamo labial hidratante con delicioso aroma y sabor a sandía que nutre, suaviza y protege tus labios desde la primera aplicación.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
