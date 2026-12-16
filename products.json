@@ -3867,6 +3867,20 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7975",
+      "supplierId": "7975",
+      "supplierName": "Brillo Fresa Tradicional LS015C",
+      "name": "Brillo Fresa Tradicional",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "price": 4000,
+      "image": "img/1797455234589.jpg",
+      "stock": 0,
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
