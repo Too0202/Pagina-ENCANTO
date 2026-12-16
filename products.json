@@ -3564,6 +3564,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p553",
+      "supplierId": "553",
+      "supplierName": "Brillo De Labios Diamond Spark Samy Fucsia Brillante T05",
+      "name": "Brillo De Labios Diamond Spark Samy Fucsia Brillante T05",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Samy",
+      "price": 15000,
+      "image": "img/1797449134607.jpg",
+      "stock": 0,
+      "description": "Brillo de labios con pigmentos minerales que deja un acabado ultra brillante de efecto espejo simulando los cristales. Fórmula multifuncional con filtro solar y humectantes que acondiciona, humecta y protege los labios de los rayos UV. Libre de parabenos.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
