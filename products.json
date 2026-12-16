@@ -3660,6 +3660,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6766",
+      "supplierId": "6766",
+      "supplierName": "Brillo de Labios Sugar Rush Ame Cosmetics Creamy 02",
+      "name": "Brillo de Labios Sugar Rush Ame Cosmetics Creamy 02",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Ame Cosmetics",
+      "price": 29000,
+      "image": "img/1797453636403.jpg",
+      "stock": 0,
+      "description": "Acabado ultra brillante. Sin sensación pegajosa. Nutre y suaviza. Sin parabenos. Cruelty free.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
