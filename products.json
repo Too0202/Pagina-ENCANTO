@@ -3913,6 +3913,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9862",
+      "supplierId": "9862",
+      "supplierName": "Brillo Juicy Bomb Shiny Essence Chili",
+      "name": "Brillo Juicy Bomb Shiny Essence Chili",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 15000,
+      "image": "img/1797455738551.jpg",
+      "stock": 0,
+      "description": "Aporta un acabado brillante y jugoso que realza la apariencia natural de los labios. Su textura suave permite una aplicación cómoda y uniforme",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
