@@ -3756,6 +3756,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9863",
+      "supplierId": "9863",
+      "supplierName": "Brillo Extreme Shine Essence Mocha Mingle T17",
+      "name": "Brillo Extreme Shine Essence Mocha Mingle T17",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 14000,
+      "image": "img/1797454442739.jpg",
+      "stock": 0,
+      "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
