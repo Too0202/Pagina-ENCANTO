@@ -3852,6 +3852,21 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p3183",
+      "supplierId": "3183",
+      "supplierName": "Brillo Fresa Ms9029",
+      "name": "Brillo Fresa Lip Balm",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "price": 10000,
+      "image": "img/1797455139769.jpg",
+      "stock": 0,
+      "description": "Brillo de forma de fresa y Lip Balm",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
