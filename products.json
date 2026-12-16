@@ -3788,6 +3788,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p579",
+      "supplierId": "579",
+      "supplierName": "Brillo Extreme Shine Essence Shadow Rose T09",
+      "name": "Brillo Extreme Shine Essence Shadow Rose T09",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 14000,
+      "image": "img/1797454585505.jpg",
+      "stock": 0,
+      "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
