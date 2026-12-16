@@ -112,5 +112,83 @@
     "instagram": "https://www.instagram.com/encanto_s_/?hl=es",
     "facebook": "https://www.facebook.com/share/19iQ5mJmiC/",
     "tiktok": "https://www.tiktok.com/@encanto8764?_r=1&_t=ZS-9BOseuQQGCE"
+  },
+  "categories": [
+    {
+      "name": "Maquillaje",
+      "subs": []
+    },
+    {
+      "name": "Cuidado Personal",
+      "subs": []
+    }
+  ],
+  "categoryMap": {
+    "1": {
+      "c": "Maquillaje"
+    },
+    "3": {
+      "c": "Cuidado Personal"
+    },
+    "4": {
+      "c": "Cuidado Personal"
+    },
+    "5": {
+      "c": "Cuidado Personal"
+    },
+    "7": {
+      "c": "Maquillaje"
+    },
+    "9": {
+      "c": "Cuidado Personal"
+    },
+    "19": {
+      "c": "Maquillaje"
+    },
+    "22": {
+      "c": "Maquillaje"
+    },
+    "23": {
+      "c": "Maquillaje"
+    },
+    "24": {
+      "c": "Maquillaje"
+    },
+    "26": {
+      "c": "Maquillaje"
+    },
+    "27": {
+      "c": "Maquillaje"
+    },
+    "28": {
+      "c": "Maquillaje"
+    },
+    "29": {
+      "c": "Maquillaje"
+    },
+    "30": {
+      "c": "Maquillaje"
+    },
+    "37": {
+      "c": "Maquillaje"
+    },
+    "39": {
+      "c": "Maquillaje"
+    },
+    "45": {
+      "c": "Maquillaje"
+    },
+    "46": {
+      "c": "Maquillaje"
+    },
+    "49": {
+      "c": "Maquillaje"
+    },
+    "62": {
+      "c": "Maquillaje"
+    },
+    "81": {
+      "c": "Maquillaje"
+    }
   }
 }
