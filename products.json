@@ -3676,6 +3676,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6771",
+      "supplierId": "6771",
+      "supplierName": "Brillo de Labios Sugar Rush Ame Cosmetics Gummy 05",
+      "name": "Brillo de Labios Sugar Rush Ame Cosmetics Gummy 05",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Ame Cosmetics",
+      "price": 29000,
+      "image": "img/1797453745472.jpg",
+      "stock": 0,
+      "description": "Acabado ultra brillante. Sin sensación pegajosa. Nutre y suaviza. Sin parabenos. Cruelty free.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
