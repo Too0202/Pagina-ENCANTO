@@ -3532,6 +3532,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p540",
+      "supplierId": "540",
+      "supplierName": "Brillo Candy Voluminizador 1283 Trendy",
+      "name": "Brillo Candy Voluminizador Trendy",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Trendy",
+      "price": 6000,
+      "image": "img/1797448564987.jpg",
+      "stock": 0,
+      "description": "Un toque de color, brillo y volumen para tus labios. Este labial voluminizador aporta un acabado brillante y naturalmente rosado. Su fórmula proporciona un efecto de volumen sutil y un ligero efecto de picor, ideal para quienes quieren probar un voluminizador por primera vez. Es un producto práctico para llevar a todas partes.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
