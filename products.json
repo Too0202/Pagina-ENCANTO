@@ -3798,6 +3798,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p614",
+      "supplierId": "614",
+      "supplierName": "Brillo Labial 1ST Scene Atenea Coco",
+      "name": "Brillo Labial 1ST Scene Atenea Coco",
+      "category": "Maquillaje",
+      "subcategory": "Brillo",
+      "brand": "Atenea",
+      "price": 36000,
+      "image": "img/1797460779909.jpg",
+      "stock": 0,
+      "description": "El Lip Gloss es un brillo labial que contiene aloe, aceite de jojoba y rosa mosqueta.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
