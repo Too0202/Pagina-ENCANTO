@@ -3766,6 +3766,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p609",
+      "supplierId": "609",
+      "supplierName": "Brillo Juicy Bomb Shiny Essence Proud Papaya T103",
+      "name": "Brillo Juicy Bomb Shiny Essence Proud Papaya T103",
+      "category": "Maquillaje",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 15000,
+      "image": "img/1797460410662.jpg",
+      "stock": 0,
+      "description": "Brillo labial de textura ligera y no pegajosa, con acabado ultrabrillante y aroma afrutado",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
