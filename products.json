@@ -3628,6 +3628,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p565",
+      "supplierId": "565",
+      "supplierName": "Brillo De Labios Lip Oil Beauty Glazed 106",
+      "name": "Brillo De Labios Lip Oil Beauty Glazed 106",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Beauty Glazed",
+      "price": 16000,
+      "image": "img/1797453380453.jpg",
+      "stock": 0,
+      "description": "Su aplicación es suave y ligera, le aportarás un color hermoso a tus labios.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
