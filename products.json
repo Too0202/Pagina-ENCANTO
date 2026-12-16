@@ -3929,6 +3929,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9871",
+      "supplierId": "9871",
+      "supplierName": "Brillo Juicy Bomb Shiny Essence Dulce De Leche",
+      "name": "Brillo Juicy Bomb Shiny Essence Dulce De Leche",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 15000,
+      "image": "img/1797455813078.jpg",
+      "stock": 0,
+      "description": "Aporta un acabado brillante y jugoso que realza la apariencia natural de los labios. Su textura suave permite una aplicación cómoda y uniforme",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
