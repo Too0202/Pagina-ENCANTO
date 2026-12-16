@@ -3468,6 +3468,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p180",
+      "supplierId": "180",
+      "supplierName": "Balsamo Para Labios Samy T01 Clear",
+      "name": "Balsamo Para Labios Samy T01 Clear",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Samy",
+      "price": 15000,
+      "image": "img/1797447012396.jpg",
+      "stock": 0,
+      "description": "Bálsamo para labios que los nutre y los hidrata aportándoles un toque sutil de color y brillo.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
