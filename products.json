@@ -3325,6 +3325,21 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7685",
+      "supplierId": "7685",
+      "supplierName": "Balsamo Labial Kaloe",
+      "name": "Balsamo Labial Kaloe",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "price": 11000,
+      "image": "img/1797439085244.jpg",
+      "stock": 0,
+      "description": "Bálsamo Labial Kaloe, su fórmula a base de Manteca de Cacao, Vitamina E, Caléndula y Aloe Vera proporciona a los labios emoliencia, protege de la resequedad y humecta; dejándolos suaves y renovados.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
