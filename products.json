@@ -3782,6 +3782,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p611",
+      "supplierId": "611",
+      "supplierName": "Brillo Juicy Lips Engol",
+      "name": "Brillo Juicy Lips Engol",
+      "category": "Maquillaje",
+      "subcategory": "Brillo",
+      "brand": "Engol",
+      "price": 9000,
+      "image": "img/1797460590380.jpg",
+      "stock": 0,
+      "description": "Ideal para darle a tus labios un brillo jugoso y un toque de color irresistible, logrando un look fresco, hidratado y lleno de vida.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
