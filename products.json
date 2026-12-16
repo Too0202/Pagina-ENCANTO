@@ -3132,6 +3132,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-16T04:35:46.976Z",
       "available": true
+    },
+    {
+      "id": "p8693",
+      "supplierId": "8693",
+      "supplierName": "Bálsamo De Labios Lula Pitaya",
+      "name": "Bálsamo De Labios Lula Pitaya",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Lula",
+      "price": 11000,
+      "image": "img/1797433346810.jpg",
+      "stock": 0,
+      "description": "Hidrata, nutre y deja un brillo súper natural que combina con cualquier estado de ánimo.\nSu fórmula está diseñada con ingredientes que reparan al instante y los mantienen suaves y protegidos. Además, tienes opciones: desde un brillo translúcido hasta un toque de color que se adapta a cualquier look, ya sea chill o full glam .",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
