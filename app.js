@@ -120,7 +120,6 @@
     const control = out ? ""
       : q ? `<div class="step-over">${stepper(p, q, false)}</div>`
       : `<button class="add" type="button" data-act="add" data-id="${esc(p.id)}" aria-label="Agregar ${esc(p.name)} al carrito">${PLUS}</button>`;
-    const inc = p.kit ? includes(p) : [];
     return `
       <article class="card${out ? " out" : ""}${p.image ? "" : " nophoto"}">
         <div class="media">
@@ -132,7 +131,6 @@
         <div class="body">
           <span class="cat">${esc([p.brand, p.subcategory || p.category].filter(Boolean).join(" · "))}</span>
           <h3 class="name"><button type="button" class="namebtn" data-open="${esc(p.id)}">${esc(p.name)}</button></h3>
-          ${inc.length ? `<span class="inc">Incluye ${esc(inc.slice(0, 3).join(", "))}${inc.length > 3 ? "…" : ""}</span>` : ""}
           ${priceHTML(p)}
         </div>
       </article>`;
@@ -523,14 +521,30 @@
     if (!p) return;
     pdId = id;
     $("pd-media").innerHTML = p.image
-      ? `<button type="button" class="zoomwrap" id="zoom" aria-pressed="false" aria-label="Ampliar la foto">${placeholder()}<img class="pimg ld" src="${esc(p.image)}" alt="${esc(p.name)}" onerror="this.remove()"><span class="zoom-hint" aria-hidden="true">Toca para ampliar</span></button>`
+      ? `<div class="zoomwrap" id="zoom" role="button" tabindex="0" aria-pressed="false" aria-label="Ampliar la foto">${placeholder()}<img class="pimg ld" src="${esc(p.image)}" alt="${esc(p.name)}" onerror="this.remove()"><span class="zoom-hint" aria-hidden="true">Toca para ampliar</span></div>`
       : `<div class="zoomwrap static nophoto">${placeholder()}</div>`;
     const z = $("zoom");
     if (z) {
-      const set = (on) => { z.classList.toggle("zoomed", on); z.setAttribute("aria-pressed", String(on)); z.setAttribute("aria-label", on ? "Reducir la foto" : "Ampliar la foto"); };
-      z.addEventListener("click", (e) => { move(e); set(!z.classList.contains("zoomed")); });
-      const move = (e) => { const r = z.getBoundingClientRect(); z.style.setProperty("--ox", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%"); z.style.setProperty("--oy", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%"); };
-      z.addEventListener("pointermove", (e) => { if (z.classList.contains("zoomed")) move(e); });
+      // Con el dedo: un toque amplía y se recorre la foto deslizando (como cualquier página). Con mouse: se mueve al pasar el cursor.
+      const touch = matchMedia("(pointer: coarse)").matches;
+      z.classList.toggle("scroll", touch);
+      const set = (on, fx, fy) => {
+        z.classList.toggle("zoomed", on); z.setAttribute("aria-pressed", String(on)); z.setAttribute("aria-label", on ? "Reducir la foto" : "Ampliar la foto");
+        if (touch) {
+          if (on) { z.scrollLeft = fx * z.scrollWidth - z.clientWidth / 2; z.scrollTop = fy * z.scrollHeight - z.clientHeight / 2; }
+          else { z.scrollLeft = 0; z.scrollTop = 0; }
+        }
+      };
+      const frac = (e) => { const r = z.getBoundingClientRect(); return [Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)), Math.min(1, Math.max(0, (e.clientY - r.top) / r.height))]; };
+      const move = (e) => { const [x, y] = frac(e); z.style.setProperty("--ox", (x * 100).toFixed(1) + "%"); z.style.setProperty("--oy", (y * 100).toFixed(1) + "%"); };
+      z.addEventListener("click", (e) => {
+        const on = !z.classList.contains("zoomed");
+        const [x, y] = e.detail === 0 ? [.5, .5] : frac(e);
+        if (!touch) move(e);
+        set(on, x, y);
+      });
+      z.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); z.click(); } });
+      z.addEventListener("pointermove", (e) => { if (!touch && z.classList.contains("zoomed")) move(e); });
     }
     renderDetailInfo(p);
     $("pd-info").scrollTop = 0;

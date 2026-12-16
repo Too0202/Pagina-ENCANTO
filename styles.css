@@ -319,8 +319,13 @@ body.has-bar .wa-float { bottom: 16px; }
 .zoomwrap { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; overflow: hidden; cursor: zoom-in; }
 .zoomwrap.static { cursor: default; }
 .zoomwrap .pimg { object-fit: contain; background: var(--accent-soft); transform-origin: var(--ox, 50%) var(--oy, 50%); }
-.zoomwrap.zoomed { cursor: zoom-out; touch-action: none; }
-.zoomwrap.zoomed .pimg { transform: scale(2.4); object-fit: cover; }
+.zoomwrap.zoomed { cursor: zoom-out; }
+.zoomwrap:focus-visible { outline: 2px solid var(--accent-text); outline-offset: -4px; }
+/* celular: ampliada, la foto se recorre deslizando el dedo */
+.zoomwrap.scroll.zoomed { overflow: auto; overscroll-behavior: contain; touch-action: pan-x pan-y; -webkit-overflow-scrolling: touch; }
+.zoomwrap.scroll.zoomed .pimg { position: relative; inset: auto; width: 250%; height: 250%; max-width: none; transform: none; object-fit: cover; }
+.zoomwrap.scroll.zoomed .ph { display: none; }
+.zoomwrap.zoomed:not(.scroll) .pimg { transform: scale(2.4); object-fit: cover; }
 @media (prefers-reduced-motion: no-preference) { .zoomwrap .pimg { transition: transform .3s ease; } }
 .zoom-hint { position: absolute; left: 14px; bottom: 14px; padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,.88); color: #111; font-size: 12px; font-weight: 600; pointer-events: none; }
 .zoomwrap.zoomed .zoom-hint { opacity: 0; }
