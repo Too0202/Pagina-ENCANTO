@@ -3820,6 +3820,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p576",
+      "supplierId": "576",
+      "supplierName": "Brillo Extreme Shine Essence T04",
+      "name": "Brillo Extreme Shine Essence T04",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 14000,
+      "image": "img/1797454894749.jpg",
+      "stock": 0,
+      "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
