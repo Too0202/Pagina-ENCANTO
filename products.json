@@ -3213,6 +3213,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8691",
+      "supplierId": "8691",
+      "supplierName": "Balsamo Labial Jelly Ph Lula T03",
+      "name": "Balsamo Labial Jelly Ph Lula T03",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Lula",
+      "price": 15000,
+      "image": "img/1797437467951.jpg",
+      "stock": 0,
+      "description": "Nuestro nuevo Bálsamo Labial Jelly pH transforma la forma en la que usas color en los labios. Su textura en gel reacciona con el pH de tu piel para revelar un tono rosado único, mientras hidrata y deja un acabado luminoso y natural que se siente tan tuyo como si siempre hubiera estado ahí.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
