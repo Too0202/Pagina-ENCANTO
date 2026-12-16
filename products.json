@@ -3596,6 +3596,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p556",
+      "supplierId": "556",
+      "supplierName": "Brillo De Labios Diamond Spark Samy Rosa Ambar T04",
+      "name": "Brillo De Labios Diamond Spark Samy Rosa Ambar T04",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Samy",
+      "price": 15000,
+      "image": "img/1797452387276.jpg",
+      "stock": 0,
+      "description": "Brillo de labios con pigmentos minerales que deja un acabado ultra brillante de efecto espejo simulando los cristales. Fórmula multifuncional con filtro solar y humectantes que acondiciona, humecta y protege los labios de los rayos UV. Libre de parabenos.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
