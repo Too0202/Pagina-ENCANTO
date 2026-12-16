@@ -3804,6 +3804,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p575",
+      "supplierId": "575",
+      "supplierName": "Brillo Extreme Shine Essence T02",
+      "name": "Brillo Extreme Shine Essence T02",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 14000,
+      "image": "img/1797454819867.jpg",
+      "stock": 0,
+      "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
