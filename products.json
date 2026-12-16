@@ -3420,6 +3420,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p7020",
+      "supplierId": "7020",
+      "supplierName": "Balsamo Para Labios Lula Fresa",
+      "name": "Balsamo Para Labios Lula Fresa",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Lula",
+      "price": 11000,
+      "image": "img/1797446608194.jpg",
+      "stock": 0,
+      "description": "Bálsamo labial Lula Fresa, para unos labios suaves y consentidos. Aplícalo cuantas veces quieras durante el día",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
