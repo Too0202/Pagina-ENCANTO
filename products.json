@@ -3484,6 +3484,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p182",
+      "supplierId": "182",
+      "supplierName": "Balsamo Para Labios Samy T03 Peach",
+      "name": "Balsamo Para Labios Samy T03 Peach",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Samy",
+      "price": 15000,
+      "image": "img/1797447086161.jpg",
+      "stock": 0,
+      "description": "Bálsamo para labios que los nutre y los hidrata aportándoles un toque sutil de color y brillo.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
