@@ -3548,6 +3548,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p552",
+      "supplierId": "552",
+      "supplierName": "Brillo De Labios Aura Trendy 1878 T04",
+      "name": "Brillo De Labios Aura Trendy T04",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Trendy",
+      "price": 18000,
+      "image": "img/1797449007940.jpg",
+      "stock": 0,
+      "description": "El Brillo de Labios Aura Trendy está diseñado para quienes buscan unos labios perfectos con un acabado tipo espejo y son amates al acabado jugoso del gloss.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
