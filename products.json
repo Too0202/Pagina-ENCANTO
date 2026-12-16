@@ -3309,6 +3309,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p169",
+      "supplierId": "169",
+      "supplierName": "Bálsamo Labial Juicy Bomb Essence T04",
+      "name": "Bálsamo Labial Juicy Bomb Essence T04",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Essence",
+      "price": 17000,
+      "image": "img/1797438949437.jpg",
+      "stock": 0,
+      "description": "El Bálsamo Labial Essence Juicy Bomb Tono 04 (Kiwi To My Heart) es un bálsamo brillante y afrutado con un toque sutil de color verde cálido y acabado jugoso sin sensación pegajosa",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
