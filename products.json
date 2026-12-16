@@ -3644,6 +3644,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6769",
+      "supplierId": "6769",
+      "supplierName": "Brillo de Labios Sugar Rush Ame Cosmetics Caramel 04",
+      "name": "Brillo de Labios Sugar Rush Ame Cosmetics Caramel 04",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Ame Cosmetics",
+      "price": 29000,
+      "image": "img/1797453491608.jpg",
+      "stock": 0,
+      "description": "El Brillo de Labios Sugar Rush de Ame Cosméticos en el tono 04 Caramel es un gloss de sensación ligera y acabado ultra brillante sin efecto pegajoso, formulado con microesferas de ácido hialurónico y vitamina E",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
