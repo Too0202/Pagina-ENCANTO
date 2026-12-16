@@ -3516,6 +3516,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9519",
+      "supplierId": "9519",
+      "supplierName": "Bolsita De Lip Gloss Osito Moccallure",
+      "name": "Bolsita De Lip Gloss Osito Moccallure",
+      "category": "LABIOS",
+      "subcategory": "Lip Gloss",
+      "brand": "Moccallure",
+      "price": 15000,
+      "image": "img/1797447736858.jpg",
+      "stock": 0,
+      "description": "Brilla con el Gloss Osito de Mocmallure tonos surtidos para labios radiantes y elegantes. Textura suave y acabado brillante. ¡Descúbrelo ahora!",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
