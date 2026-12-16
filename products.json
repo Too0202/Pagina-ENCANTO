@@ -3277,6 +3277,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p167",
+      "supplierId": "167",
+      "supplierName": "Bálsamo Labial Juicy Bomb Essence T02",
+      "name": "Bálsamo Labial Juicy Bomb Essence T02",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Essence",
+      "price": 17000,
+      "image": "img/1797438080500.jpg",
+      "stock": 0,
+      "description": "El Essence Juicy Bomb Glossy Butter Balm tono 02 (So Berry Cute) es un bálsamo labial en barra con acabado ultrabrillante y un toque sutil de color entre berry, lila o violeta suave, pensado para dar brillo y confort sin sensación pegajosa.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
