@@ -340,3 +340,22 @@ body.has-bar .wa-float { bottom: 16px; }
   .pd-media { min-height: 0; height: min(100vw, 52vh); }
   .pd-info { padding: 22px 20px 24px; overflow: visible; }
 }
+
+/* ---------- celular: dos productos por fila ---------- */
+@media (max-width: 640px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
+  .media { border-radius: 14px; }
+  .badges { top: 8px; left: 8px; gap: 4px; }
+  .badge { padding: 3px 8px; font-size: 10.5px; }
+  .add { right: 8px; bottom: 8px; width: 38px; height: 38px; }
+  .add svg { width: 18px; height: 18px; }
+  .step-over { left: 8px; right: 8px; bottom: 8px; }
+  .step-over .stepper button { width: 34px; height: 34px; }
+  .body { padding-top: 10px; }
+  .cat { font-size: 10px; letter-spacing: .06em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .name { font-size: 14px; }
+  .price { font-size: 16px; }
+  .old { font-size: 12.5px; }
+  .ph b { font-size: 44px; }
+  .ph i { font-size: 9.5px; }
+}

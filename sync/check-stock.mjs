@@ -28,7 +28,10 @@ export function normalize(raw, categoryId) {
   return {
     id: String(raw.product_id),
     name: String(raw.name ?? "").trim(),
-    category: String(raw.category_id ?? categoryId),
+    // Siempre se guarda bajo la categoría que tú agregaste. Algunas categorías del proveedor (como las que
+    // agrupan subcategorías) devuelven productos con otro category_id interno; antes eso hacía que no aparecieran.
+    category: String(categoryId),
+    innerCategory: raw.category_id === null || raw.category_id === undefined ? null : String(raw.category_id),
     categoryName: raw.category_name ? String(raw.category_name) : null,
     quantity: Number.isFinite(q) ? q : null,
     inactive: flag(raw.product_inactive),
@@ -107,7 +110,8 @@ async function main() {
       okCount++;
       snapshot.categories.push({ id: String(cat.id), name: cat.name || items[0]?.categoryName || null, ok: true, count: items.length });
       snapshot.products.push(...items);
-      console.log(`Categoría ${cat.id} (${cat.name || "sin nombre"}): ${items.length} productos`);
+      const other = items.filter((i) => i.innerCategory && i.innerCategory !== String(cat.id)).length;
+      console.log(`Categoría ${cat.id} (${cat.name || "sin nombre"}): ${items.length} productos${other ? ` (${other} con subcategoría interna distinta; incluidos)` : ""}`);
     } catch (err) {
       const msg = err.name === "AbortError" ? "tiempo agotado" : err.message;
       console.log(`Categoría ${cat.id} (${cat.name || "sin nombre"}): NO se pudo leer (${msg}). Se conserva lo anterior.`);
