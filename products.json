@@ -3356,6 +3356,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9132",
+      "supplierId": "9132",
+      "supplierName": "Bálsamo Para Labios Con Péptidos Sunset Glam T02 Samy",
+      "name": "Bálsamo Para Labios Con Péptidos Sunset Glam T02 Samy",
+      "category": "LABIOS",
+      "subcategory": "Balsamo",
+      "brand": "Samy",
+      "price": 15000,
+      "image": "img/1797439500645.jpg",
+      "stock": 0,
+      "description": "Bálsamo hidratante formulado con péptidos que ayudan a nutrir e hidratar los labios aportando suavidad y dejando un toque de brillo.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
