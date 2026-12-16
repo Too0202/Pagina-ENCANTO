@@ -3708,6 +3708,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9864",
+      "supplierId": "9864",
+      "supplierName": "Brillo Extreme Shine Essence Biscuit Bliss T14",
+      "name": "Brillo Extreme Shine Essence Biscuit Bliss T14",
+      "category": "LABIOS",
+      "subcategory": "Brillo",
+      "brand": "Essence",
+      "price": 14000,
+      "image": "img/1797454006598.jpg",
+      "stock": 0,
+      "description": "Cálido tono marrón que aporta un acabado ultrabrillante y ayuda a que los labios luzcan visualmente más voluminosos.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
