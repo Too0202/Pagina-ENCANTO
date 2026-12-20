@@ -374,3 +374,14 @@ body.has-bar .wa-float { bottom: 16px; }
   .top-inner { flex-wrap: wrap !important; min-height: 0; padding-bottom: 0; }
   .brand { flex: 1 1 auto; }
 }
+
+/* Deslizadores discretos y finos */
+.sidebar, .flist.scroll, .mc-scroll, .modal, dialog { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--accent, #7a2d52) 35%, transparent) transparent; }
+.sidebar::-webkit-scrollbar, .flist.scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+.sidebar::-webkit-scrollbar-track, .flist.scroll::-webkit-scrollbar-track { background: transparent; }
+.sidebar::-webkit-scrollbar-thumb, .flist.scroll::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--accent, #7a2d52) 30%, transparent); border-radius: 999px; }
+.sidebar::-webkit-scrollbar-thumb:hover, .flist.scroll::-webkit-scrollbar-thumb:hover { background: color-mix(in srgb, var(--accent, #7a2d52) 55%, transparent); }
+.sidebar::-webkit-scrollbar-button, .flist.scroll::-webkit-scrollbar-button { display: none; }
+/* un solo deslizador: la columna de filtros no se desplaza, solo la lista larga de marcas */
+.sidebar { overflow: visible; max-height: none; margin: 0; padding: 0; }
+.flist.scroll { max-height: 260px; }

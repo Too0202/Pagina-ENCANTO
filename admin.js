@@ -485,8 +485,10 @@
       const cur = m.s === SUP || (m.s && m.s === label) ? SUP : m.s;
       const opt = (arr, cur, first) => `<option value="">${first}</option>` + arr.map((x) => `<option value="${esc(x)}"${x === cur ? " selected" : ""}>${esc(x)}</option>`).join("");
       const subOpts = `<option value="${SUP}"${cur === SUP ? " selected" : ""}>Con su nombre: ${esc(label)}</option><option value=""${!cur ? " selected" : ""}>Ninguna</option>` + subs.map((x) => `<option value="${esc(x)}"${x === cur ? " selected" : ""}>${esc(x)}</option>`).join("");
+      const inCat = (state.catalog.products || []).filter((x) => String(x.category) === String(id));
+      const inShop = state.products.filter((q) => q.supplierId && inCat.some((x) => String(x.id) === String(q.supplierId))).length;
       return `<div class="mc-row" data-mp="${esc(id)}">
-        <div class="mc-from"><strong>${esc(label)}</strong><span class="muted">del proveedor</span></div>
+        <div class="mc-from"><strong>${esc(label)}</strong><span class="muted">${inShop} en tu tienda · ${inCat.length} en el proveedor</span></div>
         <label class="field"><span>Va en mi categoría</span><select data-mk="c">${opt(names, m.c, "Sin agrupar (usa el nombre del proveedor)")}</select></label>
         <label class="field"><span>Subcategoría</span><select data-mk="s" ${cat ? "" : "disabled"}>${cat ? subOpts : '<option value="">—</option>'}</select></label>
       </div>`;
