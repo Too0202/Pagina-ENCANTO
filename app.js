@@ -368,8 +368,13 @@
   let qTimer;
   $("q").addEventListener("input", (e) => {
     clearTimeout(qTimer);
-    qTimer = setTimeout(() => { state.f.q = e.target.value.trim(); commitFilters(); }, 200);
+    qTimer = setTimeout(() => {
+      state.f.q = e.target.value.trim(); commitFilters();
+      // la búsqueda está en el encabezado: al escribir, lleva a los resultados
+      if (state.f.q && $("catalogo").getBoundingClientRect().top > 160) goCatalog();
+    }, 200);
   });
+  $("q").addEventListener("keydown", (e) => { if (e.key === "Enter") e.target.blur(); });
   $("sort").addEventListener("change", (e) => { state.sort = e.target.value; state.shown = PAGE; renderGrid(); });
   $("clear").addEventListener("click", () => { state.f = emptyFilters(); $("q").value = ""; commitFilters(); });
   $("more-btn").addEventListener("click", () => {

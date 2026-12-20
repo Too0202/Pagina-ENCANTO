@@ -451,6 +451,7 @@
       map: structuredClone(state.site.categoryMap || {}),
     };
   }
+  const SUP = "__sup__"; // la subcategoría lleva el nombre de la categoría del proveedor
   const supplierCats = () => {
     const ids = new Map();
     for (const c of state.config.categories) ids.set(String(c.id), categoryLabel(c.id));
@@ -480,12 +481,14 @@
     $("#mc-map").innerHTML = rows.length ? rows.map(([id, label]) => {
       const m = state.mc.map[id] || {};
       const cat = state.mc.cats.find((c) => c.name.trim() === m.c);
-      const subs = cat ? cat.subs.map((x) => x.name.trim()).filter(Boolean) : [];
+      const subs = cat ? cat.subs.map((x) => x.name.trim()).filter((x) => x && x !== label) : [];
+      const cur = m.s === SUP || (m.s && m.s === label) ? SUP : m.s;
       const opt = (arr, cur, first) => `<option value="">${first}</option>` + arr.map((x) => `<option value="${esc(x)}"${x === cur ? " selected" : ""}>${esc(x)}</option>`).join("");
+      const subOpts = `<option value="${SUP}"${cur === SUP ? " selected" : ""}>Con su nombre: ${esc(label)}</option><option value=""${!cur ? " selected" : ""}>Ninguna</option>` + subs.map((x) => `<option value="${esc(x)}"${x === cur ? " selected" : ""}>${esc(x)}</option>`).join("");
       return `<div class="mc-row" data-mp="${esc(id)}">
         <div class="mc-from"><strong>${esc(label)}</strong><span class="muted">del proveedor</span></div>
         <label class="field"><span>Va en mi categoría</span><select data-mk="c">${opt(names, m.c, "Sin agrupar (usa el nombre del proveedor)")}</select></label>
-        <label class="field"><span>Subcategoría</span><select data-mk="s" ${subs.length ? "" : "disabled"}>${opt(subs, m.s, "Ninguna")}</select></label>
+        <label class="field"><span>Subcategoría</span><select data-mk="s" ${cat ? "" : "disabled"}>${cat ? subOpts : '<option value="">—</option>'}</select></label>
       </div>`;
     }).join("") : '<p class="muted">Todavía no hay categorías del proveedor. Agrégalas en la pestaña "Categorías del proveedor".</p>';
   }
@@ -541,7 +544,7 @@
     $("#mc-map").addEventListener("change", (e) => {
       const row = e.target.closest("[data-mp]"); if (!row) return;
       const id = row.dataset.mp, m = state.mc.map[id] || (state.mc.map[id] = {});
-      if (e.target.dataset.mk === "c") { m.c = e.target.value; delete m.s; if (!m.c) delete state.mc.map[id]; renderMcMap(); }
+      if (e.target.dataset.mk === "c") { m.c = e.target.value; m.s = SUP; if (!m.c) delete state.mc.map[id]; renderMcMap(); }
       else if (e.target.dataset.mk === "s") { if (e.target.value) m.s = e.target.value; else delete m.s; }
     });
     $("#mc-save").addEventListener("click", () => saveMc(false));
@@ -567,9 +570,16 @@
       cats.push({ name, was: c.was, subs });
     }
     const map = {};
-    for (const [id, m] of Object.entries(state.mc.map)) {
+    for (const [id, m0] of Object.entries(state.mc.map)) {
+      const m = { ...m0 };
       const c = cats.find((x) => x.name === (m.c || "").trim());
       if (!c) continue;
+      // "con su nombre": la categoría del proveedor pasa a ser una subcategoría de la tuya
+      if (m.s === SUP) {
+        m.s = categoryLabel(id);
+        if (!c.subs.some((x) => norm(x.name) === norm(m.s))) c.subs.push({ name: m.s, was: "" });
+        else m.s = c.subs.find((x) => norm(x.name) === norm(m.s)).name;
+      }
       map[id] = { c: c.name, ...(m.s && c.subs.some((x) => x.name === m.s.trim()) ? { s: m.s.trim() } : {}) };
     }
     const renC = new Map(cats.filter((c) => c.was && c.was !== c.name).map((c) => [c.was, c.name]));

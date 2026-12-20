@@ -79,6 +79,7 @@ Mis productos › Estado › "Sin foto" te muestra cuáles faltan. Mientras tant
 - Pestaña "Mis categorías": creas las categorías y subcategorías de tu tienda y eliges el orden (↑ ↓). Tus clientes ven ese orden.
 - Más abajo agrupas cada categoría del proveedor dentro de una de las tuyas. Los productos nuevos que agregues quedan ahí solos.
 - "Guardar y reacomodar mis productos del proveedor" cambia la categoría de los productos que ya tienes según esa agrupación.
+- Al agrupar, la subcategoría por defecto es el nombre de la categoría del proveedor: así "Skincare" muestra como subcategorías las del proveedor que le asignes, y cada producto aparece en la suya.
 - Si cambias el nombre de una categoría o subcategoría, tus productos se actualizan con el nuevo nombre.
 
 ## Ordenar y banners

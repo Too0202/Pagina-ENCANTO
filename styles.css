@@ -364,3 +364,13 @@ body.has-bar .wa-float { bottom: 16px; }
   .ph b { font-size: 44px; }
   .ph i { font-size: 9.5px; }
 }
+
+/* ---------- búsqueda en el encabezado ---------- */
+.hsearch { flex: 1 1 260px; max-width: 460px; margin: 0 16px; order: 2; }
+.hsearch input { height: 44px; background: color-mix(in srgb, var(--surface) 70%, transparent); }
+.brand { order: 1; } .top-right { order: 3; }
+@media (max-width: 860px) {
+  .hsearch { order: 4; flex: 1 0 100%; max-width: none; margin: 0 0 8px; }
+  .top-inner { flex-wrap: wrap !important; min-height: 0; padding-bottom: 0; }
+  .brand { flex: 1 1 auto; }
+}
