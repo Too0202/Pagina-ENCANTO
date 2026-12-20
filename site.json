@@ -117,82 +117,124 @@
     {
       "name": "Maquillaje",
       "subs": [
-        "Cejas"
+        "CEJAS",
+        "LABIOS",
+        "COMPLEMENTOS DE BELLEZA",
+        "CORRECTORES",
+        "PESTAÑAS",
+        "SOMBRAS",
+        "RUBORES",
+        "POLVOS COMPACTOS",
+        "BASE LIQUIDA",
+        "DELINEADORES",
+        "PESTAÑINAS Y TRATAMIENTOS",
+        "ILUMINADORES",
+        "FIJADORES DE MAQUILLAJE",
+        "POLVOS SUELTOS",
+        "RIZADORES DE PESTAÑAS",
+        "BROCHAS",
+        "ESPONJAS Y BORLAS DE MAQUILLAJE",
+        "CONTORNOS Y BRONZER",
+        "COSMETIQUERAS"
       ]
     },
     {
       "name": "Cuidado personal",
       "subs": [
-        "Mantequillas"
+        "CAPILAR",
+        "CORPORALES",
+        "SKINCARE"
       ]
     }
   ],
   "categoryMap": {
     "1": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "CEJAS"
     },
     "3": {
-      "c": "Cuidado personal"
+      "c": "Cuidado personal",
+      "s": "CAPILAR"
     },
     "4": {
-      "c": "Cuidado personal"
+      "c": "Cuidado personal",
+      "s": "CORPORALES"
     },
     "5": {
-      "c": "Cuidado personal"
+      "c": "Cuidado personal",
+      "s": "SKINCARE"
     },
     "7": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "LABIOS"
     },
     "9": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "COMPLEMENTOS DE BELLEZA"
     },
     "19": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "CORRECTORES"
     },
     "22": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "PESTAÑAS"
     },
     "23": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "SOMBRAS"
     },
     "24": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "RUBORES"
     },
     "26": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "POLVOS COMPACTOS"
     },
     "27": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "BASE LIQUIDA"
     },
     "28": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "DELINEADORES"
     },
     "29": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "PESTAÑINAS Y TRATAMIENTOS"
     },
     "30": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "ILUMINADORES"
     },
     "37": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "FIJADORES DE MAQUILLAJE"
     },
     "39": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "POLVOS SUELTOS"
     },
     "45": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "RIZADORES DE PESTAÑAS"
     },
     "46": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "BROCHAS"
     },
     "49": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "ESPONJAS Y BORLAS DE MAQUILLAJE"
     },
     "62": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "CONTORNOS Y BRONZER"
     },
     "81": {
-      "c": "Maquillaje"
+      "c": "Maquillaje",
+      "s": "COSMETIQUERAS"
     }
   }
 }
