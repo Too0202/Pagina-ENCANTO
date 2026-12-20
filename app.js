@@ -703,6 +703,13 @@
   function init(data) {
     state.products = data.products || [];
     state.products.forEach((p, i) => { p._i = i; }); // el orden del archivo es el orden en que los agregaste
+    // "Cuidado personal" y "Cuidado Personal" son la misma categoría: se muestran juntas, con la forma que más se repite
+    for (const key of ["category", "subcategory", "brand"]) {
+      const forms = new Map();
+      state.products.forEach((p) => { const v = String(p[key] || "").trim(); if (!v) return; const k = v.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " "); const m = forms.get(k) || new Map(); m.set(v, (m.get(v) || 0) + 1); forms.set(k, m); });
+      const best = new Map([...forms].map(([k, m]) => [k, [...m].sort((a, b) => b[1] - a[1])[0][0]]));
+      state.products.forEach((p) => { const v = String(p[key] || "").trim(); if (v) p[key] = best.get(v.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ")); });
+    }
     if (data.updatedAt) {
       const d = new Date(data.updatedAt);
       $("updated").textContent = "Disponibilidad actualizada el " + d.toLocaleString(S.locale || "es-CO", { dateStyle: "long", timeStyle: "short" });

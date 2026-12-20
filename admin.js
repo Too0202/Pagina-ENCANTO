@@ -585,20 +585,30 @@
     const renC = new Map(cats.filter((c) => c.was && c.was !== c.name).map((c) => [c.was, c.name]));
     const renS = [];
     for (const c of cats) for (const sub of c.subs) if (sub.was && sub.was !== sub.name) renS.push({ wasCat: c.was || c.name, was: sub.was, now: sub.name });
-    const supCat = (sid) => state.catalog.products.find((x) => String(x.id) === String(sid))?.category;
+    // Qué categoría del proveedor tiene cada producto: por el código leído y, si no coincide, por el nombre de esa categoría
+    const labelToId = new Map(Object.keys(map).map((id) => [norm(categoryLabel(id)), id]));
+    const supCat = (sid) => {
+      const cp = state.catalog.products.find((x) => String(x.id) === String(sid));
+      if (!cp) return null;
+      if (map[String(cp.category)]) return String(cp.category);
+      return labelToId.get(norm(cp.categoryName || "")) || String(cp.category);
+    };
+    let notFound = 0, notGrouped = 0;
     const btns = [$("#mc-save"), $("#mc-apply")]; btns.forEach((b) => { b.disabled = true; });
     $("#mc-save").textContent = "Guardando…";
     try {
       let moved = 0;
       if (renC.size || renS.length || apply) {
         const next = await updateJson("products.json", (d) => {
-          moved = 0;
+          moved = 0; notFound = 0; notGrouped = 0;
           d.products = (d.products || []).map((p) => {
             let q = { ...p };
             for (const r of renS) if (q.category === r.wasCat && q.subcategory === r.was) q.subcategory = r.now;
             if (renC.has(q.category)) q.category = renC.get(q.category);
             if (apply && q.supplierId) {
-              const m = map[String(supCat(q.supplierId))];
+              const sc = supCat(q.supplierId);
+              const m = sc ? map[String(sc)] : null;
+              if (sc === null) notFound++; else if (!m) notGrouped++;
               if (m) { q.category = m.c; if (m.s) q.subcategory = m.s; else delete q.subcategory; }
             }
             if (q.category !== p.category || q.subcategory !== p.subcategory) { moved++; return q; }
@@ -613,7 +623,7 @@
       if (state.draft) { state.draft.categories = state.site.categories; state.draft.categoryMap = state.site.categoryMap; }
       state.mc = null;
       renderMycats();
-      say(apply ? `Guardado. Reacomodé ${moved} producto${moved === 1 ? "" : "s"}. La tienda se actualiza en uno o dos minutos.` : "Guardado. La tienda se actualiza en uno o dos minutos.", "ok");
+      say(apply ? `Guardado. Reacomodé ${moved} producto${moved === 1 ? "" : "s"}.` + (notFound ? ` ${notFound} no están en el catálogo que leyó el robot (corre el robot en GitHub › Actions y vuelve a intentar).` : "") + (notGrouped ? ` ${notGrouped} son de categorías del proveedor que no agrupaste.` : "") + " La tienda se actualiza en uno o dos minutos." : "Guardado. La tienda se actualiza en uno o dos minutos.", "ok");
     } catch (e) { err(e.message || friendly(0)); }
     finally { btns.forEach((b) => { b.disabled = false; }); $("#mc-save").textContent = "Guardar categorías"; }
   }
