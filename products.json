@@ -4139,6 +4139,26 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p10222",
+      "supplierId": "10222",
+      "supplierName": "Caja PR + Termo Tongolé Pistacho y Caramelo La Pocion",
+      "name": "Caja PR + Termo Tongolé Pistacho y Caramelo La Pocion",
+      "category": "Cuidado personal",
+      "subcategory": "CAPILAR",
+      "brand": "La Pocion",
+      "price": 190000,
+      "image": "img/1797904765008.jpg",
+      "stock": 0,
+      "description": "Kit capilar edición limitada Pistacho Caramelo La pocion\nLos rizos y las ondas pierden hidratación con facilidad. Cuando eso pasa, aparecen el frizz y la resequedad, la definición no dura y muchos productos terminan dejándolos pesados o acartonados.\n\nTongolé pone la hidratación en cada paso: cinco productos que limpian sin resecar, definen sin apelmazar y controlan el frizz, ahora con aroma a pistacho y caramelo.",
+      "kit": true,
+      "includes": [
+        "incluye: 1 shampoo 450 ml + 1 tratamiento 450 ml + 1 crema para peinar 450 ml + 1 emugel 500 ml + 1 oleo rizos 100 ml y un termo"
+      ],
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
