@@ -4107,6 +4107,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p82",
+      "supplierId": "82",
+      "supplierName": "Acondicionador Ultra Force Recamier x 1000ml",
+      "name": "Acondicionador Ultra Force Recamier x 1000ml",
+      "category": "Cuidado personal",
+      "subcategory": "CAPILAR",
+      "brand": "Recamier",
+      "price": 68000,
+      "image": "img/1797903875895.jpg",
+      "stock": 0,
+      "description": "El Acondicionador Ultra Force Salon In 1000ml de Recamier está pensado para desenredar, fortalecer y reconstruir cabello débil, quebradizo o maltratado",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
