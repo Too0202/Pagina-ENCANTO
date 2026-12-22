@@ -4223,6 +4223,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p1035",
+      "supplierId": "1035",
+      "supplierName": "Cepillo Bambu Grande Engol",
+      "name": "Cepillo Bambu Grande Engol",
+      "category": "Cuidado personal",
+      "subcategory": "CAPILAR",
+      "brand": "Engol",
+      "price": 20000,
+      "image": "img/1797910373611.jpg",
+      "stock": 0,
+      "description": "Cepillo de Bambú para el Cabello. Práctico, ecológico y suave con tu cabello. Nuestro cepillo bambú es el aliado perfecto para llevar en tu mochila o maleta.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
