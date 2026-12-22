@@ -4075,6 +4075,22 @@
       "lastChecked": "2026-12-22T00:53:22.697Z",
       "available": true,
       "subcategory": "LABIOS"
+    },
+    {
+      "id": "p69",
+      "supplierId": "69",
+      "supplierName": "Acondicionador Kids Leche Pal Pelo x 1000ml",
+      "name": "Acondicionador Kids Leche Pal Pelo x 1L",
+      "category": "Cuidado personal",
+      "subcategory": "CAPILAR",
+      "brand": "Leche Pal Pelo",
+      "price": 55000,
+      "image": "img/1797903301535.jpg",
+      "stock": 0,
+      "description": "Acondicionador Leche Pal Pelo Kids: Hidratación profunda, desenredo fácil y hermoso brillo con aceites naturales y vitamina E.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
