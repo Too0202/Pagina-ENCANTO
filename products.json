@@ -4191,6 +4191,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p1026",
+      "supplierId": "1026",
+      "supplierName": "Cepillo Anti Frizz Engol 472",
+      "name": "Cepillo Anti Frizz Engol",
+      "category": "Cuidado personal",
+      "subcategory": "CAPILAR",
+      "brand": "Engol",
+      "price": 12000,
+      "image": "img/1797905308804.jpg",
+      "stock": 0,
+      "description": "Diseñado para desenredar, definir rizos y controlar el frizz sin maltratar la fibra capilar",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
