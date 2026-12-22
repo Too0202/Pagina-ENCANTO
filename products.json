@@ -4207,6 +4207,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p1032",
+      "supplierId": "1032",
+      "supplierName": "Cepillo Anti Frizz Rosado Trendy",
+      "name": "Cepillo Anti Frizz Rosado Trendy",
+      "category": "Cuidado personal",
+      "subcategory": "CAPILAR",
+      "brand": "Trendy",
+      "price": 16000,
+      "image": "img/1797905469750.jpg",
+      "stock": 0,
+      "description": "Desenredar tu cabello será tu paso favorito del día. Con este cepillo podrás peinar tu melena sin reventarla ni maltratarla, logrando que luzca hermosa y saludable siempre. Sus cerdas son finas y flexibles, y vienen en diferentes tamaños para ayudarte a desenredar mucho más rápido mientras controlas el frizz. Además, su material permite que la limpieza del cepillo sea más fácil y efectiva. Solo cepilla suavemente desde medios hasta puntas. Empieza a desenredar siempre en las puntas e ve subiendo gradualmente para evitar tirones.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
