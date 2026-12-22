@@ -4239,6 +4239,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p1058",
+      "supplierId": "1058",
+      "supplierName": "Cepillo Masajeador Anyeluz",
+      "name": "Cepillo Masajeador Anyeluz",
+      "category": "Cuidado personal",
+      "subcategory": "CAPILAR",
+      "brand": "Anyeluz",
+      "price": 22000,
+      "image": "img/1797912001055.jpg",
+      "stock": 0,
+      "description": "Este accesorio no solo estimulará la circulación y abrirá tus folículos capilares, sino que también maximizará la absorción de los nutrientes",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
