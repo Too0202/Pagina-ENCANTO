@@ -4123,6 +4123,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p451",
+      "supplierId": "451",
+      "supplierName": "Bioterapia Capilar Con Romero Anyeluz x 300ml",
+      "name": "Bioterapia Capilar Con Romero Anyeluz x 300ml",
+      "category": "Cuidado personal",
+      "subcategory": "CAPILAR",
+      "brand": "Anyeluz",
+      "price": 43000,
+      "image": "img/1797904297484.jpg",
+      "stock": 0,
+      "description": "La Bioterapia Capilar Anyeluz es un tratamiento capilar intensivo que ayuda a nutrir y fortalecer la fibra capilar. Su fórmula con extracto de romero, extracto de aguacate, Prodew 500® y BIOELIXIR® aporta hidratación, suavidad y brillo, contribuyendo a mejorar la apariencia del cabello seco o maltratado y de las puntas abiertas.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
