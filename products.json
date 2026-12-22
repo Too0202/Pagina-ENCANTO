@@ -4175,6 +4175,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p1018",
+      "supplierId": "1018",
+      "supplierName": "Carbomero Para El Cabello x 500ml Dromatic",
+      "name": "Carbomero Para El Cabello x 500ml Dromatic",
+      "category": "Cuidado personal",
+      "subcategory": "CAPILAR",
+      "brand": "Dromatic",
+      "price": 83000,
+      "image": "img/1797905193050.jpg",
+      "stock": 0,
+      "description": "El Carbómero para el cabello Dromatic esta formulado para obtener peinados más lisos al instante. Desenreda rápida y eficazmente. Con ingredientes de última generación para aplicar sobre todo tipo de cabellos, sean naturales o procesados con químicos, deja un sensorial suave, sedoso y agradable al tacto, proporcionando brillo extremo, control del frizz y un cepillado duradero. No contiene grasa.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
