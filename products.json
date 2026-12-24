@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:30:15.129Z",
+  "updatedAt": "2026-12-24T20:09:57.564Z",
   "products": [
     {
       "id": "p7212",
@@ -10,10 +10,10 @@
       "price": 29000,
       "image": "img/1795721603255.jpg",
       "available": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "stock": 0,
       "supplierAvailable": false,
-      "missCount": 123,
+      "missCount": 124,
       "description": "Es un betún/pomada en tono oscuro diseñado para rellenar, definir y dar forma a las cejas, con fórmula resistente al agua y fijación duradera",
       "subcategory": "Cejas",
       "brand": "Montoc"
@@ -27,7 +27,7 @@
       "price": 29000,
       "image": "img/1795721724146.jpg",
       "available": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "supplierAvailable": true,
       "brand": "Montoc",
       "stock": 0,
@@ -42,7 +42,7 @@
       "price": 75000,
       "image": "https://sysvariedades.com.co/sistema/public/images/uploads/products/1783443514_acf212210afb5e5b0d8c.jpg?v=1794500212289",
       "available": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "supplierAvailable": true,
       "brand": "Anyeluz",
       "stock": 0,
@@ -58,7 +58,7 @@
       "price": 45000,
       "image": "https://sysvariedades.com.co/sistema/public/images/uploads/products/8537.jpg?v=1794526766118",
       "available": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "supplierAvailable": true,
       "brand": "Piel De Oro",
       "stock": 0,
@@ -76,7 +76,7 @@
       "image": "img/1795722724324.jpg",
       "stock": 0,
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -92,7 +92,7 @@
       "stock": 0,
       "description": "Aceite limpiador facial con aceite de macadamia, aceite de jojoba y vitamina E. Al contacto con el agua se transforma en una emulsión lechosa que retira el maquillaje, las impurezas y el protector solar sin dejar sensación grasosa.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -109,9 +109,9 @@
       "stock": 0,
       "description": "Es un limpiador facial en aceite de 120 ml con extracto de arroz que se emulsiona al contacto con el agua para retirar maquillaje (incluso resistente), protector solar y exceso de grasa sin resecar",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 62
+      "missCount": 63
     },
     {
       "id": "p89",
@@ -125,7 +125,7 @@
       "stock": 0,
       "description": "Bruma facial de edición limitada que hidrata, calma el enrojecimiento y ayuda a unificar el tono de la piel",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -141,7 +141,7 @@
       "stock": 0,
       "description": "Desmaquilla y limpia en un solo paso. Su exclusiva fórmula contiene Arroz morado que humecta, nutre y revitaliza, con Extractos de Bambú que cumplen función antioxidante y antiinflamatoria y Extractos de Lavanda que purifican, regeneran, tonifican y suavizan la piel.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "badge": "nuevo",
       "subcategory": "SKINCARE"
@@ -158,7 +158,7 @@
       "stock": 0,
       "description": "Es un aceite cosmético hidratante y de textura ligera, formulado para aportar luminosidad inmediata y ayudar a mejorar la apariencia de la piel sin dejar sensación grasosa",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -175,9 +175,9 @@
       "stock": 0,
       "description": "Gel laminador de cejas en presentación de tubo de 10 ml con cepillo aplicador, formulado con aceite de ricino (Ricinus Communis Seed Oil) para fijar, peinar y dar un efecto laminado diario sin dejar residuos pegajosos",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 15
+      "missCount": 16
     },
     {
       "id": "p6595",
@@ -191,7 +191,7 @@
       "stock": 0,
       "description": "Brow Solution es ideal para rellenar y dibujar las cejas con precisión, dejando un acabado más lleno y natural.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -206,10 +206,10 @@
       "image": "img/1795725645524.jpg",
       "stock": 0,
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "CEJAS",
-      "missCount": 10
+      "missCount": 11
     },
     {
       "id": "p7228",
@@ -223,7 +223,7 @@
       "stock": 0,
       "description": "Es un tratamiento para el contorno de los ojos enfocado en hidratar, suavizar líneas de expresión y refrescar la mirada.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -240,9 +240,9 @@
       "stock": 0,
       "description": "Es una crema hidratante de textura densa y cremosa pensada para nutrir a profundidad la piel seca y darle un aroma dulce a chocolate",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 73
+      "missCount": 74
     },
     {
       "id": "p4346",
@@ -256,7 +256,7 @@
       "stock": 0,
       "description": "Su fórmula micro-pulverizada se adhiere suavemente a la piel, matificando sin resecar y logrando un efecto aterciopelado que controla el brillo sin alterar el color de tu maquillaje.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -271,7 +271,7 @@
       "stock": 0,
       "description": "Shampoo en seco Party Nights con fragancia floral: absorbe la grasa y deja el cabello limpio, fresco y con cuerpo entre lavados",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -287,7 +287,7 @@
       "stock": 0,
       "description": "Rubor multifuncional tipo gelatina en formato barra para mejillas, ojos y labios",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "RUBORES"
     },
@@ -303,7 +303,7 @@
       "stock": 0,
       "description": "El Shot Vegan Keratin & Collagen de Recamier (línea Salon In, presentación de 15 ml) es un tratamiento capilar intensivo diseñado para cabellos extra secos y dañados por procesos químicos, calor o factores ambientales. Su fórmula vegana, no testeada en animales, combina queratina vegetal y colágeno vegetal para nutrir, hidratar y fortalecer la fibra capilar, dejando el cabello más suave, brillante y fácil de peinar.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -319,7 +319,7 @@
       "stock": 0,
       "description": "Remueven maquillaje resistente al agua, impurezas y exceso de grasa sin necesidad de frotar intensamente, gracias al aceite de arroz, la piel queda suave y tersa,",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -335,7 +335,7 @@
       "stock": 0,
       "description": "Incorpora la Crema de Fresas de Bioaqua en tu rutina diaria de cuidado facial y disfruta de los beneficios de una piel bien hidratada y nutrida. Perfecta para el cuidado diario, es un producto que se adapta a tu estilo de vida y necesidades. Dale a tu piel el cariño que merece con esta exquisita crema que combina eficacia y placer.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -351,7 +351,7 @@
       "stock": 0,
       "description": "Aceite corporal humectante con vitamina E, coco y açaí. Se absorbe rápido sin sensación grasosa y deja tu piel luminosa, suave y oliendo delicioso.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -367,7 +367,7 @@
       "stock": 0,
       "description": "El aceite corporal de coco es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -383,7 +383,7 @@
       "stock": 0,
       "description": "El aceite corporal de rosa mosqueta es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -399,7 +399,7 @@
       "stock": 0,
       "description": "Es un aceite hidratante para el cuerpo diseñado para nutrir la piel, ayudar a prevenir estrías y arrugas, y mejorar la suavidad y elasticidad tras la ducha o en masajes",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -415,7 +415,7 @@
       "stock": 0,
       "description": "El aceite corporal de aguacate es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -431,7 +431,7 @@
       "stock": 0,
       "description": "El aceite corporal de aguacate es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -447,7 +447,7 @@
       "stock": 0,
       "description": "El aceite corporal de almendras es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -463,7 +463,7 @@
       "stock": 0,
       "description": "El aceite corporal de almendras es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -479,10 +479,10 @@
       "stock": 0,
       "description": "El aceite corporal de almendras es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "CORPORALES",
-      "missCount": 11
+      "missCount": 12
     },
     {
       "id": "p8280",
@@ -496,7 +496,7 @@
       "stock": 0,
       "description": "Es un aceite hidratante para el cuerpo pensado para dar suavidad, nutrición y efecto antioxidante sin dejar sensación grasosa",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -512,7 +512,7 @@
       "stock": 0,
       "description": "El aceite corporal de argán es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -528,7 +528,7 @@
       "stock": 0,
       "description": "El aceite corporal de argán es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -544,7 +544,7 @@
       "stock": 0,
       "description": "El aceite corporal de café es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -560,7 +560,7 @@
       "stock": 0,
       "description": "El aceite corporal de café es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -576,7 +576,7 @@
       "stock": 0,
       "description": "El aceite corporal de café es especial para masajes corporales relajantes, humecta la piel y contribuye a su cuidado natural gracias a las propiedades antioxidantes de sus extractos",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -592,7 +592,7 @@
       "stock": 0,
       "description": "Hidrata profundamente la piel mientras la envuelve en un delicioso aroma a coco. Su fórmula, enriquecida con vitamina E, colágeno y elastina, ayuda a nutrir, suavizar y mejorar la apariencia de la piel, dejándola hidratada, firme y con un aspecto saludable.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -608,7 +608,7 @@
       "stock": 0,
       "description": "Hidrata profundamente la piel mientras la envuelve en un delicioso aroma a coco. Su fórmula, enriquecida con vitamina E, colágeno y elastina, ayuda a nutrir, suavizar y mejorar la apariencia de la piel, dejándola hidratada, firme y con un aspecto saludable.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -624,7 +624,7 @@
       "stock": 0,
       "description": "Hidrata profundamente la piel mientras la envuelve en un delicioso aroma a fresa. Su fórmula, enriquecida con vitamina E, colágeno y elastina, ayuda a nutrir, suavizar y mejorar la apariencia de la piel, dejándola hidratada, firme y con un aspecto saludable.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -640,7 +640,7 @@
       "stock": 0,
       "description": "Fragancia corporal (body mist) Berry Bloom con aroma de frutos rojos: notas de fresa, frambuesa, zarzamora, cereza, vainilla y notas amaderadas. Su fórmula ligera refresca, hidrata y perfuma tu piel durante el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -656,7 +656,7 @@
       "stock": 0,
       "description": "Fragancia corporal (body mist) Chantilly con notas de crema batida, coco, vainilla y notas amaderadas. Refresca, hidrata y perfuma tu piel con una fórmula ligera que deja una sensación fresca y suave.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -672,7 +672,7 @@
       "stock": 0,
       "description": "Fragancia corporal (body mist) Marshmallow con notas de malvavisco, caramelo y vainilla. Refresca, hidrata y perfuma tu piel con una fórmula ligera que deja una sensación fresca y suave.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -688,7 +688,7 @@
       "stock": 0,
       "description": "Fragancia corporal (body mist) de violetas con notas azucaradas, de vainilla, caramelo y sándalo. Refresca, hidrata y perfuma tu piel con una fórmula ligera que deja una sensación fresca y suave.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -704,7 +704,7 @@
       "stock": 0,
       "description": "Broncea tu piel de forma uniforme dejando un tono dorado con un agradable aroma.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -720,7 +720,7 @@
       "stock": 0,
       "description": "Broncea tu piel de forma uniforme dejando un tono dorado con un agradable aroma. Pieles sensibles.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -736,7 +736,7 @@
       "stock": 0,
       "description": "El bronceador que convierte la exposición al sol en un ritual de belleza inspirado en la naturaleza. Su fórmula combina el poder del ol con una selección de aceites botánicos provenientes de frutos y semillas, diseñados para acompañar tu piel durante el bronceado y ayudar a conseguir un tono dorado, uniforme, luminoso y de apariencia saludable.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -752,7 +752,7 @@
       "stock": 0,
       "description": "Pack de dos unidades en textura gel diseñado para dar un color dorado o canela uniforme y duradero, manteniendo la piel humectada y suave con protección solar baja (SPF 4), ideal para pieles que broncean con facilidad o ya tienen base de color.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -768,7 +768,7 @@
       "stock": 0,
       "description": "Bruma corporal y capilar con aroma suave, pantenol y aloe vera. Perfuma, refresca e hidrata, dejando piel y cabello suaves, frescos y con rico aroma.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -784,7 +784,7 @@
       "stock": 0,
       "description": "Bruma capilar y corporal ligera que perfuma delicadamente la piel y el cabello, dejando una sensación fresca y un aroma sutil. Su fórmula con pantenol y aloe vera ayuda a mantener el cabello suave y acondicionado. Ideal para reaplicar durante el día y disfrutar de un toque de frescura y aroma en cualquier momento.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -800,10 +800,10 @@
       "stock": 0,
       "description": "Bruma capilar y corporal ligera que perfuma delicadamente la piel y el cabello, dejando una sensación fresca y un aroma sutil. Su fórmula con pantenol y aloe vera ayuda a mantener el cabello suave y acondicionado. Ideal para reaplicar durante el día y disfrutar de un toque de frescura y aroma en cualquier momento.",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "CORPORALES",
-      "missCount": 14
+      "missCount": 15
     },
     {
       "id": "p9596",
@@ -817,7 +817,7 @@
       "stock": 0,
       "description": "Diseñada para pieles sensibles o delicadas, combinando cera de abejas, miel y extracto de kiwi para hidratar y calmar la piel durante la depilación.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -833,7 +833,7 @@
       "stock": 0,
       "description": "Pensada para pieles sensibles o resecas, ayudando a hidratar, calmar y retirar el vello desde la raíz",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -849,7 +849,7 @@
       "stock": 0,
       "description": "Ideal para depilar cualquier área del cuerpo de una forma fácil, rápida y sin causar irritación.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -865,7 +865,7 @@
       "stock": 0,
       "description": "Cera caliente pensada para pieles sensibles o hipersensibles, formulada con extractos calmantes como aloe vera y manzanilla para hidratar y evitar irritaciones",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -881,7 +881,7 @@
       "stock": 0,
       "description": "La Chispita de Luna · Splash con Brillo Boomberry refresca y aromatiza la piel mientras deja un acabado luminoso con destellos que realzan el cuerpo, la ropa y el cabello. El toque final perfecto para tu rutina.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -897,7 +897,7 @@
       "stock": 0,
       "description": "La Chispita De Luna Euphoria Vive Beauty es un splash corporal con glitter que refresca y perfuma la piel con una fragancia fresca, envolvente y femenina . Sus delicados destellos aportan un brillo luminoso que realza la belleza natural del cuerpo, el cabello y la ropa, brindando un toque mágico y sofisticado.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -913,7 +913,7 @@
       "stock": 0,
       "description": "Lápiz para cejas 2 en 1 combina una mina retráctil ultra precisa y un spoolie integrado para peinar y difuminar. Su diseño permite crear trazos finísimos que imitan el vello natural, logrando un efecto pelo a pelo impecable y de larga duración. Además, es resistente al agua, ideal para que tus cejas se mantengan perfectas todo el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -929,7 +929,7 @@
       "stock": 0,
       "description": "Lápiz para cejas 2 en 1 combina una mina retráctil ultra precisa y un spoolie integrado para peinar y difuminar. Su diseño permite crear trazos finísimos que imitan el vello natural, logrando un efecto pelo a pelo impecable y de larga duración. Además, es resistente al agua, ideal para que tus cejas se mantengan perfectas todo el día",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -945,7 +945,7 @@
       "stock": 0,
       "description": "Lápiz para cejas 2 en 1 combina una mina retráctil ultra precisa y un spoolie integrado para peinar y difuminar. Su diseño permite crear trazos finísimos que imitan el vello natural, logrando un efecto pelo a pelo impecable y de larga duración. Además, es resistente al agua, ideal para que tus cejas se mantengan perfectas todo el día",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -961,7 +961,7 @@
       "stock": 0,
       "description": "Pomada para cejas y delineados de Lula. De larga duración y resistente a la humedad y al roce; se aplica suave y precisa, sin sensación pegajosa.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -977,7 +977,7 @@
       "stock": 0,
       "description": "Pomada para cejas y delineados de Lula. De larga duración y resistente a la humedad y al roce; se aplica suave y precisa, sin sensación pegajosa.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -993,7 +993,7 @@
       "stock": 0,
       "description": "Pomada para cejas y delineados de Lula. De larga duración y resistente a la humedad y al roce; se aplica suave y precisa, sin sensación pegajosa.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1009,7 +1009,7 @@
       "stock": 0,
       "description": "Pomada para cejas y delineados de Lula. De larga duración y resistente a la humedad y al roce; se aplica suave y precisa, sin sensación pegajosa.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1025,7 +1025,7 @@
       "stock": 0,
       "description": "Pomada para cejas y delineados de Lula. De larga duración y resistente a la humedad y al roce; se aplica suave y precisa, sin sensación pegajosa.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1042,9 +1042,9 @@
       "stock": 0,
       "description": "Es un gel transparente de alta fijación (presentación de 10 g) pensado para levantar, definir y mantener las cejas en su lugar, ideal para estilos orgánicos o laminados y vellos rebeldes",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 51
+      "missCount": 52
     },
     {
       "id": "p2174",
@@ -1058,7 +1058,7 @@
       "stock": 0,
       "description": "Cejas peinadas, suaves y en su lugar todo el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1074,7 +1074,7 @@
       "stock": 0,
       "description": "Es un gel transparente de fijación duradera para peinar, esculpir y lograr un efecto natural o laminado sin dejar sensación pegajosa ni residuos visibles",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1091,9 +1091,9 @@
       "stock": 0,
       "description": "El fijador de cejas perfecto para unas cejas congeladas Con aceite de ricino y ácido hialurónico",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 49
+      "missCount": 50
     },
     {
       "id": "p2154",
@@ -1107,7 +1107,7 @@
       "stock": 0,
       "description": "Gel para cejas Browie Wowie de L.A. Colors con efecto laminado: transparente, fija y define, sin residuos blancos. Con vitamina E, vitamina B5 y pantenol.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1123,7 +1123,7 @@
       "stock": 0,
       "description": "Es un gel transparente diseñado para peinar, definir y dar efecto laminado o de ceja orgánica de larga duración",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1139,7 +1139,7 @@
       "stock": 0,
       "description": "Lamina tus cejas de forma natural con nuestro gel laminador de cejas. Consigue volumen, fijación e hidratación duradera.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1155,7 +1155,7 @@
       "stock": 0,
       "description": "El Gel Laminador de Cejas Anyeluz ofrece una fijación de larga duración que asegura que tus cejas permanezcan en su lugar durante todo el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1171,7 +1171,7 @@
       "stock": 0,
       "description": "Es un fijador transparente de fijación extra fuerte (9 g) pensado para lograr un efecto laminado de larga duración y controlar vellos rebeldes",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1187,7 +1187,7 @@
       "stock": 0,
       "description": "Gel para Cejas Essence Fix It Like a Boss: Fijación ultrafuerte y transparente. Ideal para un look laminado, secado rápido y sin residuos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1203,7 +1203,7 @@
       "stock": 0,
       "description": "Fijador de alta resistencia pensado para cejas, baby hairs o bordes y peinados definidos",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1219,7 +1219,7 @@
       "stock": 0,
       "description": "Cejas y bordes perfectos! Got2b Glued 4 Brows & Edges es el producto todoterreno para tus cejas y bordes de tu cabello.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1235,7 +1235,7 @@
       "stock": 0,
       "description": "Gel para cejas y pestañas que permite peinarlas y fijarlas, dejando un acabado natural, sin sensación rígida ni residuos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1251,7 +1251,7 @@
       "stock": 0,
       "description": "Aporta color oscuro, volumen y fijación en una sola pasada para cejas de tono oscuro",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1265,7 +1265,7 @@
       "image": "img/1796828062628.jpg",
       "stock": 0,
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1280,7 +1280,7 @@
       "stock": 0,
       "description": "Te ayuda a dar color y definición semipermanente tanto al vello como a la piel sin endurecer tus facciones",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1295,7 +1295,7 @@
       "stock": 0,
       "description": "Te ayuda a dar color y definición semipermanente tanto al vello como a la piel sin endurecer tus facciones",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1310,7 +1310,7 @@
       "stock": 0,
       "description": "Te ayuda a dar color y definición semipermanente tanto al vello como a la piel sin endurecer tus facciones",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1325,7 +1325,7 @@
       "stock": 0,
       "description": "Te ayuda a dar color y definición semipermanente tanto al vello como a la piel sin endurecer tus facciones",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1340,7 +1340,7 @@
       "stock": 0,
       "description": "Te ayuda a dar color y definición semipermanente tanto al vello como a la piel sin endurecer tus facciones",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1356,7 +1356,7 @@
       "stock": 0,
       "description": "Perfecto para fijar y moldear las cejas, proporcionando un efecto laminado que dura todo el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1371,7 +1371,7 @@
       "stock": 0,
       "description": "El jabón ideal para peinar y fijar tus cejas. No necesita activarse con agua.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1387,7 +1387,7 @@
       "stock": 0,
       "description": "Jabón de cejas Melu de Ruby Rose que moldea y da efecto Brow Up, resistente al agua y de alta durabilidad. Trae cepillo incluido.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1403,7 +1403,7 @@
       "stock": 0,
       "description": "La Pomada para Cejas es un producto multifuncional que combina gel y polvo en uno solo, ofreciendo una solución completa para esculpir y definir tus cejas con precisión y durabilidad. Resistente al agua, esta pomada es ideal para cejas más marcadas, ofreciendo una alta definición y pigmentación intensa. Disponible en tres tonos light, medium y dark, se adapta a una variedad de tonos de cabello y piel.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1419,7 +1419,7 @@
       "stock": 0,
       "description": "Dale forma y definición a tus cejas con nuestro kit. ¿Buscado un acabado natural o un arco más definido? Su combinación de texturas te permite personalizar tu look.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1435,7 +1435,7 @@
       "stock": 0,
       "description": "Kit para cejas con un maquillaje cremoso para cejas y dos sombras compactas. Contiene además un pincel y un depilador para perfilarlas de una manera fácil.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1451,7 +1451,7 @@
       "stock": 0,
       "description": "Kit para cejas con un maquillaje cremoso para cejas y dos sombras compactas. Contiene además un pincel y un depilador para perfilarlas de una manera fácil.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1467,7 +1467,7 @@
       "stock": 0,
       "description": "Simplifica tu rutina con el nuevo lápiz de cejas 2 en 1 Melu, ideal para uso diario. Define, rellena y fija tus cejas en un solo paso gracias a su diseño práctico. Cuenta con una punta biselada para trazos suaves y precisos, y un gel fijador que mantiene tus cejas en su lugar todo el día, sin residuos ni sensación pegajosa. Disponible en 3 tonos diferentes.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1483,7 +1483,7 @@
       "stock": 0,
       "description": "Simplifica tu rutina con el nuevo lápiz de cejas 2 en 1 Melu, ideal para uso diario. Define, rellena y fija tus cejas en un solo paso gracias a su diseño práctico. Cuenta con una punta biselada para trazos suaves y precisos, y un gel fijador que mantiene tus cejas en su lugar todo el día, sin residuos ni sensación pegajosa. Disponible en 3 tonos diferentes.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1499,7 +1499,7 @@
       "stock": 0,
       "description": "Simplifica tu rutina con el nuevo lápiz de cejas 2 en 1 Melu, ideal para uso diario. Define, rellena y fija tus cejas en un solo paso gracias a su diseño práctico. Cuenta con una punta biselada para trazos suaves y precisos, y un gel fijador que mantiene tus cejas en su lugar todo el día, sin residuos ni sensación pegajosa. Disponible en 3 tonos diferentes.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1515,10 +1515,10 @@
       "stock": 0,
       "description": "Delineador retráctil 2 en 1 con punta delgada en diagonal y cepillo integrado, pensado para rellenar, definir y peinar con un acabado suave y natural.",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "CEJAS",
-      "missCount": 11
+      "missCount": 12
     },
     {
       "id": "p7514",
@@ -1533,9 +1533,9 @@
       "stock": 0,
       "description": "Lápiz delineador para cejas que permite trazos finos, precisos y un cubrimiento perfecto. Textura suave y alta pigmentación.",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 20
+      "missCount": 21
     },
     {
       "id": "p6303",
@@ -1549,7 +1549,7 @@
       "stock": 0,
       "description": "Lápiz delineador para cejas que permite trazos finos, precisos y un cubrimiento perfecto. Textura suave y alta pigmentación.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1565,7 +1565,7 @@
       "stock": 0,
       "description": "Lápiz delineador para cejas que permite trazos finos, precisos y un cubrimiento perfecto. Textura suave y alta pigmentación.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1581,7 +1581,7 @@
       "stock": 0,
       "description": "Doble Punta para Ceja. ideal para realizar tus cejas orgánicas o naturales y rellenar pelo a pelo gracias a su punta tipo lápiz",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1597,7 +1597,7 @@
       "stock": 0,
       "description": "Doble Punta para Ceja. ideal para realizar tus cejas orgánicas o naturales y rellenar pelo a pelo gracias a su punta tipo lápiz",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1613,7 +1613,7 @@
       "stock": 0,
       "description": "Ideal para hacer cejas orgánicas y también si deseas más pigmentación es una buena elección.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1629,7 +1629,7 @@
       "stock": 0,
       "description": "Ideal para hacer cejas orgánicas y también si deseas más pigmentación es una buena elección.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1645,7 +1645,7 @@
       "stock": 0,
       "description": "Define, rellena y perfecciona tus cejas con su fórmula ultracremosa y waterproof, de fácil aplicación y excelente duración.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1661,7 +1661,7 @@
       "stock": 0,
       "description": "Define, rellena y perfecciona tus cejas con su fórmula ultracremosa y waterproof, de fácil aplicación y excelente duración.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1677,7 +1677,7 @@
       "stock": 0,
       "description": "Define, rellena y perfecciona tus cejas con su fórmula ultracremosa y waterproof, de fácil aplicación y excelente duración.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1693,9 +1693,9 @@
       "stock": 0,
       "description": "Pomada o crema con pigmentos minerales y filtro solar pensada para delinear, rellenar y dar forma de manera natural",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 21
+      "missCount": 22
     },
     {
       "id": "p3470",
@@ -1709,10 +1709,10 @@
       "stock": 0,
       "description": "Pomada o crema con pigmentos minerales y filtro solar pensada para delinear, rellenar y dar forma de manera natural",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "CEJAS",
-      "missCount": 14
+      "missCount": 15
     },
     {
       "id": "p3469",
@@ -1726,9 +1726,9 @@
       "stock": 0,
       "description": "Pomada o crema con pigmentos minerales y filtro solar pensada para delinear, rellenar y dar forma de manera natural",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 21
+      "missCount": 22
     },
     {
       "id": "p6285",
@@ -1742,7 +1742,7 @@
       "stock": 0,
       "description": "Máscara para cejas Tinted Brow Mascara, fija y rellena espacios vacíos, ayudando a disimular esas indeseadas imperfecciones dándole forma a las cejas y aportando un acabado natural con un toque de color. Su fórmula no deja sensación pegajosa, es de secado rápido y libre de ingredientes de origen animal.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1758,7 +1758,7 @@
       "stock": 0,
       "description": "Máscara para cejas Tinted Brow Mascara, fija y rellena espacios vacíos, ayudando a disimular esas indeseadas imperfecciones dándole forma a las cejas y aportando un acabado natural con un toque de color. Su fórmula no deja sensación pegajosa, es de secado rápido y libre de ingredientes de origen animal.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1774,7 +1774,7 @@
       "stock": 0,
       "description": "Máscara para cejas Tinted Brow Mascara, fija y rellena espacios vacíos, ayudando a disimular esas indeseadas imperfecciones dándole forma a las cejas y aportando un acabado natural con un toque de color. Su fórmula no deja sensación pegajosa, es de secado rápido y libre de ingredientes de origen animal.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1790,7 +1790,7 @@
       "stock": 0,
       "description": "Paleta en polvo diseñada para definir, rellenar y dar un acabado natural o degradado a las cejas",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1806,7 +1806,7 @@
       "stock": 0,
       "description": "Paleta en polvo diseñada para definir, rellenar y dar un acabado natural o degradado a las cejas",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1822,7 +1822,7 @@
       "stock": 0,
       "description": "Paleta en polvo diseñada para definir, rellenar y dar un acabado natural o degradado a las cejas",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1838,7 +1838,7 @@
       "stock": 0,
       "description": "La paleta de cejas más completa para lograr acabados profesionales, cuenta con 8 tonos versátiles diseñados para adaptarse a todo tipo de cejas y tonos de piel. Incluye 2 betunes y 6 sombras que pueden usarse solos o mezclarse entre sí para crear el tono perfecto.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1854,7 +1854,7 @@
       "stock": 0,
       "description": "Pomada de cejas cremosa, Su textura cremosa permite maquillar las\ncejas para enmarcar la mirada.\nINCLUYE mini pincel angular",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1870,7 +1870,7 @@
       "stock": 0,
       "description": "Pomada de cejas cremosa, Su textura cremosa permite maquillar las\ncejas para enmarcar la mirada.\nINCLUYE mini pincel angular",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1886,7 +1886,7 @@
       "stock": 0,
       "description": "Pomada de cejas cremosa, Su textura cremosa permite maquillar las\ncejas para enmarcar la mirada.\nINCLUYE mini pincel angular",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1902,7 +1902,7 @@
       "stock": 0,
       "description": "Pomada de cejas cremosa, Su textura cremosa permite maquillar las\ncejas para enmarcar la mirada.\nINCLUYE mini pincel angular",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1918,7 +1918,7 @@
       "stock": 0,
       "description": "Pomada para cejas de larga duración de la línea Focus de Atenea, para rellenar, dar color y definir tus cejas. Pote de 5,2 g, en 4 tonos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1934,7 +1934,7 @@
       "stock": 0,
       "description": "¡Define y realza tus cejas con la Pomada para Cejas Extra Brow! Con una fórmula ultrapigmentada. Su textura cremosa y suave, se desliza suavemente, lo que permite capas que no se acumulan ni se agrietan.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1950,7 +1950,7 @@
       "stock": 0,
       "description": "Líquido hidratante de textura ligera para cejas y pestañas, de Lula Beauty. Con activos humectantes y péptidos, ideal para tu rutina de noche.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1966,7 +1966,7 @@
       "stock": 0,
       "description": "Una paleta que integra tonos en crema para fijar y dar estructura y tonos en polvo para difuminar y lograr un acabado uniforme. perfecta para quienes buscan cejas más densas, definidas y con un acabado natural.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1982,7 +1982,7 @@
       "stock": 0,
       "description": "Es una paleta económica en polvo diseñada para rellenar y definir las cejas con un acabado natural",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -1998,7 +1998,7 @@
       "stock": 0,
       "description": "Es una sombra individual de alta fijación, libre de parabenos y formulada con extracto de pepino y vitamina E, apta para dar color y definición a las cejas o párpados",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CEJAS"
     },
@@ -2014,7 +2014,7 @@
       "stock": 0,
       "description": "Brillo y un aroma cítrico, fresco y revitalizante en un solo paso.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -2030,7 +2030,7 @@
       "stock": 0,
       "description": "Brillo y un aroma tropical y dulce a mango en un solo paso.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -2046,7 +2046,7 @@
       "stock": 0,
       "description": "Brillo y un aroma floral y elegante a rosas, jazmín y ámbar en un solo paso.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -2062,7 +2062,7 @@
       "stock": 0,
       "description": "Brillo y un aroma dulce a fresa, frambuesa y notas dulces en un solo paso.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CORPORALES"
     },
@@ -2078,7 +2078,7 @@
       "stock": 0,
       "description": "Es un aceite capilar con romero, menta y biotina que ayuda a nutrir y fortalecer la fibra capilar, reduciendo el quiebre y mejorando la apariencia del cabello.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2094,7 +2094,7 @@
       "stock": 0,
       "description": "Ayuda a hidratar y acondicionar la fibra capilar, facilitando el desenredo y el control del frizz.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2109,7 +2109,7 @@
       "stock": 0,
       "description": "Un acondicionador de textura ligera que hidrata intensamente sin dejar residuos ni sensación pesada. Ideal para quienes buscan suavidad, brillo y desenredo",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2125,7 +2125,7 @@
       "stock": 0,
       "description": "Acondicionador de Argán y Aloe Vera cuenta con extractos de aloe vera y ginseng que mejoran las propiedades naturales del cabello dejándolo sedoso, revitalizado y fácil para peinar. Restablece la hidrofobicidad y es recomendado para todo tipo de cabello.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2141,7 +2141,7 @@
       "stock": 0,
       "description": "El Acondicionador de Argán, Aloe Vera y Ginseng Anyeluz ayuda a preparar la fibra capilar, facilitando el desenredo y el peinado. Su fórmula con aceite de argán, aloe vera y ginseng aporta hidratación, suavidad y brillo, contribuyendo a mantener el cabello manejable, sedoso y con una apariencia saludable.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2157,7 +2157,7 @@
       "stock": 0,
       "description": "Acondicionador Cebolla X 425Ml Lissia",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2173,7 +2173,7 @@
       "stock": 0,
       "description": "Su textura ultra cremosa ayuda a desenredar al instante, mientras aporta hidratación, suavidad y un brillo increíble para dejar el cabello más sedoso, manejable y lleno de vida. Y, obvio, con un aroma dulce y delicioso que te acompañará durante todo el día",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2189,7 +2189,7 @@
       "stock": 0,
       "description": "El Acondicionador con Aceite de Coco y Argán Cocolía es el aliado para dejar el cabello suave, sedoso y fácil de peinar después del shampoo. Su fórmula libre de parabenos y sin sal añadida acondiciona la fibra capilar, facilita el desenredo y mejora la manejabilidad, ayudando a que el cabello se sienta más suave desde el lavado.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2205,7 +2205,7 @@
       "stock": 0,
       "description": "Cuida tu cabello con el acondicionador Salon In de Recamier. Hidratación profunda, keratina y reparación para un cabello suave y saludable.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2221,7 +2221,7 @@
       "stock": 0,
       "description": "El Acondicionador de Argán ayuda a preparar la fibra capilar, facilitando el desenredo y el peinado. Su fórmula con aceite de argán  aporta hidratación, suavidad y brillo, contribuyendo a mantener el cabello manejable, sedoso y con una apariencia saludable.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2237,7 +2237,7 @@
       "stock": 0,
       "description": "El Acondicionador con Banano Anyeluz ayuda a nutrir, hidratar y fortalecer la fibra capilar, facilitando el desenredado y el peinado. Su fórmula con extracto de banano y aceite de oliva aporta suavidad y brillo, mientras contribuye a mejorar la resistencia al quiebre y a mantener el cabello manejable, sedoso y con una apariencia saludable.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2253,7 +2253,7 @@
       "stock": 0,
       "description": "El Acondicionador de Cebolla Anyeluz ayuda a acondicionar la fibra capilar, facilitando el desenredo y aportando hidratación, suavidad y brillo.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2269,7 +2269,7 @@
       "stock": 0,
       "description": "El Acondicionador con Romero ayuda a hidratar y acondicionar la fibra capilar. Su fórmula con ácido hialurónico y extractos naturales aporta suavidad y brillo, facilita el desenredo y el peinado, y contribuye a mejorar la apariencia del cabello, dejándolo más manejable y con una apariencia saludable.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2285,7 +2285,7 @@
       "stock": 0,
       "description": "Es un acondicionador capilar diseñado para complementar la rutina Control Caspa POCIÓN+ después del shampoo. Su fórmula acondicionadora ayuda a desenredar el cabello, aportar suavidad y mejorar la manejabilidad sin dejar una sensación pesada. Además, contribuye a mantener el equilibrio del cuero cabelludo y brinda una sensación de frescura y confort.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2300,7 +2300,7 @@
       "stock": 0,
       "description": "Neutraliza y controla eficazmente la descamación del cuero cabelludo, previniendo su reaparición.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2316,7 +2316,7 @@
       "stock": 0,
       "description": "El Acondicionador Crecimiento Para Cabellos Secos Magic Hair (500 ml) está formulado sin sal ni parabenos para hidratar hebras resecas y apoyar el crecimiento capilar",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2332,7 +2332,7 @@
       "stock": 0,
       "description": "Es un Tratamiento Acondicionador Anti-Caída que sella, repara y protege la fibra capilar sin dejar sensación pesada. Su fórmula combina proteínas y múltiples ingredientes que fortalecen el cabello desde la cutícula, reduciendo la caida y devolviendo su elasticidad, suavidad y manejabilidad desde el primer uso. Brinda un 97% menos caída y 3X más crecimiento.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2348,7 +2348,7 @@
       "stock": 0,
       "description": "El Agua Micelar de Rosas de Garnier Skin Active es un desmaquillante facial de 400 ml diseñado para limpiar, desmaquillar e iluminar el rostro en un solo paso, sin necesidad de enjuague. Actúa mediante tecnología de micelas que funcionan como pequeños imanes, capaces de atrapar suciedad, impurezas y maquillaje de forma efectiva y sin esfuerzo. Está especialmente indicada para pieles opacas, cansadas y apagadas que necesitan recuperar luminosidad, aunque es apta para todo tipo de piel, incluso las más sensibles. Su uso regular puede contribuir a que el rostro luzca más vivo, hidratado y libre de residuos, sin dejar sensación de tirantez. Gracias a su textura suave y acción gentil, puede aplicarse en el rostro, labios y zona de los ojos. Recomendada tanto para la rutina de la mañana como para la de la noche.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2364,7 +2364,7 @@
       "stock": 0,
       "description": "Desmaquilla, Limpia y Tonifica tu rostro. Para todo tipo de piel, incluyendo las sensibles.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2380,7 +2380,7 @@
       "stock": 0,
       "description": "El agua Micelar con vitamina C, desmaquilla, limpia y unifica el tono de tu rostro en un solo gesto y sin enjuague.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -2395,7 +2395,7 @@
       "stock": 0,
       "description": "Limpia, desmaquilla (rostro, ojos y labios) y unifica el tono sin enjuague",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2411,7 +2411,7 @@
       "stock": 0,
       "description": "Agua micelar desmaquillante a base de micelas altamente limpiadoras. Remueve el maquillaje del rostro, los labios y los ojos, y deja tu piel suave, limpia e hidratada. Libre de alcohol, parabenos y fragancias.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2427,7 +2427,7 @@
       "stock": 0,
       "description": "El Acondicionador con Ginseng Anyeluz ayuda a fortalecer la fibra capilar y mejorar su resistencia al quiebre, dejando el cabello suave, brillante y manejable.\n\nSu fórmula con ginseng, aloe vera, vitamina E y pantenol contribuye a mejorar la apariencia del cabello débil y quebradizo, mientras ayuda a mantenerlo acondicionado desde la raíz hasta las puntas.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2443,7 +2443,7 @@
       "stock": 0,
       "description": "Acondicionador ligero pensado para cabello graso, mixto o de baja porosidad que se engrasa rápido y necesita hidratación sin sensación pesada",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2459,7 +2459,7 @@
       "stock": 0,
       "description": "Acondicionador Prevent PLUS de Herbacol fortalece, hidrata y revitaliza el cabello débil o con caída, reduce frizz y quiebre con romero y quina.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2474,10 +2474,9 @@
       "image": "img/1797342532590.jpg",
       "stock": 0,
       "description": "El Acondicionador de Miel de Click Hair deja el cabello súper suave y controla el frizz. Facilita el desenredado y sella la fibra capilar para dejar el cabello suave, manejable y con menos frizz. Ideal para cabellos secos, opacos o tratados químicamente que buscan recuperar su suavidad y brillo.",
-      "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
-      "available": false,
-      "missCount": 21
+      "supplierAvailable": true,
+      "lastChecked": "2026-12-24T20:09:57.564Z",
+      "available": true
     },
     {
       "id": "p58",
@@ -2491,7 +2490,7 @@
       "stock": 0,
       "description": "Está diseñado para hidratar, fortalecer y ayudar a recuperar el cabello seco o maltratado, aportando suavidad, brillo y manejabilidad",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2507,7 +2506,7 @@
       "stock": 0,
       "description": "Un bálsamo acondicionador con la combinación perfecta entre humectantes y extractos naturales que le brindaran vitalidad y brillo a tu cabello especialmente si se encuentra fuertemente maltratado, devolviéndole sus propiedades naturales y evitando la caída.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2523,7 +2522,7 @@
       "stock": 0,
       "description": "Es un acondicionador de uso diario enfocado en hidratar, aportar brillo y ayudar a controlar la caída y el quiebre en cabellos maltratados o con falta de vitalidad.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2539,7 +2538,7 @@
       "stock": 0,
       "description": "El Acondicionador Green Forest Salon In de Recamier (1000 ml) es un acondicionador desenredante y nutritivo de base botánica (hasta 95 % de ingredientes de origen natural, sin sal y libre de sulfatos).",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2555,7 +2554,7 @@
       "stock": 0,
       "description": "El Acondicionador Herbal Mini Milagros (100 ml) es un acondicionador botánico en formato viajero pensado para desenredar, hidratar y controlar el frizz sin dejar sensación pesada",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2571,7 +2570,7 @@
       "stock": 0,
       "description": "Una formulación que fortalece y reparar los cabellos alisados, decolorados, tratados químicamente y tinturados, gracias a su exclusiva mezcla de aminoácidos, extractos de arroz y romero que ayuda también a disminuir la caída. Cabello suave, sedoso y vital. Facilita el desenredado hasta 16 veces más en cabello húmedo y 9 veces más en seco, mientras sus acondicionadores de alto rendimiento previenen y combaten el frizz.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2587,7 +2586,7 @@
       "stock": 0,
       "description": "El Acondicionador Salon In Hydra Repair de Recamier (1000 ml) está pensado para hidratar, desenredar y restaurar cabellos secos, dañados, quebradizos o con procesos químicos. Su fórmula combina aceite de argán y aminoácidos para aportar suavidad, brillo y control del frizz sin apelmazar.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2603,7 +2602,7 @@
       "stock": 0,
       "description": "El Acondicionador Capilar Jarabe de Mango Protección Long Lasting (500 ml) de Olé Capilar está pensado para hidratar y reparar cabello maltratado por tintes, decoloraciones, procesos químicos o herramientas de calor",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2619,7 +2618,7 @@
       "stock": 0,
       "description": "El Acondicionador Kids Kaba está pensado para facilitar el desenredo, reducir los tirones y aportar suavidad e hidratación al cabello infantil sin irritar el cuero cabelludo.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2635,7 +2634,7 @@
       "stock": 0,
       "description": "El Acondicionador Poción Kids es el complemento ideal del shampoo infantil. Diseñado para brindar hidratación, brillo y suavidad sin dejar sensación pesada, facilita el peinado sin tirones y protege la fibra capilar de los más pequeños. Su fórmula anti-nudos, libre de tóxicos, parabenos y siliconas, cuida el cabello infantil con la delicadeza que merece.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2651,7 +2650,7 @@
       "stock": 0,
       "description": "El Acondicionador Kids Rizos Perfectos Leche Pal Pelo (440 ml) es un acondicionador infantil diseñado para desenredar, hidratar y suavizar cabellos ondulados, rizados y crespos sin apelmazar.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2667,10 +2666,10 @@
       "stock": 0,
       "description": "El Acondicionador Reparación, Restauración y Brillo Línea Profesional de Anyeluz (presentación de 700 ml) está pensado para cabellos secos, ásperos, maltratados o que han pasado por tintes, decoloraciones, alisados o uso frecuente de calor",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "CAPILAR",
-      "missCount": 14
+      "missCount": 15
     },
     {
       "id": "p73",
@@ -2684,7 +2683,7 @@
       "stock": 0,
       "description": "El Acondicionador Liss Control Salon In de Recamier (1000 ml) es un acondicionador en formato de 1 litro pensado para controlar el frizz, facilitar el desenredo y mantener el cabello liso o alisado más disciplinado y suave.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2700,7 +2699,7 @@
       "stock": 0,
       "description": "Experimenta un Bálsamo con Mano de Res que hidrata y acondiciona, recuperando los cabellos muy secos ayudándoles a devolver su belleza natural.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "CAPILAR"
     },
@@ -2716,7 +2715,7 @@
       "stock": 0,
       "description": "Formulada con micelas inteligentes que actúan como imanes, esta agua micelar atrapa impurezas, maquillaje y exceso de grasa sin resecar la piel.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2732,7 +2731,7 @@
       "stock": 0,
       "description": "Ayuda a limpiar y remover el maquillaje del rostro, ojos y labios, además de la impurezas que se acumulan en la piel durante el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2748,7 +2747,7 @@
       "stock": 0,
       "description": "Ayuda a limpiar y remover el maquillaje de rostro, ojos y labios, además de las impurezas que se acumulan en la piel durante el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2764,7 +2763,7 @@
       "stock": 0,
       "description": "Un mist ligero y refrescante para tu rostro y tu cuerpo. Combina agua termal de Jeju con ácido hialurónico, aloe vera y agua de rosas para hidratar tu piel y dejarla fresca, luminosa y con una sensación de confort.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2780,7 +2779,7 @@
       "stock": 0,
       "description": "Previene el envejecimiento: Nuestro bloqueador solar 50 FPS a prueba de agua, ayuda a prevenir los daños solares y el envejecimiento prematuro.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2796,7 +2795,7 @@
       "stock": 0,
       "description": "Enriquecida con ácido hialurónico, centella asiática y niacinamida, aporta hidratación instantánea, ayuda a calmar la piel y realza su luminosidad natural.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2812,7 +2811,7 @@
       "stock": 0,
       "description": "Nuestra bruma facial aporta hidratación y luminosidad a la piel del rostro gracias a la combinación de alantoína, extracto de sandía y ácido hialurónico.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2828,7 +2827,7 @@
       "stock": 0,
       "description": "Es un spray facial refrescante diseñado para hidratar, revitalizar la piel y reactivar los productos o el maquillaje ya aplicados a lo largo del día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2845,9 +2844,9 @@
       "stock": 0,
       "description": "Desde que descubrí Bloomshell no he vuelto a comprar otra marca de base. La textura es liviana, dura todo el día y el envío llegó súper rápido.",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 35
+      "missCount": 36
     },
     {
       "id": "p978",
@@ -2870,10 +2869,10 @@
         "Crema reparadora hidratante ácido hialurónico/60g"
       ],
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "SKINCARE",
-      "missCount": 11
+      "missCount": 12
     },
     {
       "id": "p979",
@@ -2887,10 +2886,10 @@
       "stock": 0,
       "description": "Kit ácido salicílico · Reduce las marcas del acné · Hidrata · Aclara · limpia suavemente · Es el activo perfecto para acabar con el acné y los puntos negros.",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "SKINCARE",
-      "missCount": 11
+      "missCount": 12
     },
     {
       "id": "p2508",
@@ -2904,10 +2903,10 @@
       "stock": 0,
       "description": "La combinación de ingredientes activos en este kit permite una acción astringente y limpiadora, ayudando a reducir la inflamación y mejorar la textura de la piel. Con el uso regular, notarás una piel más clara, suave y saludable. Este kit es la elección perfecta para quienes desean un tratamiento efectivo y respetuoso con su piel.",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "SKINCARE",
-      "missCount": 3
+      "missCount": 4
     },
     {
       "id": "p981",
@@ -2931,9 +2930,9 @@
         "• Crema Hidratante y Rejuvenecedora 50g"
       ],
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 26
+      "missCount": 27
     },
     {
       "id": "p985",
@@ -2956,7 +2955,7 @@
         "6. Loción con extracto de arroz"
       ],
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "SKINCARE"
     },
@@ -2981,10 +2980,10 @@
         "• Crema hidratante (50 g o 100 ml) para sellar la hidratación."
       ],
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "SKINCARE",
-      "missCount": 10
+      "missCount": 11
     },
     {
       "id": "p990",
@@ -2998,10 +2997,10 @@
       "stock": 0,
       "description": "La Caja Facial de Niacinamida de Bioaqua (también conocida como Kit de Niacinamida / Nicotinamida Bioaqua) es un set de cuidado facial pensado para mejorar el tono desigual, aportar luminosidad y ayudar con el control del brillo y la textura, especialmente en pieles mixtas o grasas",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "SKINCARE",
-      "missCount": 8
+      "missCount": 9
     },
     {
       "id": "p991",
@@ -3032,10 +3031,10 @@
         "SI TIENE PIEL SENSIBLE ABSTENGASE DE USAR ESTE PRODUCTO."
       ],
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "SKINCARE",
-      "missCount": 11
+      "missCount": 12
     },
     {
       "id": "p992",
@@ -3058,9 +3057,9 @@
         "1 loción intensiva 120 ml"
       ],
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 15
+      "missCount": 16
     },
     {
       "id": "p993",
@@ -3083,9 +3082,9 @@
         "• Contorno de ojos para la zona del párpado."
       ],
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
-      "missCount": 33
+      "missCount": 34
     },
     {
       "id": "p9106",
@@ -3099,7 +3098,7 @@
       "stock": 0,
       "description": "Labial líquido mate con acabado aterciopelado tipo velvet. Su textura suave y cremosa se desliza fácilmente sobre los labios y deja un mate suave que se siente cómodo desde la primera aplicación. Su fórmula de alta cobertura no deja sensación pegajosa ni reseca los labios. Labios suaves, definidos y protagonistas durante todo el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3115,7 +3114,7 @@
       "stock": 0,
       "description": "Su fórmula ligera combina hidratación, suavidad y un brillo espectacular en un solo paso. Aporta un sutil toque de color que realza naturalmente tus labios, dejándolos con un acabado luminoso, fresco y saludable durante todo el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -3130,7 +3129,7 @@
       "stock": 0,
       "description": "Su fórmula ligera combina hidratación, suavidad y un brillo espectacular en un solo paso. Aporta un sutil toque de color que realza naturalmente tus labios, dejándolos con un acabado luminoso, fresco y saludable durante todo el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3146,7 +3145,7 @@
       "stock": 0,
       "description": "Su fórmula ligera combina hidratación, suavidad y un brillo espectacular en un solo paso. Aporta un sutil toque de color que realza naturalmente tus labios, dejándolos con un acabado luminoso, fresco y saludable durante todo el día.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3162,7 +3161,7 @@
       "stock": 0,
       "description": "Hidrata, nutre y deja un brillo súper natural que combina con cualquier estado de ánimo.\nSu fórmula está diseñada con ingredientes que reparan al instante y los mantienen suaves y protegidos. Además, tienes opciones: desde un brillo translúcido hasta un toque de color que se adapta a cualquier look, ya sea chill o full glam .",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3178,7 +3177,7 @@
       "stock": 0,
       "description": "Lip Balm, el bálsamo labial que combina hidratación y color. Su fórmula cremosa y ligera, enriquecida con ingredientes nutritivos, penetra suavemente para mantener tus labios hidratados y protegidos durante horas, mientras deja un sutil toque de color que realza tu belleza natural. Al estar disponible en 3 tonos, este se adapta a diferentes estilos y ocasiones.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3194,7 +3193,7 @@
       "stock": 0,
       "description": "Bálsamo hidratante con acabado extra brillante, textura ligera y suave que se desliza cómodamente sobre los labios.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3210,7 +3209,7 @@
       "stock": 0,
       "description": "El Bálsamo Labial Jelly pH Lula Tono 01 es un bálsamo en textura gel reactivo al pH que deja un acabado brillante y un tono rosado adaptable a tus labios.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3226,7 +3225,7 @@
       "stock": 0,
       "description": "Nuestro nuevo Bálsamo Labial Jelly pH transforma la forma en la que usas color en los labios. Su textura en gel reacciona con el pH de tu piel para revelar un tono rosado único, mientras hidrata y deja un acabado luminoso y natural que se siente tan tuyo como si siempre hubiera estado ahí.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3242,7 +3241,7 @@
       "stock": 0,
       "description": "Nuestro nuevo Bálsamo Labial Jelly pH transforma la forma en la que usas color en los labios. Su textura en gel reacciona con el pH de tu piel para revelar un tono rosado único, mientras hidrata y deja un acabado luminoso y natural que se siente tan tuyo como si siempre hubiera estado ahí.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3258,7 +3257,7 @@
       "stock": 0,
       "description": "Nuestro nuevo Bálsamo Labial Jelly pH transforma la forma en la que usas color en los labios. Su textura en gel reacciona con el pH de tu piel para revelar un tono rosado único, mientras hidrata y deja un acabado luminoso y natural que se siente tan tuyo como si siempre hubiera estado ahí.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3274,7 +3273,7 @@
       "stock": 0,
       "description": "Restablece e hidrata los labios secos y maltratados. Evita la formación de líneas de expresión alrededor de la boca. Proporciona firmeza y definición a los labios.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3290,7 +3289,7 @@
       "stock": 0,
       "description": "El Bálsamo Labial Essence Juicy Bomb Tono 01 One In A Melon es un bálsamo con acabado brillante y color coral suave, pensado para dar un toque fresco y frutal en el día a día",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3306,7 +3305,7 @@
       "stock": 0,
       "description": "El Essence Juicy Bomb Glossy Butter Balm tono 02 (So Berry Cute) es un bálsamo labial en barra con acabado ultrabrillante y un toque sutil de color entre berry, lila o violeta suave, pensado para dar brillo y confort sin sensación pegajosa.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3322,7 +3321,7 @@
       "stock": 0,
       "description": "El Bálsamo Labial Essence Juicy Bomb Tono 03 (Time To Pitaya, 2.5 g) es un bálsamo con acabado ultrabrillante, tono rosa vibrante sutil y aroma afrutado a pitaya",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3338,7 +3337,7 @@
       "stock": 0,
       "description": "El Bálsamo Labial Essence Juicy Bomb Tono 04 (Kiwi To My Heart) es un bálsamo brillante y afrutado con un toque sutil de color verde cálido y acabado jugoso sin sensación pegajosa",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3353,7 +3352,7 @@
       "stock": 0,
       "description": "Bálsamo Labial Kaloe, su fórmula a base de Manteca de Cacao, Vitamina E, Caléndula y Aloe Vera proporciona a los labios emoliencia, protege de la resequedad y humecta; dejándolos suaves y renovados.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3369,7 +3368,7 @@
       "stock": 0,
       "description": "Bálsamo hidratante formulado con péptidos que ayudan a nutrir e hidratar los labios aportando suavidad y dejando un toque de brillo.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3385,7 +3384,7 @@
       "stock": 0,
       "description": "Bálsamo hidratante formulado con péptidos que ayudan a nutrir e hidratar los labios aportando suavidad y dejando un toque de brillo.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3401,7 +3400,7 @@
       "stock": 0,
       "description": "Bálsamo hidratante formulado con péptidos que ayudan a nutrir e hidratar los labios aportando suavidad y dejando un toque de brillo. Los péptidos son proteínas responsables de la textura, fuerza y resistencia de la piel, que estimulan además la producción de colágeno y elastina. Puede aplicarse en cualquier momento del día, incluso sobre un labial con color.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3417,7 +3416,7 @@
       "stock": 0,
       "description": "Bálsamo labial hidratante con color y efecto perlado. Su textura cremosa suaviza los labios y aporta un acabado luminoso, natural y confortable",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3433,7 +3432,7 @@
       "stock": 0,
       "description": "Bálsamo labial hidratante con color y efecto perlado. Su textura cremosa suaviza los labios y aporta un acabado luminoso, natural y confortable",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3449,7 +3448,7 @@
       "stock": 0,
       "description": "Bálsamo labial Lula Fresa, para unos labios suaves y consentidos. Aplícalo cuantas veces quieras durante el día",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3465,7 +3464,7 @@
       "stock": 0,
       "description": "El Lip Balm Sandía Lula es un bálsamo labial hidratante con delicioso aroma y sabor a sandía que nutre, suaviza y protege tus labios desde la primera aplicación.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3481,7 +3480,7 @@
       "stock": 0,
       "description": "Bálsamo para labios que los nutre y los hidrata aportándoles un toque sutil de color y brillo.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3497,7 +3496,7 @@
       "stock": 0,
       "description": "Bálsamo para labios que los nutre y los hidrata aportándoles un toque sutil de color y brillo.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3513,7 +3512,7 @@
       "stock": 0,
       "description": "Bálsamo para labios que los nutre y los hidrata aportándoles un toque sutil de color y brillo.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3529,7 +3528,7 @@
       "stock": 0,
       "description": "Bálsamo para labios que los nutre y los hidrata aportándoles un toque sutil de color y brillo.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3545,7 +3544,7 @@
       "stock": 0,
       "description": "Brilla con el Gloss Osito de Mocmallure tonos surtidos para labios radiantes y elegantes. Textura suave y acabado brillante. ¡Descúbrelo ahora!",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3561,7 +3560,7 @@
       "stock": 0,
       "description": "Un toque de color, brillo y volumen para tus labios. Este labial voluminizador aporta un acabado brillante y naturalmente rosado. Su fórmula proporciona un efecto de volumen sutil y un ligero efecto de picor, ideal para quienes quieren probar un voluminizador por primera vez. Es un producto práctico para llevar a todas partes.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3577,10 +3576,10 @@
       "stock": 0,
       "description": "El Brillo de Labios Aura Trendy está diseñado para quienes buscan unos labios perfectos con un acabado tipo espejo y son amates al acabado jugoso del gloss.",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "LABIOS",
-      "missCount": 6
+      "missCount": 7
     },
     {
       "id": "p553",
@@ -3594,7 +3593,7 @@
       "stock": 0,
       "description": "Brillo de labios con pigmentos minerales que deja un acabado ultra brillante de efecto espejo simulando los cristales. Fórmula multifuncional con filtro solar y humectantes que acondiciona, humecta y protege los labios de los rayos UV. Libre de parabenos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3610,7 +3609,7 @@
       "stock": 0,
       "description": "Brillo de labios con pigmentos minerales que deja un acabado ultra brillante de efecto espejo simulando los cristales. Fórmula multifuncional con filtro solar y humectantes que acondiciona, humecta y protege los labios de los rayos UV. Libre de parabenos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3626,10 +3625,10 @@
       "stock": 0,
       "description": "Brillo de labios con pigmentos minerales que deja un acabado ultra brillante de efecto espejo simulando los cristales. Fórmula multifuncional con filtro solar y humectantes que acondiciona, humecta y protege los labios de los rayos UV. Libre de parabenos.",
       "supplierAvailable": false,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": false,
       "subcategory": "LABIOS",
-      "missCount": 2
+      "missCount": 3
     },
     {
       "id": "p557",
@@ -3643,7 +3642,7 @@
       "stock": 0,
       "description": "Brillo de labios con pigmentos minerales que deja un acabado ultra brillante de efecto espejo simulando los cristales. Fórmula multifuncional con filtro solar y humectantes que acondiciona, humecta y protege los labios de los rayos UV. Libre de parabenos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3659,7 +3658,7 @@
       "stock": 0,
       "description": "Su aplicación es suave y ligera, le aportarás un color hermoso a tus labios.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3675,7 +3674,7 @@
       "stock": 0,
       "description": "El Brillo de Labios Sugar Rush de Ame Cosméticos en el tono 04 Caramel es un gloss de sensación ligera y acabado ultra brillante sin efecto pegajoso, formulado con microesferas de ácido hialurónico y vitamina E",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3691,7 +3690,7 @@
       "stock": 0,
       "description": "Acabado ultra brillante. Sin sensación pegajosa. Nutre y suaviza. Sin parabenos. Cruelty free.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3707,7 +3706,7 @@
       "stock": 0,
       "description": "Acabado ultra brillante. Sin sensación pegajosa. Nutre y suaviza. Sin parabenos. Cruelty free.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3723,7 +3722,7 @@
       "stock": 0,
       "description": "Acabado ultra brillante. Sin sensación pegajosa. Nutre y suaviza. Sin parabenos. Cruelty free.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3739,7 +3738,7 @@
       "stock": 0,
       "description": "Cálido tono marrón que aporta un acabado ultrabrillante y ayuda a que los labios luzcan visualmente más voluminosos.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3755,7 +3754,7 @@
       "stock": 0,
       "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3771,7 +3770,7 @@
       "stock": 0,
       "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3787,7 +3786,7 @@
       "stock": 0,
       "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3803,7 +3802,7 @@
       "stock": 0,
       "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3819,7 +3818,7 @@
       "stock": 0,
       "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3835,7 +3834,7 @@
       "stock": 0,
       "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3851,7 +3850,7 @@
       "stock": 0,
       "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3867,7 +3866,7 @@
       "stock": 0,
       "description": "Este brillo de labios ofrece tres beneficios diferentes: volumen máximo, un color transparente y un brillo radiante.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3882,7 +3881,7 @@
       "stock": 0,
       "description": "Brillo de forma de fresa y Lip Balm",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3896,7 +3895,7 @@
       "image": "img/1797455234589.jpg",
       "stock": 0,
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3912,7 +3911,7 @@
       "stock": 0,
       "description": "Este gloss tiene un tono caramelo, con acabado brillante, suave y lleno de frescura",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3928,7 +3927,7 @@
       "stock": 0,
       "description": "Aporta un acabado brillante y jugoso que realza la apariencia natural de los labios. Su textura suave permite una aplicación cómoda y uniforme",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3944,7 +3943,7 @@
       "stock": 0,
       "description": "Aporta un acabado brillante y jugoso que realza la apariencia natural de los labios. Su textura suave permite una aplicación cómoda y uniforme",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3960,7 +3959,7 @@
       "stock": 0,
       "description": "Aporta un acabado brillante y jugoso que realza la apariencia natural de los labios. Su textura suave permite una aplicación cómoda y uniforme",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3976,7 +3975,7 @@
       "stock": 0,
       "description": "Aporta un acabado brillante y jugoso que realza la apariencia natural de los labios. Su textura suave permite una aplicación cómoda y uniforme",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -3992,7 +3991,7 @@
       "stock": 0,
       "description": "Aporta un acabado brillante y jugoso que realza la apariencia natural de los labios. Su textura suave permite una aplicación cómoda y uniforme",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -4008,7 +4007,7 @@
       "stock": 0,
       "description": "brillo labial de textura ligera y no pegajosa, con acabado ultrabrillante y aroma afrutado",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -4024,7 +4023,7 @@
       "stock": 0,
       "description": "Brillo labial de textura ligera y no pegajosa, con acabado ultrabrillante y aroma afrutado",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -4040,7 +4039,7 @@
       "stock": 0,
       "description": "Ideal para darle a tus labios un brillo jugoso y un toque de color irresistible, logrando un look fresco, hidratado y lleno de vida.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -4056,7 +4055,7 @@
       "stock": 0,
       "description": "El Lip Gloss es un brillo labial que contiene aloe, aceite de jojoba y rosa mosqueta.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -4072,7 +4071,7 @@
       "stock": 0,
       "description": "El Lip Gloss es un brillo labial que contiene aloe, aceite de jojoba y rosa mosqueta.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true,
       "subcategory": "LABIOS"
     },
@@ -4089,7 +4088,7 @@
       "stock": 0,
       "description": "Acondicionador Leche Pal Pelo Kids: Hidratación profunda, desenredo fácil y hermoso brillo con aceites naturales y vitamina E.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -4105,7 +4104,7 @@
       "stock": 0,
       "description": "Acondicionador Leche Pal Pelo Kids: Hidratación profunda, desenredo fácil y hermoso brillo con aceites naturales y vitamina E.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -4121,7 +4120,7 @@
       "stock": 0,
       "description": "El Acondicionador Ultra Force Salon In 1000ml de Recamier está pensado para desenredar, fortalecer y reconstruir cabello débil, quebradizo o maltratado",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -4137,7 +4136,7 @@
       "stock": 0,
       "description": "La Bioterapia Capilar Anyeluz es un tratamiento capilar intensivo que ayuda a nutrir y fortalecer la fibra capilar. Su fórmula con extracto de romero, extracto de aguacate, Prodew 500® y BIOELIXIR® aporta hidratación, suavidad y brillo, contribuyendo a mejorar la apariencia del cabello seco o maltratado y de las puntas abiertas.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -4157,7 +4156,7 @@
         "incluye: 1 shampoo 450 ml + 1 tratamiento 450 ml + 1 crema para peinar 450 ml + 1 emugel 500 ml + 1 oleo rizos 100 ml y un termo"
       ],
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -4173,7 +4172,7 @@
       "stock": 0,
       "description": "El Carbómero para el cabello Dromatic esta formulado para obtener peinados más lisos al instante. Desenreda rápida y eficazmente. Con ingredientes de última generación para aplicar sobre todo tipo de cabellos, sean naturales o procesados con químicos, deja un sensorial suave, sedoso y agradable al tacto, proporcionando brillo extremo, control del frizz y un cepillado duradero. No contiene grasa.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -4189,7 +4188,7 @@
       "stock": 0,
       "description": "El Carbómero para el cabello Dromatic esta formulado para obtener peinados más lisos al instante. Desenreda rápida y eficazmente. Con ingredientes de última generación para aplicar sobre todo tipo de cabellos, sean naturales o procesados con químicos, deja un sensorial suave, sedoso y agradable al tacto, proporcionando brillo extremo, control del frizz y un cepillado duradero. No contiene grasa.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -4205,7 +4204,7 @@
       "stock": 0,
       "description": "Diseñado para desenredar, definir rizos y controlar el frizz sin maltratar la fibra capilar",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -4221,7 +4220,7 @@
       "stock": 0,
       "description": "Desenredar tu cabello será tu paso favorito del día. Con este cepillo podrás peinar tu melena sin reventarla ni maltratarla, logrando que luzca hermosa y saludable siempre. Sus cerdas son finas y flexibles, y vienen en diferentes tamaños para ayudarte a desenredar mucho más rápido mientras controlas el frizz. Además, su material permite que la limpieza del cepillo sea más fácil y efectiva. Solo cepilla suavemente desde medios hasta puntas. Empieza a desenredar siempre en las puntas e ve subiendo gradualmente para evitar tirones.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -4237,7 +4236,7 @@
       "stock": 0,
       "description": "Cepillo de Bambú para el Cabello. Práctico, ecológico y suave con tu cabello. Nuestro cepillo bambú es el aliado perfecto para llevar en tu mochila o maleta.",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     },
     {
@@ -4253,7 +4252,7 @@
       "stock": 0,
       "description": "Este accesorio no solo estimulará la circulación y abrirá tus folículos capilares, sino que también maximizará la absorción de los nutrientes",
       "supplierAvailable": true,
-      "lastChecked": "2026-12-24T14:30:15.129Z",
+      "lastChecked": "2026-12-24T20:09:57.564Z",
       "available": true
     }
   ]
