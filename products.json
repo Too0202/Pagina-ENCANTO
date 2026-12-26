@@ -4335,6 +4335,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9202",
+      "supplierId": "9202",
+      "supplierName": "Crema Faith Sueño Celestial Vive Beauty",
+      "name": "Crema Faith Sueño Celestial Vive Beauty",
+      "category": "Cuidado personal",
+      "subcategory": "CORPORALES",
+      "brand": "Vive Beauty",
+      "price": 18000,
+      "image": "img/1798251364355.jpg",
+      "stock": 0,
+      "description": "Hidrata, suaviza y perfuma tu piel con un aroma fresco, suave y delicado. Su textura ligera se absorbe fácilmente y deja la piel suave y perfumada.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
