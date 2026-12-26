@@ -4287,6 +4287,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9658",
+      "supplierId": "9658",
+      "supplierName": "Mantequilla Coconut Tiramisu Bioaqua BQY11264",
+      "name": "Mantequilla Coconut Tiramisu Bioaqua BQY11264",
+      "category": "Cuidado personal",
+      "subcategory": "CORPORALES",
+      "brand": "Bioaqua",
+      "price": 17000,
+      "image": "img/1798250228029.jpg",
+      "stock": 0,
+      "description": "Proporciona una hidratación profunda de hasta 12 horas, nutre los tejidos cutáneos y deja un acabado sedoso y radiante sin sensación grasosa.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
