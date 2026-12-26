@@ -4367,6 +4367,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8173",
+      "supplierId": "8173",
+      "supplierName": "Exfoliante De Litro Corporal Naranja Herbacol",
+      "name": "Exfoliante De Litro Corporal Naranja Herbacol",
+      "category": "Cuidado personal",
+      "subcategory": "CORPORALES",
+      "brand": "Herbacol",
+      "price": 30000,
+      "image": "img/1798251641459.jpg",
+      "stock": 0,
+      "description": "Exfoliante corporal que limpia profundamente la piel, remueve células muertas, desmancha, y deja la piel fresca, gracias al extracto de naranja.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
