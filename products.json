@@ -4271,6 +4271,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p6298",
+      "supplierId": "6298",
+      "supplierName": "Brillo Labial Oh Que Brillo Vogue Bacana",
+      "name": "Brillo Labial Oh Que Brillo Vogue Bacana",
+      "category": "Maquillaje",
+      "subcategory": "LABIOS",
+      "brand": "Vogue",
+      "price": 27000,
+      "image": "img/1798248807647.jpg",
+      "stock": 0,
+      "description": "Este brillo labial de larga duración ofrece una comodidad absoluta y una fórmula no transferible para que tus labios luzcan impecables todo el día y brillantes.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
