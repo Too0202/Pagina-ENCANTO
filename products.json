@@ -4351,6 +4351,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8176",
+      "supplierId": "8176",
+      "supplierName": "Exfoliante De Litro Corporal Chocolate Herbacol",
+      "name": "Exfoliante De Litro Corporal Chocolate Herbacol",
+      "category": "Cuidado personal",
+      "subcategory": "CORPORALES",
+      "brand": "Herbacol",
+      "price": 30000,
+      "image": "img/1798251486748.jpg",
+      "stock": 0,
+      "description": "Exfoliante corporal de chocolate que alisa, elimina células muertas y deja aroma cacao delicioso. Ideal para ducha y spa en casa. Compra Herbacol.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
