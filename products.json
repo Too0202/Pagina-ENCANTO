@@ -4319,6 +4319,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p9204",
+      "supplierId": "9204",
+      "supplierName": "Exfoliante Corporal Sandia Vive Beauty",
+      "name": "Exfoliante Corporal Sandia Vive Beauty",
+      "category": "Cuidado personal",
+      "subcategory": "CORPORALES",
+      "brand": "Vive Beauty",
+      "price": 26000,
+      "image": "img/1798251263257.jpg",
+      "stock": 0,
+      "description": "El Gel Exfoliante Corporal Sandía ofrece una limpieza profunda con microgránulos que eliminan células muertas, impurezas y exceso de grasa, dejando la piel suave y visiblemente renovada.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
