@@ -4388,6 +4388,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-27T00:13:23.919Z",
       "available": true
+    },
+    {
+      "id": "p8943",
+      "supplierId": "8943",
+      "supplierName": "Exfoliante De Azucar Juanito x Vive Beauty",
+      "name": "Exfoliante De Azucar Juanito x Vive Beauty",
+      "category": "Cuidado personal",
+      "subcategory": "CORPORALES",
+      "brand": "Vive Beauty",
+      "price": 38000,
+      "image": "img/1798343558343.jpg",
+      "stock": 0,
+      "description": "Exfoliante corporal de azúcar con aroma a galleta, cacao y vainilla que ayuda a remover células muertas, mejorar la textura de la piel y dejar una sensación de suavidad, hidratación y renovación.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
