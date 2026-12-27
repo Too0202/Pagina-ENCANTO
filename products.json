@@ -4420,6 +4420,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p4522",
+      "supplierId": "4522",
+      "supplierName": "Protector Solar Sin Color Girly",
+      "name": "Protector Solar Sin Color Girly",
+      "category": "Cuidado personal",
+      "subcategory": "SKINCARE",
+      "brand": "Girly",
+      "price": 60000,
+      "image": "img/1798344155619.jpg",
+      "stock": 0,
+      "description": "Protector solar SPF 50 sin color y de amplio espectro. Protege contra los rayos UVA y UVB; es de rápida absorción y de textura ligera, sin sensación grasa ni efecto blanco. No comedogénico y sin aroma.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
