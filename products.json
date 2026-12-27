@@ -4436,6 +4436,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-27T04:12:32.379Z",
       "available": true
+    },
+    {
+      "id": "p9472",
+      "supplierId": "9472",
+      "supplierName": "Cepillo Curly MyK",
+      "name": "Cepillo Curly MyK",
+      "category": "CAPILAR",
+      "subcategory": "Cepillos",
+      "brand": "MyK",
+      "price": 18000,
+      "image": "img/1798344999767.jpg",
+      "stock": 0,
+      "description": "Cepillo para definición de rizos",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
