@@ -93,6 +93,10 @@
     {
       "id": 22,
       "name": "PESTAÑAS"
+    },
+    {
+      "id": 82,
+      "name": "Cepillos"
     }
   ],
   "soldOutWhenQuantityAtOrBelow": null,
