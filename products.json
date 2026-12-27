@@ -4404,6 +4404,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8944",
+      "supplierId": "8944",
+      "supplierName": "Mousse Chantilly Cherry Pie Juanito x Vive Beauty",
+      "name": "Mousse Chantilly Cherry Pie Juanito x Vive Beauty",
+      "category": "Cuidado personal",
+      "subcategory": "CORPORALES",
+      "brand": "Vive Beauty",
+      "price": 38000,
+      "image": "img/1798343748000.jpg",
+      "stock": 0,
+      "description": "La Loción Corporal en Mousse Cherry Pie tiene una textura ligera y aireada tipo chantilly que se funde en la piel, hidratando en profundidad sin dejar sensación grasosa.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
