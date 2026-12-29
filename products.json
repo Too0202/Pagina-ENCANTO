@@ -4503,6 +4503,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p8411",
+      "supplierId": "8411",
+      "supplierName": "Labial En Barra Lady Anyeluz T14",
+      "name": "Labial En Barra Lady Anyeluz T14",
+      "category": "Maquillaje",
+      "subcategory": "LABIOS",
+      "brand": "Anyeluz",
+      "price": 15000,
+      "image": "img/1798565973155.jpg",
+      "stock": 0,
+      "description": "Disfruta de un efecto mate elegante que deja tus labios con un aspecto sofisticado y bien definido, sin comprometer la hidratación y suavidad. Con una amplia gama de 18 tonos, encontrarás el color perfecto para complementar tu estilo único y resaltar tu personalidad en cualquier ocasión.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
