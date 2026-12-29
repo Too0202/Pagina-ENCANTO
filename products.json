@@ -4519,6 +4519,22 @@
       "supplierAvailable": true,
       "lastChecked": null,
       "available": true
+    },
+    {
+      "id": "p4007",
+      "supplierId": "4007",
+      "supplierName": "Pestañina Micro Fibras Prosa",
+      "name": "Pestañina Micro Fibras Prosa",
+      "category": "Maquillaje",
+      "subcategory": "PESTAÑINAS Y TRATAMIENTOS",
+      "brand": "PROSA",
+      "price": 20000,
+      "image": "img/1798569169995.jpg",
+      "stock": 0,
+      "description": "«Largo Extremo» Fórmula que combina textura extra firme con un color negro intenso y Microfibras, para que las pestañas luzcan intensamente largas, negras y elevadas.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
