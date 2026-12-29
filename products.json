@@ -4455,6 +4455,22 @@
       "supplierAvailable": true,
       "lastChecked": "2026-12-29T11:48:48.659Z",
       "available": true
+    },
+    {
+      "id": "p7675",
+      "supplierId": "7675",
+      "supplierName": "Rubor En Spray Anyeluz",
+      "name": "Rubor En Spray Anyeluz",
+      "category": "Maquillaje",
+      "subcategory": "RUBORES",
+      "brand": "Anyeluz",
+      "price": 30000,
+      "image": "img/1798564954775.jpg",
+      "stock": 0,
+      "description": "El Spray Blush es un rubor innovador con tecnología de aerografía que ofrece una aplicación suave, uniforme y sin esfuerzo. Su fórmula ligera se difumina perfectamente sobre la piel, dejando un acabado natural, fresco y con efecto “mejillas saludables”.",
+      "supplierAvailable": true,
+      "lastChecked": null,
+      "available": true
     }
   ]
 }
